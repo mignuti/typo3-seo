@@ -1,0 +1,120 @@
+# Thresholds of Mignuti SEO (TYPO3 13+ site settings editor). Without this set: settings.yaml key mignutiSeo.* or
+# TypoScript constants plugin.tx_mignutiseo.* (constants win). Keep in sync with Classes/Analysis/Settings.php.
+categories:
+  mignutiSeo: ~
+  mignutiSeo.general:
+    parent: mignutiSeo
+  mignutiSeo.snippet:
+    parent: mignutiSeo
+  mignutiSeo.keyword:
+    parent: mignutiSeo
+  mignutiSeo.content:
+    parent: mignutiSeo
+  mignutiSeo.readability:
+    parent: mignutiSeo
+
+settings:
+  mignutiSeo.titleMinChars:
+    default: 30
+    type: int
+    category: mignutiSeo.snippet
+  mignutiSeo.titleMaxChars:
+    default: 60
+    type: int
+    category: mignutiSeo.snippet
+  mignutiSeo.titleMaxPixels:
+    default: 600
+    type: int
+    category: mignutiSeo.snippet
+  mignutiSeo.descriptionMinChars:
+    default: 120
+    type: int
+    category: mignutiSeo.snippet
+  mignutiSeo.descriptionMaxChars:
+    default: 160
+    type: int
+    category: mignutiSeo.snippet
+  mignutiSeo.descriptionMaxPixels:
+    default: 920
+    type: int
+    category: mignutiSeo.snippet
+  mignutiSeo.descriptionMaxPixelsMobile:
+    default: 680
+    type: int
+    category: mignutiSeo.snippet
+  mignutiSeo.requireKeyword:
+    default: false
+    type: bool
+    category: mignutiSeo.keyword
+  mignutiSeo.keywordDensityMin:
+    default: 0.5
+    type: number
+    category: mignutiSeo.keyword
+  mignutiSeo.keywordDensityMax:
+    default: 3.0
+    type: number
+    category: mignutiSeo.keyword
+  mignutiSeo.introWords:
+    default: 100
+    type: int
+    category: mignutiSeo.keyword
+  mignutiSeo.minWords:
+    default: 300
+    type: int
+    category: mignutiSeo.content
+  mignutiSeo.contentSelector:
+    default: 'main'
+    type: string
+    category: mignutiSeo.content
+  mignutiSeo.minInternalLinks:
+    default: 1
+    type: int
+    category: mignutiSeo.content
+  mignutiSeo.minExternalLinks:
+    default: 0
+    type: int
+    category: mignutiSeo.content
+  mignutiSeo.requireOgImage:
+    default: true
+    type: bool
+    category: mignutiSeo.content
+  mignutiSeo.slugMaxChars:
+    default: 75
+    type: int
+    category: mignutiSeo.content
+  mignutiSeo.stopwords:
+    default: 'der,die,das,und,oder,aber,ein,eine,einer,eines,einem,einen,mit,von,zu,zum,zur,im,in,am,an,auf,für,fuer,bei,aus,the,and,of,for,a,an,to'
+    type: string
+    category: mignutiSeo.content
+  mignutiSeo.fleschGood:
+    default: 50
+    type: int
+    category: mignutiSeo.readability
+  mignutiSeo.fleschOk:
+    default: 30
+    type: int
+    category: mignutiSeo.readability
+  mignutiSeo.maxSentenceWords:
+    default: 20
+    type: int
+    category: mignutiSeo.readability
+  mignutiSeo.longSentenceShare:
+    default: 25
+    type: int
+    category: mignutiSeo.readability
+  mignutiSeo.passiveShare:
+    default: 15
+    type: int
+    category: mignutiSeo.readability
+  mignutiSeo.scoreGood:
+    default: 75
+    type: int
+    category: mignutiSeo.general
+  mignutiSeo.scoreOk:
+    default: 50
+    type: int
+    category: mignutiSeo.general
+  mignutiSeo.doktypes:
+    default: '1'
+    type: string
+    category: mignutiSeo.general

@@ -1,0 +1,1356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:mignuti_seo/Resources/Private/Language/locallang.xlf" product-name="mignuti_seo">
+		<header/>
+		<body>
+			<trans-unit id="status.good" approved="yes">
+				<source>Good</source>
+				<target>Gut</target>
+			</trans-unit>
+			<trans-unit id="status.ok" approved="yes">
+				<source>Needs improvement</source>
+				<target>Verbesserungswürdig</target>
+			</trans-unit>
+			<trans-unit id="status.bad" approved="yes">
+				<source>Problems</source>
+				<target>Probleme</target>
+			</trans-unit>
+			<trans-unit id="status.none" approved="yes">
+				<source>Not checked yet</source>
+				<target>Noch nicht geprüft</target>
+			</trans-unit>
+			<trans-unit id="status.skip" approved="yes">
+				<source>Not rated</source>
+				<target>Nicht bewertet</target>
+			</trans-unit>
+			<trans-unit id="status.checking" approved="yes">
+				<source>Checking …</source>
+				<target>Wird geprüft …</target>
+			</trans-unit>
+			<trans-unit id="status.error" approved="yes">
+				<source>Check failed</source>
+				<target>Prüfung fehlgeschlagen</target>
+			</trans-unit>
+			<trans-unit id="icon.good" approved="yes">
+				<source>Good</source>
+				<target>Gut</target>
+			</trans-unit>
+			<trans-unit id="icon.ok" approved="yes">
+				<source>Improvement</source>
+				<target>Verbesserung</target>
+			</trans-unit>
+			<trans-unit id="icon.bad" approved="yes">
+				<source>Problem</source>
+				<target>Problem</target>
+			</trans-unit>
+			<trans-unit id="icon.info" approved="yes">
+				<source>Note</source>
+				<target>Hinweis</target>
+			</trans-unit>
+			<trans-unit id="ui.region" approved="yes">
+				<source>SEO check</source>
+				<target>SEO-Check</target>
+			</trans-unit>
+			<trans-unit id="ui.refresh" approved="yes">
+				<source>Check again</source>
+				<target>Neu prüfen</target>
+			</trans-unit>
+			<trans-unit id="ui.desktop" approved="yes">
+				<source>Desktop</source>
+				<target>Desktop</target>
+			</trans-unit>
+			<trans-unit id="ui.mobile" approved="yes">
+				<source>Mobile</source>
+				<target>Mobil</target>
+			</trans-unit>
+			<trans-unit id="ui.preview" approved="yes">
+				<source>Google preview</source>
+				<target>Google-Vorschau</target>
+			</trans-unit>
+			<trans-unit id="ui.previewOf" approved="yes">
+				<source>Google search result preview</source>
+				<target>Vorschau des Google-Suchergebnisses</target>
+			</trans-unit>
+			<trans-unit id="ui.titleMeter" approved="yes">
+				<source>Title width</source>
+				<target>Titel-Breite</target>
+			</trans-unit>
+			<trans-unit id="ui.descriptionMeter" approved="yes">
+				<source>Description width</source>
+				<target>Beschreibung-Breite</target>
+			</trans-unit>
+			<trans-unit id="ui.unsaved" approved="yes">
+				<source>Save the page once – then the content is checked as well. The preview already updates while you type.</source>
+				<target>Seite einmal speichern – dann wird auch der Inhalt geprüft. Die Vorschau aktualisiert sich schon beim Tippen.</target>
+			</trans-unit>
+			<trans-unit id="ui.score" approved="yes">
+				<source>Score</source>
+				<target>Punkte</target>
+			</trans-unit>
+			<trans-unit id="ui.showGood" approved="yes">
+				<source>Show passed checks</source>
+				<target>Erfüllte Prüfungen zeigen</target>
+			</trans-unit>
+			<trans-unit id="ui.hint" approved="yes">
+				<source>Tip</source>
+				<target>Tipp</target>
+			</trans-unit>
+			<trans-unit id="ui.checks" approved="yes">
+				<source>Checks</source>
+				<target>Prüfungen</target>
+			</trans-unit>
+			<trans-unit id="ui.noDescription" approved="yes">
+				<source>No meta description – Google picks some text from the page.</source>
+				<target>Keine Meta-Beschreibung – Google nimmt irgendeinen Text der Seite.</target>
+			</trans-unit>
+			<trans-unit id="ui.untitled" approved="yes">
+				<source>(no title)</source>
+				<target>(kein Titel)</target>
+			</trans-unit>
+			<trans-unit id="summary" approved="yes">
+				<source>%1$s problems, %2$s improvements</source>
+				<target>%1$s Probleme, %2$s Verbesserungen</target>
+			</trans-unit>
+			<trans-unit id="group.snippet" approved="yes">
+				<source>Title and description</source>
+				<target>Titel und Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="group.keyword" approved="yes">
+				<source>Focus keyword</source>
+				<target>Fokus-Keyword</target>
+			</trans-unit>
+			<trans-unit id="group.content" approved="yes">
+				<source>Content and structure</source>
+				<target>Inhalt und Struktur</target>
+			</trans-unit>
+			<trans-unit id="group.links" approved="yes">
+				<source>Images and links</source>
+				<target>Bilder und Links</target>
+			</trans-unit>
+			<trans-unit id="group.technical" approved="yes">
+				<source>URL, indexing, social media</source>
+				<target>URL, Indexierung, Social Media</target>
+			</trans-unit>
+			<trans-unit id="group.readability" approved="yes">
+				<source>Readability</source>
+				<target>Lesbarkeit</target>
+			</trans-unit>
+			<trans-unit id="note.records" approved="yes">
+				<source>The rendered page could not be fetched (%s), so the content elements were checked instead. Headings of the page template and the browser title are not included.</source>
+				<target>Die fertige Seite konnte nicht abgerufen werden (%s), deshalb wurden die Inhaltselemente geprüft. Überschriften aus dem Seiten-Template und der Browsertitel fehlen dabei.</target>
+			</trans-unit>
+			<trans-unit id="note.scope" approved="yes">
+				<source>The content area „%s“ was not found in the page – the whole page including menu and footer was checked. Adjust the setting contentSelector.</source>
+				<target>Der Inhaltsbereich „%s“ wurde in der Seite nicht gefunden – geprüft wurde die ganze Seite samt Menü und Fußzeile. Einstellung contentSelector anpassen.</target>
+			</trans-unit>
+			<trans-unit id="note.skip.skip" approved="yes">
+				<source>„Do not rate this page“ is switched on.</source>
+				<target>„Seite nicht bewerten“ ist eingeschaltet.</target>
+			</trans-unit>
+			<trans-unit id="note.skip.doktype" approved="yes">
+				<source>This page type is not rated (only normal pages).</source>
+				<target>Dieser Seitentyp wird nicht bewertet (nur normale Seiten).</target>
+			</trans-unit>
+			<trans-unit id="error.not_found" approved="yes">
+				<source>Page not found.</source>
+				<target>Seite nicht gefunden.</target>
+			</trans-unit>
+			<trans-unit id="error.no_site" approved="yes">
+				<source>The page belongs to no site configuration.</source>
+				<target>Die Seite gehört zu keiner Site-Konfiguration.</target>
+			</trans-unit>
+			<trans-unit id="error.access" approved="yes">
+				<source>No access to this page.</source>
+				<target>Kein Zugriff auf diese Seite.</target>
+			</trans-unit>
+			<trans-unit id="box.title" approved="yes">
+				<source>SEO: %1$s (%2$s/100)</source>
+				<target>SEO-Ampel: %1$s (%2$s/100)</target>
+			</trans-unit>
+			<trans-unit id="box.analyzed" approved="yes">
+				<source>checked %s</source>
+				<target>geprüft %s</target>
+			</trans-unit>
+			<trans-unit id="box.updating" approved="yes">
+				<source>Content changed – checking again …</source>
+				<target>Inhalt geändert – wird neu geprüft …</target>
+			</trans-unit>
+			<trans-unit id="box.first" approved="yes">
+				<source>This page is being checked …</source>
+				<target>Die Seite wird geprüft …</target>
+			</trans-unit>
+			<trans-unit id="box.failed" approved="yes">
+				<source>The check could not be renewed.</source>
+				<target>Die Prüfung konnte nicht erneuert werden.</target>
+			</trans-unit>
+			<trans-unit id="box.more" approved="yes">
+				<source>… and %s more</source>
+				<target>… und %s weitere</target>
+			</trans-unit>
+			<trans-unit id="box.edit" approved="yes">
+				<source>SEO details</source>
+				<target>SEO-Details</target>
+			</trans-unit>
+			<trans-unit id="box.overview" approved="yes">
+				<source>Overview of all pages</source>
+				<target>Übersicht aller Seiten</target>
+			</trans-unit>
+			<trans-unit id="module.title" approved="yes">
+				<source>SEO traffic light</source>
+				<target>SEO-Ampel</target>
+			</trans-unit>
+			<trans-unit id="module.intro" approved="yes">
+				<source>All pages below the page selected in the page tree. Click a page title to open its page properties (tab SEO) with the snippet preview and all hints.</source>
+				<target>Alle Seiten unterhalb der im Seitenbaum gewählten Seite. Ein Klick auf den Seitentitel öffnet die Seiteneigenschaften (Reiter SEO) mit Vorschau und allen Hinweisen.</target>
+			</trans-unit>
+			<trans-unit id="module.selectPage" approved="yes">
+				<source>Please select a page in the page tree.</source>
+				<target>Bitte links im Seitenbaum eine Seite wählen.</target>
+			</trans-unit>
+			<trans-unit id="module.filter" approved="yes">
+				<source>Filter</source>
+				<target>Filter</target>
+			</trans-unit>
+			<trans-unit id="module.status" approved="yes">
+				<source>Status</source>
+				<target>Status</target>
+			</trans-unit>
+			<trans-unit id="module.language" approved="yes">
+				<source>Language</source>
+				<target>Sprache</target>
+			</trans-unit>
+			<trans-unit id="module.all" approved="yes">
+				<source>All</source>
+				<target>Alle</target>
+			</trans-unit>
+			<trans-unit id="module.search" approved="yes">
+				<source>Search</source>
+				<target>Suche</target>
+			</trans-unit>
+			<trans-unit id="module.apply" approved="yes">
+				<source>Filter</source>
+				<target>Filtern</target>
+			</trans-unit>
+			<trans-unit id="module.reset" approved="yes">
+				<source>Reset</source>
+				<target>Zurücksetzen</target>
+			</trans-unit>
+			<trans-unit id="module.analyzeStale" approved="yes">
+				<source>Check new and changed pages (%s)</source>
+				<target>Neue und geänderte Seiten prüfen (%s)</target>
+			</trans-unit>
+			<trans-unit id="module.analyzeAll" approved="yes">
+				<source>Check all pages again</source>
+				<target>Alle Seiten neu prüfen</target>
+			</trans-unit>
+			<trans-unit id="module.export" approved="yes">
+				<source>CSV export</source>
+				<target>CSV-Export</target>
+			</trans-unit>
+			<trans-unit id="module.page" approved="yes">
+				<source>Page</source>
+				<target>Seite</target>
+			</trans-unit>
+			<trans-unit id="module.score" approved="yes">
+				<source>Score</source>
+				<target>Punkte</target>
+			</trans-unit>
+			<trans-unit id="module.issues" approved="yes">
+				<source>Open points</source>
+				<target>Offene Punkte</target>
+			</trans-unit>
+			<trans-unit id="module.keyword" approved="yes">
+				<source>Focus keyword</source>
+				<target>Fokus-Keyword</target>
+			</trans-unit>
+			<trans-unit id="module.analyzed" approved="yes">
+				<source>Checked</source>
+				<target>Geprüft</target>
+			</trans-unit>
+			<trans-unit id="module.stale" approved="yes">
+				<source>changed since</source>
+				<target>seitdem geändert</target>
+			</trans-unit>
+			<trans-unit id="module.edit" approved="yes">
+				<source>Edit</source>
+				<target>Bearbeiten</target>
+			</trans-unit>
+			<trans-unit id="module.empty" approved="yes">
+				<source>No pages match the filter.</source>
+				<target>Keine Seiten passen zum Filter.</target>
+			</trans-unit>
+			<trans-unit id="module.hidden" approved="yes">
+				<source>hidden</source>
+				<target>versteckt</target>
+			</trans-unit>
+			<trans-unit id="module.noindex" approved="yes">
+				<source>noindex</source>
+				<target>noindex</target>
+			</trans-unit>
+			<trans-unit id="module.truncated" approved="yes">
+				<source>Only the first 3000 pages are shown. Select a page further down in the page tree.</source>
+				<target>Es werden nur die ersten 3000 Seiten gezeigt. Eine tiefere Seite im Seitenbaum wählen.</target>
+			</trans-unit>
+			<trans-unit id="module.more" approved="yes">
+				<source>… and %s more</source>
+				<target>… und %s weitere</target>
+			</trans-unit>
+			<trans-unit id="module.thresholds" approved="yes">
+				<source>Thresholds in use (site settings mignutiSeo.* / constants plugin.tx_mignutiseo.*)</source>
+				<target>Verwendete Grenzwerte (Site-Settings mignutiSeo.* / Konstanten plugin.tx_mignutiseo.*)</target>
+			</trans-unit>
+			<trans-unit id="module.continue" approved="yes">
+				<source>Continue (%s left)</source>
+				<target>Weiter prüfen (%s offen)</target>
+			</trans-unit>
+			<trans-unit id="module.done" approved="yes">
+				<source>%s pages checked.</source>
+				<target>%s Seiten geprüft.</target>
+			</trans-unit>
+			<trans-unit id="module.records" approved="yes">
+				<source>Detail pages of records</source>
+				<target>Datensatz-Detailseiten</target>
+			</trans-unit>
+			<trans-unit id="module.recordsIntro" approved="yes">
+				<source>Pages that one plugin renders for many records (study programmes, news …), configured in the site settings (mignutiRecordPages). Title, description and text come from the record or the plugin template – edit them there, not in the page properties of the plugin page.</source>
+				<target>Seiten, die ein Plugin für viele Datensätze ausgibt (Studiengänge, News …), eingerichtet in den Site-Einstellungen (mignutiRecordPages). Titel, Beschreibung und Text kommen aus dem Datensatz bzw. der Plugin-Vorlage – bitte dort pflegen, nicht in den Seiteneigenschaften der Plugin-Seite.</target>
+			</trans-unit>
+			<trans-unit id="module.recordsEmpty" approved="yes">
+				<source>No detail pages match the filter.</source>
+				<target>Keine Detailseiten passen zum Filter.</target>
+			</trans-unit>
+			<trans-unit id="module.view" approved="yes">
+				<source>View page</source>
+				<target>Seite ansehen</target>
+			</trans-unit>
+			<trans-unit id="module.editRecord" approved="yes">
+				<source>Edit record</source>
+				<target>Datensatz bearbeiten</target>
+			</trans-unit>
+			<trans-unit id="module.newtab" approved="yes">
+				<source>opens in a new tab</source>
+				<target>öffnet in neuem Tab</target>
+			</trans-unit>
+			<trans-unit id="module.words" approved="yes">
+				<source>Words</source>
+				<target>Wörter</target>
+			</trans-unit>
+			<trans-unit id="module.flesch" approved="yes">
+				<source>Flesch</source>
+				<target>Flesch</target>
+			</trans-unit>
+			<trans-unit id="csv.uid" approved="yes">
+				<source>Page uid</source>
+				<target>Seiten-ID</target>
+			</trans-unit>
+			<trans-unit id="csv.language" approved="yes">
+				<source>Language</source>
+				<target>Sprache</target>
+			</trans-unit>
+			<trans-unit id="csv.title" approved="yes">
+				<source>Page title</source>
+				<target>Seitentitel</target>
+			</trans-unit>
+			<trans-unit id="csv.slug" approved="yes">
+				<source>URL segment</source>
+				<target>URL-Pfad</target>
+			</trans-unit>
+			<trans-unit id="csv.status" approved="yes">
+				<source>Status</source>
+				<target>Status</target>
+			</trans-unit>
+			<trans-unit id="csv.score" approved="yes">
+				<source>Score</source>
+				<target>Punkte</target>
+			</trans-unit>
+			<trans-unit id="csv.problems" approved="yes">
+				<source>Problems</source>
+				<target>Probleme</target>
+			</trans-unit>
+			<trans-unit id="csv.improvements" approved="yes">
+				<source>Improvements</source>
+				<target>Verbesserungen</target>
+			</trans-unit>
+			<trans-unit id="csv.focus_keyword" approved="yes">
+				<source>Focus keyword</source>
+				<target>Fokus-Keyword</target>
+			</trans-unit>
+			<trans-unit id="csv.title_chars" approved="yes">
+				<source>Title characters</source>
+				<target>Titel Zeichen</target>
+			</trans-unit>
+			<trans-unit id="csv.description_chars" approved="yes">
+				<source>Description characters</source>
+				<target>Beschreibung Zeichen</target>
+			</trans-unit>
+			<trans-unit id="csv.words" approved="yes">
+				<source>Words</source>
+				<target>Wörter</target>
+			</trans-unit>
+			<trans-unit id="csv.flesch" approved="yes">
+				<source>Flesch reading ease</source>
+				<target>Flesch-Lesbarkeit</target>
+			</trans-unit>
+			<trans-unit id="csv.issues" approved="yes">
+				<source>Open points</source>
+				<target>Offene Punkte</target>
+			</trans-unit>
+			<trans-unit id="csv.analyzed" approved="yes">
+				<source>Checked</source>
+				<target>Geprüft</target>
+			</trans-unit>
+			<trans-unit id="brand.summary" approved="yes">
+				<source>Quick start &amp; help</source>
+				<target>Schnellstart &amp; Hilfe</target>
+			</trans-unit>
+			<trans-unit id="brand.docs" approved="yes">
+				<source>Help &amp; documentation</source>
+				<target>Hilfe &amp; Dokumentation</target>
+			</trans-unit>
+			<trans-unit id="brand.support" approved="yes">
+				<source>Contact support</source>
+				<target>Support kontaktieren</target>
+			</trans-unit>
+			<trans-unit id="brand.newtab" approved="yes">
+				<source>(opens in a new tab)</source>
+				<target>(öffnet in neuem Tab)</target>
+			</trans-unit>
+			<trans-unit id="brand.by" approved="yes">
+				<source>a product of</source>
+				<target>ein Produkt von</target>
+			</trans-unit>
+			<trans-unit id="brand.helpcontact" approved="yes">
+				<source>Help &amp; contact</source>
+				<target>Hilfe &amp; Kontakt</target>
+			</trans-unit>
+			<trans-unit id="brand.step1" approved="yes">
+				<source>Open a page in the page properties – the traffic light on the “SEO” tab shows what is missing.</source>
+				<target>Öffnen Sie eine Seite in den Seiteneigenschaften – die Ampel im Reiter „SEO“ zeigt, was fehlt.</target>
+			</trans-unit>
+			<trans-unit id="brand.step2" approved="yes">
+				<source>This module lists all pages below the selected page with their traffic light; export the list as CSV.</source>
+				<target>Dieses Modul listet alle Seiten unterhalb der gewählten Seite mit ihrer Ampel; die Liste lässt sich als CSV exportieren.</target>
+			</trans-unit>
+			<trans-unit id="brand.step3" approved="yes">
+				<source>Adjust the thresholds to your own guidelines in the site settings (mignutiSeo.*).</source>
+				<target>Passen Sie die Grenzwerte in den Site-Einstellungen (mignutiSeo.*) an Ihre Vorgaben an.</target>
+			</trans-unit>
+			<trans-unit id="field.seo_title" approved="yes">
+				<source>SEO title</source>
+				<target>SEO-Titel</target>
+			</trans-unit>
+			<trans-unit id="field.description" approved="yes">
+				<source>Meta description</source>
+				<target>Meta-Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="field.tx_mignutiseo_keyword" approved="yes">
+				<source>Focus keyword</source>
+				<target>Fokus-Keyword</target>
+			</trans-unit>
+			<trans-unit id="field.no_index" approved="yes">
+				<source>Hide from search engines (noindex)</source>
+				<target>Nicht in Suchmaschinen anzeigen (noindex)</target>
+			</trans-unit>
+			<trans-unit id="field.og_title" approved="yes">
+				<source>Open Graph title</source>
+				<target>Open-Graph-Titel</target>
+			</trans-unit>
+			<trans-unit id="field.og_description" approved="yes">
+				<source>Open Graph description</source>
+				<target>Open-Graph-Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="edit.column" approved="yes">
+				<source>Meta data</source>
+				<target>Meta-Daten</target>
+			</trans-unit>
+			<trans-unit id="edit.open" approved="yes">
+				<source>Edit</source>
+				<target>Bearbeiten</target>
+			</trans-unit>
+			<trans-unit id="edit.close" approved="yes">
+				<source>Close</source>
+				<target>Schließen</target>
+			</trans-unit>
+			<trans-unit id="edit.save" approved="yes">
+				<source>Save</source>
+				<target>Speichern</target>
+			</trans-unit>
+			<trans-unit id="edit.cancel" approved="yes">
+				<source>Cancel</source>
+				<target>Abbrechen</target>
+			</trans-unit>
+			<trans-unit id="edit.saving" approved="yes">
+				<source>Saving and checking …</source>
+				<target>Wird gespeichert und geprüft …</target>
+			</trans-unit>
+			<trans-unit id="edit.readonly" approved="yes">
+				<source>You may not change this field.</source>
+				<target>Dieses Feld dürfen Sie nicht ändern.</target>
+			</trans-unit>
+			<trans-unit id="edit.readonlyL10n" approved="yes">
+				<source>Taken from the default language.</source>
+				<target>Wird aus der Standardsprache übernommen.</target>
+			</trans-unit>
+			<trans-unit id="edit.region" approved="yes">
+				<source>Edit meta data</source>
+				<target>Meta-Daten bearbeiten</target>
+			</trans-unit>
+			<trans-unit id="edit.fallbackTitle" approved="yes">
+				<source>Empty: the page title is used.</source>
+				<target>Leer: Der Seitentitel wird verwendet.</target>
+			</trans-unit>
+			<trans-unit id="edit.noindexHint" approved="yes">
+				<source>Search engines then do not show this page.</source>
+				<target>Suchmaschinen zeigen die Seite dann nicht an.</target>
+			</trans-unit>
+			<trans-unit id="edit.error.network" approved="yes">
+				<source>Could not save – please try again.</source>
+				<target>Speichern fehlgeschlagen – bitte erneut versuchen.</target>
+			</trans-unit>
+			<trans-unit id="edit.error.token" approved="yes">
+				<source>The session has expired – please reload the module.</source>
+				<target>Die Sitzung ist abgelaufen – bitte das Modul neu laden.</target>
+			</trans-unit>
+			<trans-unit id="edit.error.feature" approved="yes">
+				<source>Editing in the list is part of Mignuti SEO Pro.</source>
+				<target>Die Bearbeitung in der Liste gehört zu Mignuti SEO Pro.</target>
+			</trans-unit>
+			<trans-unit id="edit.error.save" approved="yes">
+				<source>The page could not be saved:</source>
+				<target>Die Seite konnte nicht gespeichert werden:</target>
+			</trans-unit>
+			<trans-unit id="edit.chars" approved="yes">
+				<source>%1$s characters · %2$s / %3$s px</source>
+				<target>%1$s Zeichen · %2$s / %3$s px</target>
+			</trans-unit>
+			<trans-unit id="edit.over" approved="yes">
+				<source>too long</source>
+				<target>zu lang</target>
+			</trans-unit>
+			<trans-unit id="edit.under" approved="yes">
+				<source>too short</source>
+				<target>zu kurz</target>
+			</trans-unit>
+			<trans-unit id="edit.more" approved="yes">
+				<source>… and %s more</source>
+				<target>… und %s weitere</target>
+			</trans-unit>
+			<trans-unit id="edit.saved" approved="yes">
+				<source>Saved – traffic light: %1$s (%2$s)</source>
+				<target>Gespeichert – Ampel: %1$s (%2$s)</target>
+			</trans-unit>
+			<trans-unit id="edit.savedWorkspace" approved="yes">
+				<source>Saved in the workspace – traffic light with the new values: %1$s (%2$s). The stored check stays the one of the live page.</source>
+				<target>Im Workspace gespeichert – Ampel mit den neuen Werten: %1$s (%2$s). Die gespeicherte Prüfung bleibt die der Live-Seite.</target>
+			</trans-unit>
+			<trans-unit id="edit.unchanged" approved="yes">
+				<source>Nothing changed.</source>
+				<target>Keine Änderung.</target>
+			</trans-unit>
+			<trans-unit id="edit.workspace" approved="yes">
+				<source>You are working in a workspace: changes made here are saved as workspace versions and go live when the workspace is published. Traffic light and checks show the live pages.</source>
+				<target>Sie arbeiten in einem Workspace: Änderungen werden hier als Workspace-Version gespeichert und erst mit dem Veröffentlichen live. Ampel und Prüfungen zeigen die Live-Seiten.</target>
+			</trans-unit>
+			<trans-unit id="import.title" approved="yes">
+				<source>CSV import of meta data</source>
+				<target>CSV-Import der Meta-Daten</target>
+			</trans-unit>
+			<trans-unit id="import.intro" approved="yes">
+				<source>Export the list as CSV, change SEO title, description, focus keyword, noindex or Open Graph texts in a spreadsheet and import the file again. You see every change before anything is saved.</source>
+				<target>Liste als CSV exportieren, SEO-Titel, Beschreibung, Fokus-Keyword, noindex oder Open-Graph-Texte in der Tabellenkalkulation ändern und die Datei wieder importieren. Sie sehen jede Änderung, bevor etwas gespeichert wird.</target>
+			</trans-unit>
+			<trans-unit id="import.hint" approved="yes">
+				<source>Matched by page uid (and language, if the column is there). Only pages of the current list and only fields you may change; detail pages of records are skipped. At most %s MB.</source>
+				<target>Zuordnung über die Seiten-ID (und die Sprache, wenn die Spalte da ist). Nur Seiten der aktuellen Liste und nur Felder, die Sie ändern dürfen; Detailseiten aus Datensätzen werden übersprungen. Höchstens %s MB.</target>
+			</trans-unit>
+			<trans-unit id="import.file" approved="yes">
+				<source>CSV file</source>
+				<target>CSV-Datei</target>
+			</trans-unit>
+			<trans-unit id="import.preview" approved="yes">
+				<source>Preview of the changes</source>
+				<target>Vorschau der Änderungen</target>
+			</trans-unit>
+			<trans-unit id="import.apply" approved="yes">
+				<source>Apply %s changes</source>
+				<target>%s Änderungen übernehmen</target>
+			</trans-unit>
+			<trans-unit id="import.cancel" approved="yes">
+				<source>Discard</source>
+				<target>Verwerfen</target>
+			</trans-unit>
+			<trans-unit id="import.summary" approved="yes">
+				<source>%1$s rows read: %2$s pages with %3$s changes, %4$s unchanged.</source>
+				<target>%1$s Zeilen gelesen: %2$s Seiten mit %3$s Änderungen, %4$s unverändert.</target>
+			</trans-unit>
+			<trans-unit id="import.skipped" approved="yes">
+				<source>%s detail pages of records skipped (maintain them in the record).</source>
+				<target>%s Detailseiten aus Datensätzen übersprungen (im Datensatz pflegen).</target>
+			</trans-unit>
+			<trans-unit id="import.none" approved="yes">
+				<source>The file contains no changes.</source>
+				<target>Die Datei enthält keine Änderungen.</target>
+			</trans-unit>
+			<trans-unit id="import.problems" approved="yes">
+				<source>Not applied:</source>
+				<target>Nicht übernommen:</target>
+			</trans-unit>
+			<trans-unit id="import.line" approved="yes">
+				<source>Line</source>
+				<target>Zeile</target>
+			</trans-unit>
+			<trans-unit id="import.field" approved="yes">
+				<source>Field</source>
+				<target>Feld</target>
+			</trans-unit>
+			<trans-unit id="import.old" approved="yes">
+				<source>Before</source>
+				<target>Bisher</target>
+			</trans-unit>
+			<trans-unit id="import.new" approved="yes">
+				<source>New</source>
+				<target>Neu</target>
+			</trans-unit>
+			<trans-unit id="import.page" approved="yes">
+				<source>Page</source>
+				<target>Seite</target>
+			</trans-unit>
+			<trans-unit id="import.done" approved="yes">
+				<source>%1$s pages updated (%2$s fields). The values before the import are kept as a backup.</source>
+				<target>%1$s Seiten aktualisiert (%2$s Felder). Die Werte vor dem Import sind als Sicherung aufbewahrt.</target>
+			</trans-unit>
+			<trans-unit id="import.backup" approved="yes">
+				<source>Download backup (CSV)</source>
+				<target>Sicherung herunterladen (CSV)</target>
+			</trans-unit>
+			<trans-unit id="import.undo" approved="yes">
+				<source>Undo import</source>
+				<target>Import rückgängig machen</target>
+			</trans-unit>
+			<trans-unit id="import.undone" approved="yes">
+				<source>The import was undone.</source>
+				<target>Der Import wurde rückgängig gemacht.</target>
+			</trans-unit>
+			<trans-unit id="import.empty" approved="yes">
+				<source>The file is empty.</source>
+				<target>Die Datei ist leer.</target>
+			</trans-unit>
+			<trans-unit id="import.bool.1" approved="yes">
+				<source>yes (noindex)</source>
+				<target>ja (noindex)</target>
+			</trans-unit>
+			<trans-unit id="import.bool.0" approved="yes">
+				<source>no</source>
+				<target>nein</target>
+			</trans-unit>
+			<trans-unit id="import.error.size" approved="yes">
+				<source>The file is larger than %s MB.</source>
+				<target>Die Datei ist größer als %s MB.</target>
+			</trans-unit>
+			<trans-unit id="import.error.upload" approved="yes">
+				<source>The file could not be uploaded.</source>
+				<target>Die Datei konnte nicht hochgeladen werden.</target>
+			</trans-unit>
+			<trans-unit id="import.error.empty" approved="yes">
+				<source>The file is empty.</source>
+				<target>Die Datei ist leer.</target>
+			</trans-unit>
+			<trans-unit id="import.error.noUid" approved="yes">
+				<source>No column with the page uid found – use the CSV export of this module as a template.</source>
+				<target>Keine Spalte mit der Seiten-ID gefunden – bitte den CSV-Export dieses Moduls als Vorlage nehmen.</target>
+			</trans-unit>
+			<trans-unit id="import.error.noFields" approved="yes">
+				<source>No column with meta data found (SEO title, description, focus keyword, noindex, Open Graph).</source>
+				<target>Keine Spalte mit Meta-Daten gefunden (SEO-Titel, Beschreibung, Fokus-Keyword, noindex, Open Graph).</target>
+			</trans-unit>
+			<trans-unit id="import.error.rows" approved="yes">
+				<source>More than %s rows – please split the file.</source>
+				<target>Mehr als %s Zeilen – bitte die Datei aufteilen.</target>
+			</trans-unit>
+			<trans-unit id="import.problem.uid" approved="yes">
+				<source>No valid page uid.</source>
+				<target>Keine gültige Seiten-ID.</target>
+			</trans-unit>
+			<trans-unit id="import.problem.duplicate" approved="yes">
+				<source>The page is already in line %s.</source>
+				<target>Die Seite steht schon in Zeile %s.</target>
+			</trans-unit>
+			<trans-unit id="import.problem.scope" approved="yes">
+				<source>The page is not in the current list (select a higher page in the page tree).</source>
+				<target>Die Seite ist nicht in der aktuellen Liste (im Seitenbaum eine höhere Seite wählen).</target>
+			</trans-unit>
+			<trans-unit id="import.problem.language" approved="yes">
+				<source>The language does not match the page (%s).</source>
+				<target>Die Sprache passt nicht zur Seite (%s).</target>
+			</trans-unit>
+			<trans-unit id="import.problem.tooLong" approved="yes">
+				<source>%1$s: longer than %2$s characters.</source>
+				<target>%1$s: länger als %2$s Zeichen.</target>
+			</trans-unit>
+			<trans-unit id="import.problem.readonly" approved="yes">
+				<source>%s: you may not change it.</source>
+				<target>%s: dürfen Sie nicht ändern.</target>
+			</trans-unit>
+			<trans-unit id="import.problem.changed" approved="yes">
+				<source>%s was changed in the meantime – not overwritten.</source>
+				<target>%s wurde inzwischen geändert – nicht überschrieben.</target>
+			</trans-unit>
+			<trans-unit id="csv.seo_title" approved="yes">
+				<source>SEO title</source>
+				<target>SEO-Titel</target>
+			</trans-unit>
+			<trans-unit id="csv.description" approved="yes">
+				<source>Meta description</source>
+				<target>Meta-Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="csv.no_index" approved="yes">
+				<source>noindex</source>
+				<target>noindex</target>
+			</trans-unit>
+			<trans-unit id="csv.og_title" approved="yes">
+				<source>Open Graph title</source>
+				<target>Open-Graph-Titel</target>
+			</trans-unit>
+			<trans-unit id="csv.og_description" approved="yes">
+				<source>Open Graph description</source>
+				<target>Open-Graph-Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="check.title_custom" approved="yes">
+				<source>SEO title</source>
+				<target>SEO-Titel</target>
+			</trans-unit>
+			<trans-unit id="check.title_custom.missing" approved="yes">
+				<source>No own SEO title – Google shows the page title „%1$s“.</source>
+				<target>Kein eigener SEO-Titel – Google zeigt den Seitentitel „%1$s“.</target>
+			</trans-unit>
+			<trans-unit id="check.title_custom.missing.hint" approved="yes">
+				<source>Optional, if the page title already fits. Otherwise fill in „Title for search engines“ with a title that says what the page offers.</source>
+				<target>Optional, wenn der Seitentitel schon passt. Sonst Feld „Titel für Suchmaschinen“ ausfüllen: kurz sagen, was die Seite bietet.</target>
+			</trans-unit>
+			<trans-unit id="check.title_custom.set" approved="yes">
+				<source>Own SEO title is set.</source>
+				<target>Eigener SEO-Titel ist gesetzt.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length" approved="yes">
+				<source>Title length</source>
+				<target>Titellänge</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.empty" approved="yes">
+				<source>The page has no title.</source>
+				<target>Die Seite hat keinen Titel.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.empty.hint" approved="yes">
+				<source>Write a title of %1$s–%2$s characters.</source>
+				<target>Einen Titel mit %1$s–%2$s Zeichen schreiben.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.long_px" approved="yes">
+				<source>%1$s characters, %2$s px wide – Google cuts off after about %3$s px.</source>
+				<target>%1$s Zeichen, %2$s px breit – Google schneidet nach etwa %3$s px ab.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.long_px.hint" approved="yes">
+				<source>Shorten the title; put the important words first.</source>
+				<target>Titel kürzen, wichtige Wörter nach vorn.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.long" approved="yes">
+				<source>%1$s characters – recommended at most %2$s. The width still fits, so Google shows the whole title.</source>
+				<target>%1$s Zeichen – empfohlen sind höchstens %2$s. Die Breite passt noch, Google zeigt den Titel ganz.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.long.hint" approved="yes">
+				<source>Shorten the title.</source>
+				<target>Titel kürzen.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.short" approved="yes">
+				<source>Only %1$s characters – recommended at least %2$s.</source>
+				<target>Nur %1$s Zeichen – empfohlen sind mindestens %2$s.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.short.hint" approved="yes">
+				<source>Add what the page offers, e.g. place, target group or benefit.</source>
+				<target>Ergänzen, was die Seite bietet, z. B. Ort, Zielgruppe oder Nutzen.</target>
+			</trans-unit>
+			<trans-unit id="check.title_length.good" approved="yes">
+				<source>%1$s characters, %2$s of %3$s px.</source>
+				<target>%1$s Zeichen, %2$s von %3$s px.</target>
+			</trans-unit>
+			<trans-unit id="check.title_unique" approved="yes">
+				<source>Unique title</source>
+				<target>Eindeutiger Titel</target>
+			</trans-unit>
+			<trans-unit id="check.title_unique.unique" approved="yes">
+				<source>No other page uses this title.</source>
+				<target>Keine andere Seite nutzt diesen Titel.</target>
+			</trans-unit>
+			<trans-unit id="check.title_unique.duplicate" approved="yes">
+				<source>%1$s other page(s) have the same title: %2$s</source>
+				<target>%1$s andere Seite(n) haben denselben Titel: %2$s</target>
+			</trans-unit>
+			<trans-unit id="check.title_unique.duplicate.hint" approved="yes">
+				<source>Give every page its own title, otherwise the pages compete in search results.</source>
+				<target>Jeder Seite einen eigenen Titel geben, sonst konkurrieren die Seiten in den Suchergebnissen.</target>
+			</trans-unit>
+			<trans-unit id="check.description_set" approved="yes">
+				<source>Meta description</source>
+				<target>Meta-Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="check.description_set.automatic" approved="yes">
+				<source>No description entered – the page outputs an automatic one: „%1$s“.</source>
+				<target>Keine Beschreibung eingetragen – die Seite gibt automatisch eine aus: „%1$s“.</target>
+			</trans-unit>
+			<trans-unit id="check.description_set.automatic.hint" approved="yes">
+				<source>Write your own description for this page.</source>
+				<target>Eine eigene Beschreibung für diese Seite schreiben.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length" approved="yes">
+				<source>Description length</source>
+				<target>Länge der Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.empty" approved="yes">
+				<source>No meta description – Google picks some text from the page.</source>
+				<target>Keine Meta-Beschreibung – Google nimmt irgendeinen Text der Seite.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.empty.hint" approved="yes">
+				<source>Fill in „Description“ (%1$s–%2$s characters): what the visitor finds here and why to click.</source>
+				<target>Feld „Beschreibung“ ausfüllen (%1$s–%2$s Zeichen): was Besucher hier finden und warum sie klicken sollten.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.long_px" approved="yes">
+				<source>%1$s characters, %2$s px – Google cuts off after about %3$s px.</source>
+				<target>%1$s Zeichen, %2$s px – Google schneidet nach etwa %3$s px ab.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.long_px.hint" approved="yes">
+				<source>Shorten the description; the end is not shown.</source>
+				<target>Beschreibung kürzen, das Ende wird nicht angezeigt.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.long" approved="yes">
+				<source>%1$s characters – recommended at most %2$s. The width still fits, so Google shows the whole description.</source>
+				<target>%1$s Zeichen – empfohlen sind höchstens %2$s. Die Breite passt noch, Google zeigt die Beschreibung ganz.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.long.hint" approved="yes">
+				<source>Shorten the description.</source>
+				<target>Beschreibung kürzen.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.short" approved="yes">
+				<source>Only %1$s characters – recommended at least %2$s.</source>
+				<target>Nur %1$s Zeichen – empfohlen sind mindestens %2$s.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.short.hint" approved="yes">
+				<source>Describe the benefit in one or two sentences, with a call to action.</source>
+				<target>Den Nutzen in ein bis zwei Sätzen beschreiben, gern mit Handlungsaufforderung.</target>
+			</trans-unit>
+			<trans-unit id="check.description_length.good" approved="yes">
+				<source>%1$s characters, %2$s of %3$s px.</source>
+				<target>%1$s Zeichen, %2$s von %3$s px.</target>
+			</trans-unit>
+			<trans-unit id="check.description_unique" approved="yes">
+				<source>Unique description</source>
+				<target>Eindeutige Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="check.description_unique.unique" approved="yes">
+				<source>No other page uses this description.</source>
+				<target>Keine andere Seite nutzt diese Beschreibung.</target>
+			</trans-unit>
+			<trans-unit id="check.description_unique.duplicate" approved="yes">
+				<source>%1$s other page(s) have the same description: %2$s</source>
+				<target>%1$s andere Seite(n) haben dieselbe Beschreibung: %2$s</target>
+			</trans-unit>
+			<trans-unit id="check.description_unique.duplicate.hint" approved="yes">
+				<source>Write a description of its own for each page.</source>
+				<target>Für jede Seite eine eigene Beschreibung schreiben.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword" approved="yes">
+				<source>Focus keyword</source>
+				<target>Fokus-Keyword</target>
+			</trans-unit>
+			<trans-unit id="check.keyword.missing" approved="yes">
+				<source>No focus keyword set – keyword checks are skipped.</source>
+				<target>Kein Fokus-Keyword gesetzt – die Keyword-Prüfungen entfallen.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword.missing.hint" approved="yes">
+				<source>Enter the search term people should find this page with (e.g. „Fernstudium Pflege“).</source>
+				<target>Den Suchbegriff eintragen, mit dem man diese Seite finden soll (z. B. „Fernstudium Pflege“).</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_title" approved="yes">
+				<source>Keyword in title</source>
+				<target>Keyword im Titel</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_title.found" approved="yes">
+				<source>„%1$s“ is in the title.</source>
+				<target>„%1$s“ steht im Titel.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_title.missing" approved="yes">
+				<source>„%1$s“ is not in the title.</source>
+				<target>„%1$s“ steht nicht im Titel.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_title.missing.hint" approved="yes">
+				<source>Use the keyword in the SEO title, preferably at the beginning.</source>
+				<target>Keyword in den SEO-Titel aufnehmen, am besten vorn.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_description" approved="yes">
+				<source>Keyword in description</source>
+				<target>Keyword in der Beschreibung</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_description.found" approved="yes">
+				<source>„%1$s“ is in the description.</source>
+				<target>„%1$s“ steht in der Beschreibung.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_description.missing" approved="yes">
+				<source>„%1$s“ is not in the description.</source>
+				<target>„%1$s“ steht nicht in der Beschreibung.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_description.missing.hint" approved="yes">
+				<source>Google highlights search terms in the description – use the keyword there.</source>
+				<target>Google hebt Suchbegriffe in der Beschreibung fett hervor – Keyword dort verwenden.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug" approved="yes">
+				<source>Keyword in URL</source>
+				<target>Keyword in der URL</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug.found" approved="yes">
+				<source>The URL contains „%1$s“.</source>
+				<target>Die URL enthält „%1$s“.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug.missing" approved="yes">
+				<source>The URL „%2$s“ does not contain „%1$s“.</source>
+				<target>Die URL „%2$s“ enthält „%1$s“ nicht.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug.missing.hint" approved="yes">
+				<source>Only for new pages: adjust the URL segment. Changing the URL of a published page needs a redirect.</source>
+				<target>Nur bei neuen Seiten: URL-Segment anpassen. Bei veröffentlichten Seiten braucht eine geänderte URL eine Weiterleitung.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1" approved="yes">
+				<source>Keyword in H1</source>
+				<target>Keyword in der H1</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1.found" approved="yes">
+				<source>The main heading contains „%1$s“.</source>
+				<target>Die Hauptüberschrift enthält „%1$s“.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1.missing" approved="yes">
+				<source>The main heading (H1) does not contain „%1$s“.</source>
+				<target>Die Hauptüberschrift (H1) enthält „%1$s“ nicht.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1.missing.hint" approved="yes">
+				<source>Use the keyword in the main heading of the page.</source>
+				<target>Keyword in die Hauptüberschrift der Seite aufnehmen.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro" approved="yes">
+				<source>Keyword in the introduction</source>
+				<target>Keyword in der Einleitung</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro.found" approved="yes">
+				<source>„%1$s“ appears in the first %2$s words.</source>
+				<target>„%1$s“ kommt in den ersten %2$s Wörtern vor.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro.missing" approved="yes">
+				<source>„%1$s“ does not appear in the first %2$s words.</source>
+				<target>„%1$s“ kommt in den ersten %2$s Wörtern nicht vor.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro.missing.hint" approved="yes">
+				<source>Mention the topic early in the first paragraph.</source>
+				<target>Das Thema früh im ersten Absatz nennen.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_density" approved="yes">
+				<source>Keyword density</source>
+				<target>Keyword-Dichte</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.good" approved="yes">
+				<source>%1$s %% (%2$s times).</source>
+				<target>%1$s %% (%2$s-mal).</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.low" approved="yes">
+				<source>%1$s %% (%2$s times) – recommended %3$s–%4$s %%.</source>
+				<target>%1$s %% (%2$s-mal) – empfohlen sind %3$s–%4$s %%.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.low.hint" approved="yes">
+				<source>Use the keyword (or the words of it) a few more times in the text – naturally.</source>
+				<target>Keyword (bzw. seine Wörter) noch ein paar Mal im Text verwenden – natürlich formuliert.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.high" approved="yes">
+				<source>%1$s %% (%2$s times) – more than %4$s %% looks like keyword stuffing.</source>
+				<target>%1$s %% (%2$s-mal) – mehr als %4$s %% wirkt wie Keyword-Stuffing.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.high.hint" approved="yes">
+				<source>Use synonyms instead of repeating the keyword.</source>
+				<target>Synonyme verwenden statt das Keyword zu wiederholen.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique" approved="yes">
+				<source>Keyword used once</source>
+				<target>Keyword nur einmal vergeben</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique.unique" approved="yes">
+				<source>No other page has this focus keyword.</source>
+				<target>Keine andere Seite hat dieses Fokus-Keyword.</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique.used" approved="yes">
+				<source>%1$s other page(s) use the same focus keyword: %2$s</source>
+				<target>%1$s andere Seite(n) nutzen dasselbe Fokus-Keyword: %2$s</target>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique.used.hint" approved="yes">
+				<source>Pages with the same keyword compete with each other. Choose a more specific keyword or merge the pages.</source>
+				<target>Seiten mit demselben Keyword konkurrieren miteinander. Spezifischeres Keyword wählen oder Seiten zusammenlegen.</target>
+			</trans-unit>
+			<trans-unit id="check.content" approved="yes">
+				<source>Content</source>
+				<target>Inhalt</target>
+			</trans-unit>
+			<trans-unit id="check.content.unsaved" approved="yes">
+				<source>The content is checked after saving.</source>
+				<target>Der Inhalt wird nach dem Speichern geprüft.</target>
+			</trans-unit>
+			<trans-unit id="check.h1" approved="yes">
+				<source>Main heading (H1)</source>
+				<target>Hauptüberschrift (H1)</target>
+			</trans-unit>
+			<trans-unit id="check.h1.none" approved="yes">
+				<source>The page has no H1 heading.</source>
+				<target>Die Seite hat keine H1-Überschrift.</target>
+			</trans-unit>
+			<trans-unit id="check.h1.none.hint" approved="yes">
+				<source>Give the first content element a header with the type „Heading 1“ (H1).</source>
+				<target>Dem ersten Inhaltselement eine Überschrift vom Typ „Überschrift 1“ (H1) geben.</target>
+			</trans-unit>
+			<trans-unit id="check.h1.one" approved="yes">
+				<source>Exactly one H1: „%1$s“.</source>
+				<target>Genau eine H1: „%1$s“.</target>
+			</trans-unit>
+			<trans-unit id="check.h1.unknown" approved="yes">
+				<source>No H1 in the content elements. Whether the page template outputs one can only be seen in the rendered page.</source>
+				<target>Keine H1 in den Inhaltselementen. Ob das Seiten-Template eine ausgibt, lässt sich nur an der gerenderten Seite sehen.</target>
+			</trans-unit>
+			<trans-unit id="check.h1.many" approved="yes">
+				<source>%1$s H1 headings: %2$s</source>
+				<target>%1$s H1-Überschriften: %2$s</target>
+			</trans-unit>
+			<trans-unit id="check.h1.many.hint" approved="yes">
+				<source>Use H1 only once; make the other headings H2 or H3.</source>
+				<target>H1 nur einmal verwenden, die übrigen Überschriften zu H2 oder H3 machen.</target>
+			</trans-unit>
+			<trans-unit id="check.headings" approved="yes">
+				<source>Heading structure</source>
+				<target>Überschriften-Gliederung</target>
+			</trans-unit>
+			<trans-unit id="check.headings.good" approved="yes">
+				<source>%1$s headings in a clean order.</source>
+				<target>%1$s Überschriften in sauberer Reihenfolge.</target>
+			</trans-unit>
+			<trans-unit id="check.headings.skip" approved="yes">
+				<source>Levels are skipped: %1$s</source>
+				<target>Ebenen werden übersprungen: %1$s</target>
+			</trans-unit>
+			<trans-unit id="check.headings.skip.hint" approved="yes">
+				<source>Do not skip levels (H2 after H1, H3 after H2) – this helps screen readers and search engines.</source>
+				<target>Keine Ebene überspringen (nach H1 kommt H2, nach H2 H3) – das hilft Screenreadern und Suchmaschinen.</target>
+			</trans-unit>
+			<trans-unit id="check.headings.empty" approved="yes">
+				<source>%1$s empty heading(s).</source>
+				<target>%1$s leere Überschrift(en).</target>
+			</trans-unit>
+			<trans-unit id="check.headings.empty.hint" approved="yes">
+				<source>Remove empty headings or fill them.</source>
+				<target>Leere Überschriften entfernen oder füllen.</target>
+			</trans-unit>
+			<trans-unit id="check.headings.no_sub" approved="yes">
+				<source>%1$s words without subheadings.</source>
+				<target>%1$s Wörter ohne Zwischenüberschrift.</target>
+			</trans-unit>
+			<trans-unit id="check.headings.no_sub.hint" approved="yes">
+				<source>Structure longer texts with H2 subheadings.</source>
+				<target>Längere Texte mit H2-Zwischenüberschriften gliedern.</target>
+			</trans-unit>
+			<trans-unit id="check.text_length" approved="yes">
+				<source>Text length</source>
+				<target>Textlänge</target>
+			</trans-unit>
+			<trans-unit id="check.text_length.good" approved="yes">
+				<source>%1$s words.</source>
+				<target>%1$s Wörter.</target>
+			</trans-unit>
+			<trans-unit id="check.text_length.short" approved="yes">
+				<source>Only %1$s words – recommended at least %2$s.</source>
+				<target>Nur %1$s Wörter – empfohlen sind mindestens %2$s.</target>
+			</trans-unit>
+			<trans-unit id="check.text_length.short.hint" approved="yes">
+				<source>Add useful information: questions of the target group, procedure, requirements, contact.</source>
+				<target>Nützliche Informationen ergänzen: Fragen der Zielgruppe, Ablauf, Voraussetzungen, Kontakt.</target>
+			</trans-unit>
+			<trans-unit id="check.images" approved="yes">
+				<source>Image alternative texts</source>
+				<target>Alternativtexte der Bilder</target>
+			</trans-unit>
+			<trans-unit id="check.images.none" approved="yes">
+				<source>The content has no images.</source>
+				<target>Der Inhalt hat keine Bilder.</target>
+			</trans-unit>
+			<trans-unit id="check.images.good" approved="yes">
+				<source>All %1$s images have an alternative text.</source>
+				<target>Alle %1$s Bilder haben einen Alternativtext.</target>
+			</trans-unit>
+			<trans-unit id="check.images.missing" approved="yes">
+				<source>%1$s of %2$s images have no alternative text (%3$s).</source>
+				<target>%1$s von %2$s Bildern haben keinen Alternativtext (%3$s).</target>
+			</trans-unit>
+			<trans-unit id="check.images.missing.hint" approved="yes">
+				<source>Add a short description in the image settings („Alternative text“) or in the file list (metadata).</source>
+				<target>Kurze Bildbeschreibung im Bild („Alternativer Text“) oder in der Dateiliste (Metadaten) eintragen.</target>
+			</trans-unit>
+			<trans-unit id="check.links_internal" approved="yes">
+				<source>Internal links</source>
+				<target>Interne Links</target>
+			</trans-unit>
+			<trans-unit id="check.links_internal.good" approved="yes">
+				<source>%1$s link(s) to other pages of the website.</source>
+				<target>%1$s Link(s) zu anderen Seiten der Website.</target>
+			</trans-unit>
+			<trans-unit id="check.links_internal.few" approved="yes">
+				<source>%1$s internal link(s) – recommended at least %2$s.</source>
+				<target>%1$s interne(r) Link(s) – empfohlen ist mindestens %2$s.</target>
+			</trans-unit>
+			<trans-unit id="check.links_internal.few.hint" approved="yes">
+				<source>Link related pages of your website in the text.</source>
+				<target>Im Text auf passende eigene Seiten verlinken.</target>
+			</trans-unit>
+			<trans-unit id="check.links_external" approved="yes">
+				<source>External links</source>
+				<target>Externe Links</target>
+			</trans-unit>
+			<trans-unit id="check.links_external.good" approved="yes">
+				<source>%1$s link(s) to other websites.</source>
+				<target>%1$s Link(s) zu anderen Websites.</target>
+			</trans-unit>
+			<trans-unit id="check.links_external.none" approved="yes">
+				<source>No links to other websites.</source>
+				<target>Keine Links zu anderen Websites.</target>
+			</trans-unit>
+			<trans-unit id="check.links_external.few" approved="yes">
+				<source>%1$s external link(s) – recommended at least %2$s.</source>
+				<target>%1$s externe(r) Link(s) – empfohlen ist mindestens %2$s.</target>
+			</trans-unit>
+			<trans-unit id="check.links_external.few.hint" approved="yes">
+				<source>Link trustworthy sources where it helps the reader.</source>
+				<target>Auf vertrauenswürdige Quellen verlinken, wo es dem Leser hilft.</target>
+			</trans-unit>
+			<trans-unit id="check.link_texts" approved="yes">
+				<source>Link texts</source>
+				<target>Linktexte</target>
+			</trans-unit>
+			<trans-unit id="check.link_texts.good" approved="yes">
+				<source>All link texts are meaningful.</source>
+				<target>Alle Linktexte sind aussagekräftig.</target>
+			</trans-unit>
+			<trans-unit id="check.link_texts.generic" approved="yes">
+				<source>%1$s link(s) with a meaningless text: %2$s</source>
+				<target>%1$s Link(s) mit nichtssagendem Text: %2$s</target>
+			</trans-unit>
+			<trans-unit id="check.link_texts.generic.hint" approved="yes">
+				<source>Say where the link leads („Application deadlines“ instead of „here“).</source>
+				<target>Sagen, wohin der Link führt („Bewerbungsfristen“ statt „hier“).</target>
+			</trans-unit>
+			<trans-unit id="check.slug" approved="yes">
+				<source>URL</source>
+				<target>URL</target>
+			</trans-unit>
+			<trans-unit id="check.slug.home" approved="yes">
+				<source>Start page.</source>
+				<target>Startseite.</target>
+			</trans-unit>
+			<trans-unit id="check.slug.good" approved="yes">
+				<source>Short and clean (%1$s characters).</source>
+				<target>Kurz und sauber (%1$s Zeichen).</target>
+			</trans-unit>
+			<trans-unit id="check.slug.long" approved="yes">
+				<source>%1$s characters – recommended at most %2$s.</source>
+				<target>%1$s Zeichen – empfohlen sind höchstens %2$s.</target>
+			</trans-unit>
+			<trans-unit id="check.slug.long.hint" approved="yes">
+				<source>Only for new pages: shorten the URL segment. Changed URLs of published pages need a redirect.</source>
+				<target>Nur bei neuen Seiten: URL-Segment kürzen. Geänderte URLs veröffentlichter Seiten brauchen eine Weiterleitung.</target>
+			</trans-unit>
+			<trans-unit id="check.slug_chars" approved="yes">
+				<source>URL characters</source>
+				<target>Zeichen in der URL</target>
+			</trans-unit>
+			<trans-unit id="check.slug_chars.chars" approved="yes">
+				<source>The URL „%1$s“ contains umlauts, capital letters or special characters.</source>
+				<target>Die URL „%1$s“ enthält Umlaute, Großbuchstaben oder Sonderzeichen.</target>
+			</trans-unit>
+			<trans-unit id="check.slug_chars.chars.hint" approved="yes">
+				<source>Use only a–z, 0–9 and hyphens (ä → ae).</source>
+				<target>Nur a–z, 0–9 und Bindestriche verwenden (ä → ae).</target>
+			</trans-unit>
+			<trans-unit id="check.slug_stopwords" approved="yes">
+				<source>Filler words in the URL</source>
+				<target>Füllwörter in der URL</target>
+			</trans-unit>
+			<trans-unit id="check.slug_stopwords.stopwords" approved="yes">
+				<source>The URL contains filler words: %1$s</source>
+				<target>Die URL enthält Füllwörter: %1$s</target>
+			</trans-unit>
+			<trans-unit id="check.slug_stopwords.stopwords.hint" approved="yes">
+				<source>Only for new pages: leave out filler words in the URL segment.</source>
+				<target>Nur bei neuen Seiten: Füllwörter im URL-Segment weglassen.</target>
+			</trans-unit>
+			<trans-unit id="check.robots" approved="yes">
+				<source>Indexing</source>
+				<target>Indexierung</target>
+			</trans-unit>
+			<trans-unit id="check.robots.index" approved="yes">
+				<source>Search engines may index the page.</source>
+				<target>Suchmaschinen dürfen die Seite aufnehmen.</target>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex" approved="yes">
+				<source>„No index“ is set – the page does not appear in search results.</source>
+				<target>„Nicht indexieren“ ist gesetzt – die Seite erscheint nicht in Suchergebnissen.</target>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex.hint" approved="yes">
+				<source>Intended? Then switch on „Do not rate this page“. Otherwise remove the option in the tab SEO.</source>
+				<target>Gewollt? Dann „Seite nicht bewerten“ einschalten. Sonst die Option im Reiter SEO entfernen.</target>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex_rendered" approved="yes">
+				<source>The page outputs „%1$s“ – it does not appear in search results.</source>
+				<target>Die Seite gibt „%1$s“ aus – sie erscheint nicht in Suchergebnissen.</target>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex_rendered.hint" approved="yes">
+				<source>The template or TypoScript sets noindex. Ask the administrator.</source>
+				<target>Template oder TypoScript setzen noindex. Bitte Administrator fragen.</target>
+			</trans-unit>
+			<trans-unit id="check.robots.nofollow" approved="yes">
+				<source>„No follow“ is set – search engines do not follow the links.</source>
+				<target>„Nofollow“ ist gesetzt – Suchmaschinen folgen den Links nicht.</target>
+			</trans-unit>
+			<trans-unit id="check.robots.nofollow.hint" approved="yes">
+				<source>Usually not needed for normal pages.</source>
+				<target>Bei normalen Seiten meist nicht nötig.</target>
+			</trans-unit>
+			<trans-unit id="check.canonical" approved="yes">
+				<source>Canonical URL</source>
+				<target>Kanonische URL</target>
+			</trans-unit>
+			<trans-unit id="check.canonical.self" approved="yes">
+				<source>The page points to itself as the original.</source>
+				<target>Die Seite verweist auf sich selbst als Original.</target>
+			</trans-unit>
+			<trans-unit id="check.canonical.other" approved="yes">
+				<source>Canonical URL points to „%1$s“ – this page itself will not rank.</source>
+				<target>Die kanonische URL zeigt auf „%1$s“ – diese Seite selbst wird nicht ranken.</target>
+			</trans-unit>
+			<trans-unit id="check.canonical.conflict" approved="yes">
+				<source>„No index“ together with a canonical URL („%1$s“) sends contradicting signals.</source>
+				<target>„Nicht indexieren“ zusammen mit einer kanonischen URL („%1$s“) sendet widersprüchliche Signale.</target>
+			</trans-unit>
+			<trans-unit id="check.canonical.conflict.hint" approved="yes">
+				<source>Use either noindex or a canonical URL, not both.</source>
+				<target>Entweder noindex oder kanonische URL verwenden, nicht beides.</target>
+			</trans-unit>
+			<trans-unit id="check.canonical.differs" approved="yes">
+				<source>The page outputs a canonical URL to another address: %1$s</source>
+				<target>Die Seite gibt eine kanonische URL auf eine andere Adresse aus: %1$s</target>
+			</trans-unit>
+			<trans-unit id="check.canonical.differs.hint" approved="yes">
+				<source>Check whether that is intended (e.g. duplicate content).</source>
+				<target>Prüfen, ob das gewollt ist (z. B. doppelte Inhalte).</target>
+			</trans-unit>
+			<trans-unit id="check.og_image" approved="yes">
+				<source>Social media image</source>
+				<target>Bild für Social Media</target>
+			</trans-unit>
+			<trans-unit id="check.og_image.set" approved="yes">
+				<source>An Open Graph image is set.</source>
+				<target>Ein Open-Graph-Bild ist gesetzt.</target>
+			</trans-unit>
+			<trans-unit id="check.og_image.rendered" approved="yes">
+				<source>The page outputs an Open Graph image.</source>
+				<target>Die Seite gibt ein Open-Graph-Bild aus.</target>
+			</trans-unit>
+			<trans-unit id="check.og_image.missing" approved="yes">
+				<source>No image for sharing (Open Graph) – shared links appear without a picture.</source>
+				<target>Kein Bild zum Teilen (Open Graph) – geteilte Links erscheinen ohne Vorschaubild.</target>
+			</trans-unit>
+			<trans-unit id="check.og_image.missing.hint" approved="yes">
+				<source>Add an image in the tab „Social media“ (1200 × 630 px).</source>
+				<target>Im Reiter „Social Media“ ein Bild hinterlegen (1200 × 630 px).</target>
+			</trans-unit>
+			<trans-unit id="check.og_title" approved="yes">
+				<source>Social media title</source>
+				<target>Titel für Social Media</target>
+			</trans-unit>
+			<trans-unit id="check.og_title.set" approved="yes">
+				<source>Own title for sharing: „%1$s“.</source>
+				<target>Eigener Titel zum Teilen: „%1$s“.</target>
+			</trans-unit>
+			<trans-unit id="check.og_title.fallback" approved="yes">
+				<source>No own Open Graph title – the SEO title is used.</source>
+				<target>Kein eigener Open-Graph-Titel – der SEO-Titel wird verwendet.</target>
+			</trans-unit>
+			<trans-unit id="check.readability" approved="yes">
+				<source>Readability</source>
+				<target>Lesbarkeit</target>
+			</trans-unit>
+			<trans-unit id="check.readability.too_short" approved="yes">
+				<source>Only %1$s words of running text – too little to rate readability.</source>
+				<target>Nur %1$s Wörter Fließtext – zu wenig, um die Lesbarkeit zu bewerten.</target>
+			</trans-unit>
+			<trans-unit id="check.flesch" approved="yes">
+				<source>Flesch reading ease</source>
+				<target>Flesch-Lesbarkeit</target>
+			</trans-unit>
+			<trans-unit id="check.flesch.easy" approved="yes">
+				<source>%1$s – easy to read.</source>
+				<target>%1$s – leicht verständlich.</target>
+			</trans-unit>
+			<trans-unit id="check.flesch.medium" approved="yes">
+				<source>%1$s – fairly easy to read.</source>
+				<target>%1$s – mittelschwer, gut lesbar.</target>
+			</trans-unit>
+			<trans-unit id="check.flesch.medium.hint" approved="yes">
+				<source></source>
+				<target></target>
+			</trans-unit>
+			<trans-unit id="check.flesch.hard" approved="yes">
+				<source>%1$s – hard to read (target: %2$s or more).</source>
+				<target>%1$s – schwer lesbar (Ziel: ab %2$s).</target>
+			</trans-unit>
+			<trans-unit id="check.flesch.hard.hint" approved="yes">
+				<source>Shorter sentences and shorter words make the text easier.</source>
+				<target>Kürzere Sätze und kürzere Wörter machen den Text leichter.</target>
+			</trans-unit>
+			<trans-unit id="check.flesch.very_hard" approved="yes">
+				<source>%1$s – very hard to read (target: %2$s or more).</source>
+				<target>%1$s – sehr schwer lesbar (Ziel: ab %2$s).</target>
+			</trans-unit>
+			<trans-unit id="check.flesch.very_hard.hint" approved="yes">
+				<source>Split long sentences, replace long compound words and technical terms where possible.</source>
+				<target>Lange Sätze teilen, lange Wortzusammensetzungen und Fachwörter wo möglich ersetzen.</target>
+			</trans-unit>
+			<trans-unit id="check.sentence_length" approved="yes">
+				<source>Sentence length</source>
+				<target>Satzlänge</target>
+			</trans-unit>
+			<trans-unit id="check.sentence_length.good" approved="yes">
+				<source>%1$s %% of sentences have more than %2$s words.</source>
+				<target>%1$s %% der Sätze haben mehr als %2$s Wörter.</target>
+			</trans-unit>
+			<trans-unit id="check.sentence_length.long" approved="yes">
+				<source>%1$s %% of sentences have more than %2$s words (target: at most %3$s %%).</source>
+				<target>%1$s %% der Sätze haben mehr als %2$s Wörter (Ziel: höchstens %3$s %%).</target>
+			</trans-unit>
+			<trans-unit id="check.sentence_length.long.hint" approved="yes">
+				<source>Split long sentences into two.</source>
+				<target>Lange Sätze in zwei teilen.</target>
+			</trans-unit>
+			<trans-unit id="check.passive" approved="yes">
+				<source>Passive voice</source>
+				<target>Passiv</target>
+			</trans-unit>
+			<trans-unit id="check.passive.good" approved="yes">
+				<source>%1$s %% of sentences in passive voice.</source>
+				<target>%1$s %% der Sätze im Passiv.</target>
+			</trans-unit>
+			<trans-unit id="check.passive.many" approved="yes">
+				<source>%1$s %% of sentences in passive voice (target: at most %2$s %%).</source>
+				<target>%1$s %% der Sätze im Passiv (Ziel: höchstens %2$s %%).</target>
+			</trans-unit>
+			<trans-unit id="check.passive.many.hint" approved="yes">
+				<source>Say who does something: „We check your application“ instead of „Your application is checked“.</source>
+				<target>Sagen, wer handelt: „Wir prüfen Ihre Bewerbung“ statt „Ihre Bewerbung wird geprüft“.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

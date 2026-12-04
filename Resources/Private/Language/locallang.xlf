@@ -1,0 +1,1019 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:mignuti_seo/Resources/Private/Language/locallang.xlf" product-name="mignuti_seo">
+		<header/>
+		<body>
+			<trans-unit id="status.good">
+				<source>Good</source>
+			</trans-unit>
+			<trans-unit id="status.ok">
+				<source>Needs improvement</source>
+			</trans-unit>
+			<trans-unit id="status.bad">
+				<source>Problems</source>
+			</trans-unit>
+			<trans-unit id="status.none">
+				<source>Not checked yet</source>
+			</trans-unit>
+			<trans-unit id="status.skip">
+				<source>Not rated</source>
+			</trans-unit>
+			<trans-unit id="status.checking">
+				<source>Checking …</source>
+			</trans-unit>
+			<trans-unit id="status.error">
+				<source>Check failed</source>
+			</trans-unit>
+			<trans-unit id="icon.good">
+				<source>Good</source>
+			</trans-unit>
+			<trans-unit id="icon.ok">
+				<source>Improvement</source>
+			</trans-unit>
+			<trans-unit id="icon.bad">
+				<source>Problem</source>
+			</trans-unit>
+			<trans-unit id="icon.info">
+				<source>Note</source>
+			</trans-unit>
+			<trans-unit id="ui.region">
+				<source>SEO check</source>
+			</trans-unit>
+			<trans-unit id="ui.refresh">
+				<source>Check again</source>
+			</trans-unit>
+			<trans-unit id="ui.desktop">
+				<source>Desktop</source>
+			</trans-unit>
+			<trans-unit id="ui.mobile">
+				<source>Mobile</source>
+			</trans-unit>
+			<trans-unit id="ui.preview">
+				<source>Google preview</source>
+			</trans-unit>
+			<trans-unit id="ui.previewOf">
+				<source>Google search result preview</source>
+			</trans-unit>
+			<trans-unit id="ui.titleMeter">
+				<source>Title width</source>
+			</trans-unit>
+			<trans-unit id="ui.descriptionMeter">
+				<source>Description width</source>
+			</trans-unit>
+			<trans-unit id="ui.unsaved">
+				<source>Save the page once – then the content is checked as well. The preview already updates while you type.</source>
+			</trans-unit>
+			<trans-unit id="ui.score">
+				<source>Score</source>
+			</trans-unit>
+			<trans-unit id="ui.showGood">
+				<source>Show passed checks</source>
+			</trans-unit>
+			<trans-unit id="ui.hint">
+				<source>Tip</source>
+			</trans-unit>
+			<trans-unit id="ui.checks">
+				<source>Checks</source>
+			</trans-unit>
+			<trans-unit id="ui.noDescription">
+				<source>No meta description – Google picks some text from the page.</source>
+			</trans-unit>
+			<trans-unit id="ui.untitled">
+				<source>(no title)</source>
+			</trans-unit>
+			<trans-unit id="summary">
+				<source>%1$s problems, %2$s improvements</source>
+			</trans-unit>
+			<trans-unit id="group.snippet">
+				<source>Title and description</source>
+			</trans-unit>
+			<trans-unit id="group.keyword">
+				<source>Focus keyword</source>
+			</trans-unit>
+			<trans-unit id="group.content">
+				<source>Content and structure</source>
+			</trans-unit>
+			<trans-unit id="group.links">
+				<source>Images and links</source>
+			</trans-unit>
+			<trans-unit id="group.technical">
+				<source>URL, indexing, social media</source>
+			</trans-unit>
+			<trans-unit id="group.readability">
+				<source>Readability</source>
+			</trans-unit>
+			<trans-unit id="note.records">
+				<source>The rendered page could not be fetched (%s), so the content elements were checked instead. Headings of the page template and the browser title are not included.</source>
+			</trans-unit>
+			<trans-unit id="note.scope">
+				<source>The content area „%s“ was not found in the page – the whole page including menu and footer was checked. Adjust the setting contentSelector.</source>
+			</trans-unit>
+			<trans-unit id="note.skip.skip">
+				<source>„Do not rate this page“ is switched on.</source>
+			</trans-unit>
+			<trans-unit id="note.skip.doktype">
+				<source>This page type is not rated (only normal pages).</source>
+			</trans-unit>
+			<trans-unit id="error.not_found">
+				<source>Page not found.</source>
+			</trans-unit>
+			<trans-unit id="error.no_site">
+				<source>The page belongs to no site configuration.</source>
+			</trans-unit>
+			<trans-unit id="error.access">
+				<source>No access to this page.</source>
+			</trans-unit>
+			<trans-unit id="box.title">
+				<source>SEO: %1$s (%2$s/100)</source>
+			</trans-unit>
+			<trans-unit id="box.analyzed">
+				<source>checked %s</source>
+			</trans-unit>
+			<trans-unit id="box.updating">
+				<source>Content changed – checking again …</source>
+			</trans-unit>
+			<trans-unit id="box.first">
+				<source>This page is being checked …</source>
+			</trans-unit>
+			<trans-unit id="box.failed">
+				<source>The check could not be renewed.</source>
+			</trans-unit>
+			<trans-unit id="box.more">
+				<source>… and %s more</source>
+			</trans-unit>
+			<trans-unit id="box.edit">
+				<source>SEO details</source>
+			</trans-unit>
+			<trans-unit id="box.overview">
+				<source>Overview of all pages</source>
+			</trans-unit>
+			<trans-unit id="module.title">
+				<source>SEO traffic light</source>
+			</trans-unit>
+			<trans-unit id="module.intro">
+				<source>All pages below the page selected in the page tree. Click a page title to open its page properties (tab SEO) with the snippet preview and all hints.</source>
+			</trans-unit>
+			<trans-unit id="module.selectPage">
+				<source>Please select a page in the page tree.</source>
+			</trans-unit>
+			<trans-unit id="module.filter">
+				<source>Filter</source>
+			</trans-unit>
+			<trans-unit id="module.status">
+				<source>Status</source>
+			</trans-unit>
+			<trans-unit id="module.language">
+				<source>Language</source>
+			</trans-unit>
+			<trans-unit id="module.all">
+				<source>All</source>
+			</trans-unit>
+			<trans-unit id="module.search">
+				<source>Search</source>
+			</trans-unit>
+			<trans-unit id="module.apply">
+				<source>Filter</source>
+			</trans-unit>
+			<trans-unit id="module.reset">
+				<source>Reset</source>
+			</trans-unit>
+			<trans-unit id="module.analyzeStale">
+				<source>Check new and changed pages (%s)</source>
+			</trans-unit>
+			<trans-unit id="module.analyzeAll">
+				<source>Check all pages again</source>
+			</trans-unit>
+			<trans-unit id="module.export">
+				<source>CSV export</source>
+			</trans-unit>
+			<trans-unit id="module.page">
+				<source>Page</source>
+			</trans-unit>
+			<trans-unit id="module.score">
+				<source>Score</source>
+			</trans-unit>
+			<trans-unit id="module.issues">
+				<source>Open points</source>
+			</trans-unit>
+			<trans-unit id="module.keyword">
+				<source>Focus keyword</source>
+			</trans-unit>
+			<trans-unit id="module.analyzed">
+				<source>Checked</source>
+			</trans-unit>
+			<trans-unit id="module.stale">
+				<source>changed since</source>
+			</trans-unit>
+			<trans-unit id="module.edit">
+				<source>Edit</source>
+			</trans-unit>
+			<trans-unit id="module.empty">
+				<source>No pages match the filter.</source>
+			</trans-unit>
+			<trans-unit id="module.hidden">
+				<source>hidden</source>
+			</trans-unit>
+			<trans-unit id="module.noindex">
+				<source>noindex</source>
+			</trans-unit>
+			<trans-unit id="module.truncated">
+				<source>Only the first 3000 pages are shown. Select a page further down in the page tree.</source>
+			</trans-unit>
+			<trans-unit id="module.more">
+				<source>… and %s more</source>
+			</trans-unit>
+			<trans-unit id="module.thresholds">
+				<source>Thresholds in use (site settings mignutiSeo.* / constants plugin.tx_mignutiseo.*)</source>
+			</trans-unit>
+			<trans-unit id="module.continue">
+				<source>Continue (%s left)</source>
+			</trans-unit>
+			<trans-unit id="module.done">
+				<source>%s pages checked.</source>
+			</trans-unit>
+			<trans-unit id="module.records">
+				<source>Detail pages of records</source>
+			</trans-unit>
+			<trans-unit id="module.recordsIntro">
+				<source>Pages that one plugin renders for many records (study programmes, news …), configured in the site settings (mignutiRecordPages). Title, description and text come from the record or the plugin template – edit them there, not in the page properties of the plugin page.</source>
+			</trans-unit>
+			<trans-unit id="module.recordsEmpty">
+				<source>No detail pages match the filter.</source>
+			</trans-unit>
+			<trans-unit id="module.view">
+				<source>View page</source>
+			</trans-unit>
+			<trans-unit id="module.editRecord">
+				<source>Edit record</source>
+			</trans-unit>
+			<trans-unit id="module.newtab">
+				<source>opens in a new tab</source>
+			</trans-unit>
+			<trans-unit id="module.words">
+				<source>Words</source>
+			</trans-unit>
+			<trans-unit id="module.flesch">
+				<source>Flesch</source>
+			</trans-unit>
+			<trans-unit id="csv.uid">
+				<source>Page uid</source>
+			</trans-unit>
+			<trans-unit id="csv.language">
+				<source>Language</source>
+			</trans-unit>
+			<trans-unit id="csv.title">
+				<source>Page title</source>
+			</trans-unit>
+			<trans-unit id="csv.slug">
+				<source>URL segment</source>
+			</trans-unit>
+			<trans-unit id="csv.status">
+				<source>Status</source>
+			</trans-unit>
+			<trans-unit id="csv.score">
+				<source>Score</source>
+			</trans-unit>
+			<trans-unit id="csv.problems">
+				<source>Problems</source>
+			</trans-unit>
+			<trans-unit id="csv.improvements">
+				<source>Improvements</source>
+			</trans-unit>
+			<trans-unit id="csv.focus_keyword">
+				<source>Focus keyword</source>
+			</trans-unit>
+			<trans-unit id="csv.title_chars">
+				<source>Title characters</source>
+			</trans-unit>
+			<trans-unit id="csv.description_chars">
+				<source>Description characters</source>
+			</trans-unit>
+			<trans-unit id="csv.words">
+				<source>Words</source>
+			</trans-unit>
+			<trans-unit id="csv.flesch">
+				<source>Flesch reading ease</source>
+			</trans-unit>
+			<trans-unit id="csv.issues">
+				<source>Open points</source>
+			</trans-unit>
+			<trans-unit id="csv.analyzed">
+				<source>Checked</source>
+			</trans-unit>
+			<trans-unit id="brand.summary">
+				<source>Quick start &amp; help</source>
+			</trans-unit>
+			<trans-unit id="brand.docs">
+				<source>Help &amp; documentation</source>
+			</trans-unit>
+			<trans-unit id="brand.support">
+				<source>Contact support</source>
+			</trans-unit>
+			<trans-unit id="brand.newtab">
+				<source>(opens in a new tab)</source>
+			</trans-unit>
+			<trans-unit id="brand.by">
+				<source>a product of</source>
+			</trans-unit>
+			<trans-unit id="brand.helpcontact">
+				<source>Help &amp; contact</source>
+			</trans-unit>
+			<trans-unit id="brand.step1">
+				<source>Open a page in the page properties – the traffic light on the “SEO” tab shows what is missing.</source>
+			</trans-unit>
+			<trans-unit id="brand.step2">
+				<source>This module lists all pages below the selected page with their traffic light; export the list as CSV.</source>
+			</trans-unit>
+			<trans-unit id="brand.step3">
+				<source>Adjust the thresholds to your own guidelines in the site settings (mignutiSeo.*).</source>
+			</trans-unit>
+			<trans-unit id="field.seo_title">
+				<source>SEO title</source>
+			</trans-unit>
+			<trans-unit id="field.description">
+				<source>Meta description</source>
+			</trans-unit>
+			<trans-unit id="field.tx_mignutiseo_keyword">
+				<source>Focus keyword</source>
+			</trans-unit>
+			<trans-unit id="field.no_index">
+				<source>Hide from search engines (noindex)</source>
+			</trans-unit>
+			<trans-unit id="field.og_title">
+				<source>Open Graph title</source>
+			</trans-unit>
+			<trans-unit id="field.og_description">
+				<source>Open Graph description</source>
+			</trans-unit>
+			<trans-unit id="edit.column">
+				<source>Meta data</source>
+			</trans-unit>
+			<trans-unit id="edit.open">
+				<source>Edit</source>
+			</trans-unit>
+			<trans-unit id="edit.close">
+				<source>Close</source>
+			</trans-unit>
+			<trans-unit id="edit.save">
+				<source>Save</source>
+			</trans-unit>
+			<trans-unit id="edit.cancel">
+				<source>Cancel</source>
+			</trans-unit>
+			<trans-unit id="edit.saving">
+				<source>Saving and checking …</source>
+			</trans-unit>
+			<trans-unit id="edit.readonly">
+				<source>You may not change this field.</source>
+			</trans-unit>
+			<trans-unit id="edit.readonlyL10n">
+				<source>Taken from the default language.</source>
+			</trans-unit>
+			<trans-unit id="edit.region">
+				<source>Edit meta data</source>
+			</trans-unit>
+			<trans-unit id="edit.fallbackTitle">
+				<source>Empty: the page title is used.</source>
+			</trans-unit>
+			<trans-unit id="edit.noindexHint">
+				<source>Search engines then do not show this page.</source>
+			</trans-unit>
+			<trans-unit id="edit.error.network">
+				<source>Could not save – please try again.</source>
+			</trans-unit>
+			<trans-unit id="edit.error.token">
+				<source>The session has expired – please reload the module.</source>
+			</trans-unit>
+			<trans-unit id="edit.error.feature">
+				<source>Editing in the list is part of Mignuti SEO Pro.</source>
+			</trans-unit>
+			<trans-unit id="edit.error.save">
+				<source>The page could not be saved:</source>
+			</trans-unit>
+			<trans-unit id="edit.chars">
+				<source>%1$s characters · %2$s / %3$s px</source>
+			</trans-unit>
+			<trans-unit id="edit.over">
+				<source>too long</source>
+			</trans-unit>
+			<trans-unit id="edit.under">
+				<source>too short</source>
+			</trans-unit>
+			<trans-unit id="edit.more">
+				<source>… and %s more</source>
+			</trans-unit>
+			<trans-unit id="edit.saved">
+				<source>Saved – traffic light: %1$s (%2$s)</source>
+			</trans-unit>
+			<trans-unit id="edit.savedWorkspace">
+				<source>Saved in the workspace – traffic light with the new values: %1$s (%2$s). The stored check stays the one of the live page.</source>
+			</trans-unit>
+			<trans-unit id="edit.unchanged">
+				<source>Nothing changed.</source>
+			</trans-unit>
+			<trans-unit id="edit.workspace">
+				<source>You are working in a workspace: changes made here are saved as workspace versions and go live when the workspace is published. Traffic light and checks show the live pages.</source>
+			</trans-unit>
+			<trans-unit id="import.title">
+				<source>CSV import of meta data</source>
+			</trans-unit>
+			<trans-unit id="import.intro">
+				<source>Export the list as CSV, change SEO title, description, focus keyword, noindex or Open Graph texts in a spreadsheet and import the file again. You see every change before anything is saved.</source>
+			</trans-unit>
+			<trans-unit id="import.hint">
+				<source>Matched by page uid (and language, if the column is there). Only pages of the current list and only fields you may change; detail pages of records are skipped. At most %s MB.</source>
+			</trans-unit>
+			<trans-unit id="import.file">
+				<source>CSV file</source>
+			</trans-unit>
+			<trans-unit id="import.preview">
+				<source>Preview of the changes</source>
+			</trans-unit>
+			<trans-unit id="import.apply">
+				<source>Apply %s changes</source>
+			</trans-unit>
+			<trans-unit id="import.cancel">
+				<source>Discard</source>
+			</trans-unit>
+			<trans-unit id="import.summary">
+				<source>%1$s rows read: %2$s pages with %3$s changes, %4$s unchanged.</source>
+			</trans-unit>
+			<trans-unit id="import.skipped">
+				<source>%s detail pages of records skipped (maintain them in the record).</source>
+			</trans-unit>
+			<trans-unit id="import.none">
+				<source>The file contains no changes.</source>
+			</trans-unit>
+			<trans-unit id="import.problems">
+				<source>Not applied:</source>
+			</trans-unit>
+			<trans-unit id="import.line">
+				<source>Line</source>
+			</trans-unit>
+			<trans-unit id="import.field">
+				<source>Field</source>
+			</trans-unit>
+			<trans-unit id="import.old">
+				<source>Before</source>
+			</trans-unit>
+			<trans-unit id="import.new">
+				<source>New</source>
+			</trans-unit>
+			<trans-unit id="import.page">
+				<source>Page</source>
+			</trans-unit>
+			<trans-unit id="import.done">
+				<source>%1$s pages updated (%2$s fields). The values before the import are kept as a backup.</source>
+			</trans-unit>
+			<trans-unit id="import.backup">
+				<source>Download backup (CSV)</source>
+			</trans-unit>
+			<trans-unit id="import.undo">
+				<source>Undo import</source>
+			</trans-unit>
+			<trans-unit id="import.undone">
+				<source>The import was undone.</source>
+			</trans-unit>
+			<trans-unit id="import.empty">
+				<source>The file is empty.</source>
+			</trans-unit>
+			<trans-unit id="import.bool.1">
+				<source>yes (noindex)</source>
+			</trans-unit>
+			<trans-unit id="import.bool.0">
+				<source>no</source>
+			</trans-unit>
+			<trans-unit id="import.error.size">
+				<source>The file is larger than %s MB.</source>
+			</trans-unit>
+			<trans-unit id="import.error.upload">
+				<source>The file could not be uploaded.</source>
+			</trans-unit>
+			<trans-unit id="import.error.empty">
+				<source>The file is empty.</source>
+			</trans-unit>
+			<trans-unit id="import.error.noUid">
+				<source>No column with the page uid found – use the CSV export of this module as a template.</source>
+			</trans-unit>
+			<trans-unit id="import.error.noFields">
+				<source>No column with meta data found (SEO title, description, focus keyword, noindex, Open Graph).</source>
+			</trans-unit>
+			<trans-unit id="import.error.rows">
+				<source>More than %s rows – please split the file.</source>
+			</trans-unit>
+			<trans-unit id="import.problem.uid">
+				<source>No valid page uid.</source>
+			</trans-unit>
+			<trans-unit id="import.problem.duplicate">
+				<source>The page is already in line %s.</source>
+			</trans-unit>
+			<trans-unit id="import.problem.scope">
+				<source>The page is not in the current list (select a higher page in the page tree).</source>
+			</trans-unit>
+			<trans-unit id="import.problem.language">
+				<source>The language does not match the page (%s).</source>
+			</trans-unit>
+			<trans-unit id="import.problem.tooLong">
+				<source>%1$s: longer than %2$s characters.</source>
+			</trans-unit>
+			<trans-unit id="import.problem.readonly">
+				<source>%s: you may not change it.</source>
+			</trans-unit>
+			<trans-unit id="import.problem.changed">
+				<source>%s was changed in the meantime – not overwritten.</source>
+			</trans-unit>
+			<trans-unit id="csv.seo_title">
+				<source>SEO title</source>
+			</trans-unit>
+			<trans-unit id="csv.description">
+				<source>Meta description</source>
+			</trans-unit>
+			<trans-unit id="csv.no_index">
+				<source>noindex</source>
+			</trans-unit>
+			<trans-unit id="csv.og_title">
+				<source>Open Graph title</source>
+			</trans-unit>
+			<trans-unit id="csv.og_description">
+				<source>Open Graph description</source>
+			</trans-unit>
+			<trans-unit id="check.title_custom">
+				<source>SEO title</source>
+			</trans-unit>
+			<trans-unit id="check.title_custom.missing">
+				<source>No own SEO title – Google shows the page title „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.title_custom.missing.hint">
+				<source>Optional, if the page title already fits. Otherwise fill in „Title for search engines“ with a title that says what the page offers.</source>
+			</trans-unit>
+			<trans-unit id="check.title_custom.set">
+				<source>Own SEO title is set.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length">
+				<source>Title length</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.empty">
+				<source>The page has no title.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.empty.hint">
+				<source>Write a title of %1$s–%2$s characters.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.long_px">
+				<source>%1$s characters, %2$s px wide – Google cuts off after about %3$s px.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.long_px.hint">
+				<source>Shorten the title; put the important words first.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.long">
+				<source>%1$s characters – recommended at most %2$s. The width still fits, so Google shows the whole title.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.long.hint">
+				<source>Shorten the title.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.short">
+				<source>Only %1$s characters – recommended at least %2$s.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.short.hint">
+				<source>Add what the page offers, e.g. place, target group or benefit.</source>
+			</trans-unit>
+			<trans-unit id="check.title_length.good">
+				<source>%1$s characters, %2$s of %3$s px.</source>
+			</trans-unit>
+			<trans-unit id="check.title_unique">
+				<source>Unique title</source>
+			</trans-unit>
+			<trans-unit id="check.title_unique.unique">
+				<source>No other page uses this title.</source>
+			</trans-unit>
+			<trans-unit id="check.title_unique.duplicate">
+				<source>%1$s other page(s) have the same title: %2$s</source>
+			</trans-unit>
+			<trans-unit id="check.title_unique.duplicate.hint">
+				<source>Give every page its own title, otherwise the pages compete in search results.</source>
+			</trans-unit>
+			<trans-unit id="check.description_set">
+				<source>Meta description</source>
+			</trans-unit>
+			<trans-unit id="check.description_set.automatic">
+				<source>No description entered – the page outputs an automatic one: „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.description_set.automatic.hint">
+				<source>Write your own description for this page.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length">
+				<source>Description length</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.empty">
+				<source>No meta description – Google picks some text from the page.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.empty.hint">
+				<source>Fill in „Description“ (%1$s–%2$s characters): what the visitor finds here and why to click.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.long_px">
+				<source>%1$s characters, %2$s px – Google cuts off after about %3$s px.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.long_px.hint">
+				<source>Shorten the description; the end is not shown.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.long">
+				<source>%1$s characters – recommended at most %2$s. The width still fits, so Google shows the whole description.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.long.hint">
+				<source>Shorten the description.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.short">
+				<source>Only %1$s characters – recommended at least %2$s.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.short.hint">
+				<source>Describe the benefit in one or two sentences, with a call to action.</source>
+			</trans-unit>
+			<trans-unit id="check.description_length.good">
+				<source>%1$s characters, %2$s of %3$s px.</source>
+			</trans-unit>
+			<trans-unit id="check.description_unique">
+				<source>Unique description</source>
+			</trans-unit>
+			<trans-unit id="check.description_unique.unique">
+				<source>No other page uses this description.</source>
+			</trans-unit>
+			<trans-unit id="check.description_unique.duplicate">
+				<source>%1$s other page(s) have the same description: %2$s</source>
+			</trans-unit>
+			<trans-unit id="check.description_unique.duplicate.hint">
+				<source>Write a description of its own for each page.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword">
+				<source>Focus keyword</source>
+			</trans-unit>
+			<trans-unit id="check.keyword.missing">
+				<source>No focus keyword set – keyword checks are skipped.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword.missing.hint">
+				<source>Enter the search term people should find this page with (e.g. „Fernstudium Pflege“).</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_title">
+				<source>Keyword in title</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_title.found">
+				<source>„%1$s“ is in the title.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_title.missing">
+				<source>„%1$s“ is not in the title.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_title.missing.hint">
+				<source>Use the keyword in the SEO title, preferably at the beginning.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_description">
+				<source>Keyword in description</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_description.found">
+				<source>„%1$s“ is in the description.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_description.missing">
+				<source>„%1$s“ is not in the description.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_description.missing.hint">
+				<source>Google highlights search terms in the description – use the keyword there.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug">
+				<source>Keyword in URL</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug.found">
+				<source>The URL contains „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug.missing">
+				<source>The URL „%2$s“ does not contain „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_slug.missing.hint">
+				<source>Only for new pages: adjust the URL segment. Changing the URL of a published page needs a redirect.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1">
+				<source>Keyword in H1</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1.found">
+				<source>The main heading contains „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1.missing">
+				<source>The main heading (H1) does not contain „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_h1.missing.hint">
+				<source>Use the keyword in the main heading of the page.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro">
+				<source>Keyword in the introduction</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro.found">
+				<source>„%1$s“ appears in the first %2$s words.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro.missing">
+				<source>„%1$s“ does not appear in the first %2$s words.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_intro.missing.hint">
+				<source>Mention the topic early in the first paragraph.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_density">
+				<source>Keyword density</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.good">
+				<source>%1$s %% (%2$s times).</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.low">
+				<source>%1$s %% (%2$s times) – recommended %3$s–%4$s %%.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.low.hint">
+				<source>Use the keyword (or the words of it) a few more times in the text – naturally.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.high">
+				<source>%1$s %% (%2$s times) – more than %4$s %% looks like keyword stuffing.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_density.high.hint">
+				<source>Use synonyms instead of repeating the keyword.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique">
+				<source>Keyword used once</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique.unique">
+				<source>No other page has this focus keyword.</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique.used">
+				<source>%1$s other page(s) use the same focus keyword: %2$s</source>
+			</trans-unit>
+			<trans-unit id="check.keyword_unique.used.hint">
+				<source>Pages with the same keyword compete with each other. Choose a more specific keyword or merge the pages.</source>
+			</trans-unit>
+			<trans-unit id="check.content">
+				<source>Content</source>
+			</trans-unit>
+			<trans-unit id="check.content.unsaved">
+				<source>The content is checked after saving.</source>
+			</trans-unit>
+			<trans-unit id="check.h1">
+				<source>Main heading (H1)</source>
+			</trans-unit>
+			<trans-unit id="check.h1.none">
+				<source>The page has no H1 heading.</source>
+			</trans-unit>
+			<trans-unit id="check.h1.none.hint">
+				<source>Give the first content element a header with the type „Heading 1“ (H1).</source>
+			</trans-unit>
+			<trans-unit id="check.h1.one">
+				<source>Exactly one H1: „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.h1.unknown">
+				<source>No H1 in the content elements. Whether the page template outputs one can only be seen in the rendered page.</source>
+			</trans-unit>
+			<trans-unit id="check.h1.many">
+				<source>%1$s H1 headings: %2$s</source>
+			</trans-unit>
+			<trans-unit id="check.h1.many.hint">
+				<source>Use H1 only once; make the other headings H2 or H3.</source>
+			</trans-unit>
+			<trans-unit id="check.headings">
+				<source>Heading structure</source>
+			</trans-unit>
+			<trans-unit id="check.headings.good">
+				<source>%1$s headings in a clean order.</source>
+			</trans-unit>
+			<trans-unit id="check.headings.skip">
+				<source>Levels are skipped: %1$s</source>
+			</trans-unit>
+			<trans-unit id="check.headings.skip.hint">
+				<source>Do not skip levels (H2 after H1, H3 after H2) – this helps screen readers and search engines.</source>
+			</trans-unit>
+			<trans-unit id="check.headings.empty">
+				<source>%1$s empty heading(s).</source>
+			</trans-unit>
+			<trans-unit id="check.headings.empty.hint">
+				<source>Remove empty headings or fill them.</source>
+			</trans-unit>
+			<trans-unit id="check.headings.no_sub">
+				<source>%1$s words without subheadings.</source>
+			</trans-unit>
+			<trans-unit id="check.headings.no_sub.hint">
+				<source>Structure longer texts with H2 subheadings.</source>
+			</trans-unit>
+			<trans-unit id="check.text_length">
+				<source>Text length</source>
+			</trans-unit>
+			<trans-unit id="check.text_length.good">
+				<source>%1$s words.</source>
+			</trans-unit>
+			<trans-unit id="check.text_length.short">
+				<source>Only %1$s words – recommended at least %2$s.</source>
+			</trans-unit>
+			<trans-unit id="check.text_length.short.hint">
+				<source>Add useful information: questions of the target group, procedure, requirements, contact.</source>
+			</trans-unit>
+			<trans-unit id="check.images">
+				<source>Image alternative texts</source>
+			</trans-unit>
+			<trans-unit id="check.images.none">
+				<source>The content has no images.</source>
+			</trans-unit>
+			<trans-unit id="check.images.good">
+				<source>All %1$s images have an alternative text.</source>
+			</trans-unit>
+			<trans-unit id="check.images.missing">
+				<source>%1$s of %2$s images have no alternative text (%3$s).</source>
+			</trans-unit>
+			<trans-unit id="check.images.missing.hint">
+				<source>Add a short description in the image settings („Alternative text“) or in the file list (metadata).</source>
+			</trans-unit>
+			<trans-unit id="check.links_internal">
+				<source>Internal links</source>
+			</trans-unit>
+			<trans-unit id="check.links_internal.good">
+				<source>%1$s link(s) to other pages of the website.</source>
+			</trans-unit>
+			<trans-unit id="check.links_internal.few">
+				<source>%1$s internal link(s) – recommended at least %2$s.</source>
+			</trans-unit>
+			<trans-unit id="check.links_internal.few.hint">
+				<source>Link related pages of your website in the text.</source>
+			</trans-unit>
+			<trans-unit id="check.links_external">
+				<source>External links</source>
+			</trans-unit>
+			<trans-unit id="check.links_external.good">
+				<source>%1$s link(s) to other websites.</source>
+			</trans-unit>
+			<trans-unit id="check.links_external.none">
+				<source>No links to other websites.</source>
+			</trans-unit>
+			<trans-unit id="check.links_external.few">
+				<source>%1$s external link(s) – recommended at least %2$s.</source>
+			</trans-unit>
+			<trans-unit id="check.links_external.few.hint">
+				<source>Link trustworthy sources where it helps the reader.</source>
+			</trans-unit>
+			<trans-unit id="check.link_texts">
+				<source>Link texts</source>
+			</trans-unit>
+			<trans-unit id="check.link_texts.good">
+				<source>All link texts are meaningful.</source>
+			</trans-unit>
+			<trans-unit id="check.link_texts.generic">
+				<source>%1$s link(s) with a meaningless text: %2$s</source>
+			</trans-unit>
+			<trans-unit id="check.link_texts.generic.hint">
+				<source>Say where the link leads („Application deadlines“ instead of „here“).</source>
+			</trans-unit>
+			<trans-unit id="check.slug">
+				<source>URL</source>
+			</trans-unit>
+			<trans-unit id="check.slug.home">
+				<source>Start page.</source>
+			</trans-unit>
+			<trans-unit id="check.slug.good">
+				<source>Short and clean (%1$s characters).</source>
+			</trans-unit>
+			<trans-unit id="check.slug.long">
+				<source>%1$s characters – recommended at most %2$s.</source>
+			</trans-unit>
+			<trans-unit id="check.slug.long.hint">
+				<source>Only for new pages: shorten the URL segment. Changed URLs of published pages need a redirect.</source>
+			</trans-unit>
+			<trans-unit id="check.slug_chars">
+				<source>URL characters</source>
+			</trans-unit>
+			<trans-unit id="check.slug_chars.chars">
+				<source>The URL „%1$s“ contains umlauts, capital letters or special characters.</source>
+			</trans-unit>
+			<trans-unit id="check.slug_chars.chars.hint">
+				<source>Use only a–z, 0–9 and hyphens (ä → ae).</source>
+			</trans-unit>
+			<trans-unit id="check.slug_stopwords">
+				<source>Filler words in the URL</source>
+			</trans-unit>
+			<trans-unit id="check.slug_stopwords.stopwords">
+				<source>The URL contains filler words: %1$s</source>
+			</trans-unit>
+			<trans-unit id="check.slug_stopwords.stopwords.hint">
+				<source>Only for new pages: leave out filler words in the URL segment.</source>
+			</trans-unit>
+			<trans-unit id="check.robots">
+				<source>Indexing</source>
+			</trans-unit>
+			<trans-unit id="check.robots.index">
+				<source>Search engines may index the page.</source>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex">
+				<source>„No index“ is set – the page does not appear in search results.</source>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex.hint">
+				<source>Intended? Then switch on „Do not rate this page“. Otherwise remove the option in the tab SEO.</source>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex_rendered">
+				<source>The page outputs „%1$s“ – it does not appear in search results.</source>
+			</trans-unit>
+			<trans-unit id="check.robots.noindex_rendered.hint">
+				<source>The template or TypoScript sets noindex. Ask the administrator.</source>
+			</trans-unit>
+			<trans-unit id="check.robots.nofollow">
+				<source>„No follow“ is set – search engines do not follow the links.</source>
+			</trans-unit>
+			<trans-unit id="check.robots.nofollow.hint">
+				<source>Usually not needed for normal pages.</source>
+			</trans-unit>
+			<trans-unit id="check.canonical">
+				<source>Canonical URL</source>
+			</trans-unit>
+			<trans-unit id="check.canonical.self">
+				<source>The page points to itself as the original.</source>
+			</trans-unit>
+			<trans-unit id="check.canonical.other">
+				<source>Canonical URL points to „%1$s“ – this page itself will not rank.</source>
+			</trans-unit>
+			<trans-unit id="check.canonical.conflict">
+				<source>„No index“ together with a canonical URL („%1$s“) sends contradicting signals.</source>
+			</trans-unit>
+			<trans-unit id="check.canonical.conflict.hint">
+				<source>Use either noindex or a canonical URL, not both.</source>
+			</trans-unit>
+			<trans-unit id="check.canonical.differs">
+				<source>The page outputs a canonical URL to another address: %1$s</source>
+			</trans-unit>
+			<trans-unit id="check.canonical.differs.hint">
+				<source>Check whether that is intended (e.g. duplicate content).</source>
+			</trans-unit>
+			<trans-unit id="check.og_image">
+				<source>Social media image</source>
+			</trans-unit>
+			<trans-unit id="check.og_image.set">
+				<source>An Open Graph image is set.</source>
+			</trans-unit>
+			<trans-unit id="check.og_image.rendered">
+				<source>The page outputs an Open Graph image.</source>
+			</trans-unit>
+			<trans-unit id="check.og_image.missing">
+				<source>No image for sharing (Open Graph) – shared links appear without a picture.</source>
+			</trans-unit>
+			<trans-unit id="check.og_image.missing.hint">
+				<source>Add an image in the tab „Social media“ (1200 × 630 px).</source>
+			</trans-unit>
+			<trans-unit id="check.og_title">
+				<source>Social media title</source>
+			</trans-unit>
+			<trans-unit id="check.og_title.set">
+				<source>Own title for sharing: „%1$s“.</source>
+			</trans-unit>
+			<trans-unit id="check.og_title.fallback">
+				<source>No own Open Graph title – the SEO title is used.</source>
+			</trans-unit>
+			<trans-unit id="check.readability">
+				<source>Readability</source>
+			</trans-unit>
+			<trans-unit id="check.readability.too_short">
+				<source>Only %1$s words of running text – too little to rate readability.</source>
+			</trans-unit>
+			<trans-unit id="check.flesch">
+				<source>Flesch reading ease</source>
+			</trans-unit>
+			<trans-unit id="check.flesch.easy">
+				<source>%1$s – easy to read.</source>
+			</trans-unit>
+			<trans-unit id="check.flesch.medium">
+				<source>%1$s – fairly easy to read.</source>
+			</trans-unit>
+			<trans-unit id="check.flesch.medium.hint">
+				<source></source>
+			</trans-unit>
+			<trans-unit id="check.flesch.hard">
+				<source>%1$s – hard to read (target: %2$s or more).</source>
+			</trans-unit>
+			<trans-unit id="check.flesch.hard.hint">
+				<source>Shorter sentences and shorter words make the text easier.</source>
+			</trans-unit>
+			<trans-unit id="check.flesch.very_hard">
+				<source>%1$s – very hard to read (target: %2$s or more).</source>
+			</trans-unit>
+			<trans-unit id="check.flesch.very_hard.hint">
+				<source>Split long sentences, replace long compound words and technical terms where possible.</source>
+			</trans-unit>
+			<trans-unit id="check.sentence_length">
+				<source>Sentence length</source>
+			</trans-unit>
+			<trans-unit id="check.sentence_length.good">
+				<source>%1$s %% of sentences have more than %2$s words.</source>
+			</trans-unit>
+			<trans-unit id="check.sentence_length.long">
+				<source>%1$s %% of sentences have more than %2$s words (target: at most %3$s %%).</source>
+			</trans-unit>
+			<trans-unit id="check.sentence_length.long.hint">
+				<source>Split long sentences into two.</source>
+			</trans-unit>
+			<trans-unit id="check.passive">
+				<source>Passive voice</source>
+			</trans-unit>
+			<trans-unit id="check.passive.good">
+				<source>%1$s %% of sentences in passive voice.</source>
+			</trans-unit>
+			<trans-unit id="check.passive.many">
+				<source>%1$s %% of sentences in passive voice (target: at most %2$s %%).</source>
+			</trans-unit>
+			<trans-unit id="check.passive.many.hint">
+				<source>Say who does something: „We check your application“ instead of „Your application is checked“.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

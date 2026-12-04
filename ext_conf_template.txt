@@ -1,0 +1,10 @@
+# cat=fetch; type=string; label=Base URL for fetching pages: Optional. Internal address of this web server used to fetch the rendered page (e.g. http://localhost or https://www.example.org). Empty = the base of the site configuration. The host header of the site is sent along.
+frontendBaseUrl =
+# cat=fetch; type=string; label=HTTP Basic Auth (user:password): Optional, for staging servers protected with Basic Auth. Leave empty otherwise.
+httpAuth =
+# cat=fetch; type=int+; label=Timeout in seconds for fetching a page
+fetchTimeout = 8
+# cat=fetch; type=boolean; label=Verify TLS certificates when fetching pages
+verifyTls = 1
+# cat=licence; type=string; label=Licence key Mignuti SEO + GEO Pro: One key for both extensions (MIGP1-…). Checked offline on this server. Alternatively environment variable MIGNUTI_LICENSE_KEY. Development/staging systems need no key.
+licenseKey =

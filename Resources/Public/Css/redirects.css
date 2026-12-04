@@ -1,0 +1,16 @@
+/* Mignuti SEO – redirect assistant (WORD-170): suggestion cards, page module notice, overview line. */
+.mseo-hint { border: 1px solid #d7d7d7; border-radius: 6px; padding: 12px 14px; margin: 0 0 12px; background: #fff; max-width: 980px; }
+.mseo-hint code { word-break: break-all; }
+.mseo-hint-form fieldset { margin: 0 0 8px; }
+.mseo-hint-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
+.mseo-hint-uid { width: 9em; }
+.mseo-hint-url { width: min(100%, 28em); }
+.mseo-hint-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mseo-hint-code { width: auto; }
+.mseo-redirect-summary .btn, .mseo-redirect-notice .btn { margin-left: 6px; }
+.mseo-redirects .mseo-table td { vertical-align: middle; }
+.mseo-redirects .mseo-table code { word-break: break-all; }
+/* TYPO3 12 core colours are below 4.5:1 (code #e83e8c, btn-primary #0078e6): own colours inside the view. */
+.mseo-redirects code, .mseo-redirect-notice code { color: #1a1a1a; background: #f2f2f2; padding: 0 3px; border-radius: 3px; }
+.mseo-redirects .btn-primary { background: #0f6b5c; border-color: #0f6b5c; color: #fff; }
+.mseo-redirects .btn-primary:hover, .mseo-redirects .btn-primary:focus-visible { background: #0b5246; border-color: #0b5246; color: #fff; }

@@ -1,0 +1,371 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+<div class="mseo-module">
+    <h1>{l.title}</h1>
+    <p>{l.intro}</p>
+    <f:if condition="{id} == 0">
+        <f:then>
+            <div class="callout callout-info"><div class="callout-body">{l.selectPage}</div></div>
+        </f:then>
+        <f:else>
+            <f:if condition="{hasDone}">
+                <div class="callout callout-success" role="status"><div class="callout-body">
+                    <f:format.printf arguments="{0: done}">{l.done}</f:format.printf>
+                    <f:if condition="{left} > 0">
+                        <form method="post" action="{moduleUrl}" class="d-inline">
+                            <input type="hidden" name="id" value="{id}">
+                            <input type="hidden" name="action" value="{lastMode}">
+                            <input type="hidden" name="since" value="{since}">
+                            <input type="hidden" name="doneBefore" value="{done}">
+                            <input type="hidden" name="formToken" value="{tokenAnalyze}">
+                            <button type="submit" class="btn btn-default btn-sm"><f:format.printf arguments="{0: left}">{l.continue}</f:format.printf></button>
+                        </form>
+                    </f:if>
+                </div></div>
+            </f:if>
+
+            <div class="mseo-cards">
+                <f:for each="{cards}" as="card">
+                    <div class="mseo-card">
+                        <span class="mseo-badge mseo-badge--{card.status}"><span aria-hidden="true">{card.icon}</span> {card.label}</span>
+                        <strong>{card.count}</strong>
+                    </div>
+                </f:for>
+            </div>
+
+            <div class="mseo-filter">
+                <form method="get" action="{moduleUrl}" class="mseo-filter">
+                    <f:for each="{moduleParams}" as="p"><input type="hidden" name="{p.name}" value="{p.value}"></f:for>
+                    <input type="hidden" name="id" value="{id}">
+                    <div class="form-group">
+                        <label for="mseo-status" class="form-label">{l.status}</label>
+                        <select id="mseo-status" name="status" class="form-select">
+                            <option value="">{l.all}</option>
+                            <f:for each="{statusOptions}" as="o"><option value="{o.value}" {f:if(condition: o.selected, then: 'selected')}>{o.label}</option></f:for>
+                        </select>
+                    </div>
+                    <f:if condition="{languages -> f:count()} > 1">
+                        <div class="form-group">
+                            <label for="mseo-lang" class="form-label">{l.language}</label>
+                            <select id="mseo-lang" name="lang" class="form-select">
+                                <option value="">{l.all}</option>
+                                <f:for each="{languages}" as="o"><option value="{o.id}" {f:if(condition: o.selected, then: 'selected')}>{o.title}</option></f:for>
+                            </select>
+                        </div>
+                    </f:if>
+                    <div class="form-group">
+                        <label for="mseo-q" class="form-label">{l.search}</label>
+                        <input id="mseo-q" type="search" name="q" value="{filter.q}" class="form-control">
+                    </div>
+                    <button type="submit" class="btn btn-default">{l.apply}</button>
+                    <a class="btn btn-link" href="{moduleUrl}&amp;id={id}">{l.reset}</a>
+                </form>
+                <form method="post" action="{moduleUrl}">
+                    <input type="hidden" name="id" value="{id}">
+                    <input type="hidden" name="action" value="stale">
+                    <input type="hidden" name="formToken" value="{tokenAnalyze}">
+                    <button type="submit" class="btn btn-default"><f:format.printf arguments="{0: pending}">{l.analyzeStale}</f:format.printf></button>
+                </form>
+                <form method="post" action="{moduleUrl}">
+                    <input type="hidden" name="id" value="{id}">
+                    <input type="hidden" name="action" value="all">
+                    <input type="hidden" name="formToken" value="{tokenAnalyze}">
+                    <button type="submit" class="btn btn-default">{l.analyzeAll}</button>
+                </form>
+                <form method="post" action="{moduleUrl}">
+                    <input type="hidden" name="id" value="{id}">
+                    <input type="hidden" name="action" value="export">
+                    <input type="hidden" name="status" value="{filter.status}">
+                    <input type="hidden" name="lang" value="{filter.lang}">
+                    <input type="hidden" name="q" value="{filter.q}">
+                    <input type="hidden" name="formToken" value="{tokenExport}">
+                    <button type="submit" class="btn btn-default">{l.export}</button>
+                </form>
+            </div>
+            <f:comment>Redirect assistant (WORD-170)</f:comment>
+            {namespace mseo=Mignuti\Seo\ViewHelpers}
+            <mseo:redirectSummary id="{id}" />
+            <f:if condition="{truncated}"><p class="mseo-small">{l.truncated}</p></f:if>
+            <f:comment>mig-word169:start – list editing config + CSV import</f:comment>
+            <f:if condition="{listEdit}">
+                <div id="mseo-le" hidden data-url="{leUrl}" data-token="{leToken}" data-config="{leConfig}"></div>
+                <f:if condition="{workspace}"><div class="callout callout-info"><div class="callout-body">{le.edit_workspace}</div></div></f:if>
+                <f:render section="Import" arguments="{_all}" />
+            </f:if>
+            <f:comment>mig-word169:end</f:comment>
+
+            <f:if condition="{rows}">
+                <f:then>
+                    <div class="table-fit">
+                        <table class="table table-striped table-hover mseo-table">
+                            <thead><tr>
+                                <th scope="col">{l.status}</th>
+                                <th scope="col">{l.page}</th>
+                                <th scope="col">{l.language}</th>
+                                <th scope="col">{l.issues}</th>
+                                <th scope="col">{l.keyword}</th>
+                                <th scope="col">{l.words} / {l.flesch}</th>
+                                <th scope="col">{l.analyzed}</th>
+                                <f:if condition="{listEdit}"><th scope="col">{le.edit_column}</th></f:if>
+                            </tr></thead>
+                            <tbody>
+                            <f:for each="{rows}" as="r">
+                                <tr data-uid="{r.uid}" data-status="{r.status}" data-mseo-meta="{r.metaJson}">
+                                    <td class="mseo-cell-status"><span class="mseo-badge mseo-badge--{r.status}"><span aria-hidden="true">{r.icon}</span> {r.statusLabel}<f:if condition="{r.hasScore}"> ({r.score})</f:if></span></td>
+                                    <td>
+                                        <a href="{r.editUrl}">{r.title}</a> <span class="mseo-small">[{r.uid}]</span><br>
+                                        <span class="mseo-small">{r.slug}</span>
+                                        <f:if condition="{r.hidden}"><span class="badge badge-default">{l.hidden}</span></f:if>
+                                        <f:if condition="{r.noIndex}"><span class="badge badge-warning">noindex</span></f:if>
+                                    </td>
+                                    <td>{r.languageTitle}</td>
+                                    <td class="mseo-cell-issues">
+                                        <ul class="mseo-issues">
+                                            <f:for each="{r.issues}" as="i">
+                                                <li><span class="mseo-icon mseo-icon--{i.status}" aria-hidden="true">{i.icon}</span><span><span class="visually-hidden">{i.statusLabel}: </span>{i.text}</span></li>
+                                            </f:for>
+                                        </ul>
+                                        <f:if condition="{r.moreIssues} > 0"><span class="mseo-small"><f:format.printf arguments="{0: r.moreIssues}">{l.more}</f:format.printf></span></f:if>
+                                    </td>
+                                    <td class="mseo-cell-keyword">{r.keyword}</td>
+                                    <td><f:if condition="{r.hasStats}">{r.words} / {r.flesch}</f:if></td>
+                                    <td class="mseo-cell-analyzed">{r.analyzed}<f:if condition="{r.stale}"><br><span class="badge badge-info">{l.stale}</span></f:if></td>
+                                    <f:if condition="{listEdit}"><td><f:if condition="{r.canEdit}"><button type="button" class="btn btn-default btn-sm" data-mseo-edit aria-expanded="false">{le.edit_open}<span class="visually-hidden">: {r.title} ({r.languageTitle})</span></button></f:if></td></f:if>
+                                </tr>
+                            </f:for>
+                            </tbody>
+                        </table>
+                    </div>
+                </f:then>
+                <f:else><p>{l.empty}</p></f:else>
+            </f:if>
+
+            <f:if condition="{recordTotal} > 0">
+                <section class="mseo-records mt-4" aria-labelledby="mseo-records-h">
+                    <h2 id="mseo-records-h">{l.records}</h2>
+                    <p class="mseo-small">{l.recordsIntro}</p>
+                    <f:if condition="{recordGroups}">
+                        <f:then>
+                            <f:for each="{recordGroups}" as="g">
+                                <h3>{g.label} <span class="mseo-small">({g.count})</span></h3>
+                                <div class="table-fit">
+                                    <table class="table table-striped table-hover mseo-table">
+                                        <thead><tr>
+                                            <th scope="col">{l.status}</th>
+                                            <th scope="col">{l.page}</th>
+                                            <th scope="col">{l.language}</th>
+                                            <th scope="col">{l.issues}</th>
+                                            <th scope="col">{l.words} / {l.flesch}</th>
+                                            <th scope="col">{l.analyzed}</th>
+                                        </tr></thead>
+                                        <tbody>
+                                        <f:for each="{g.rows}" as="r">
+                                            <tr data-status="{r.status}">
+                                                <td><span class="mseo-badge mseo-badge--{r.status}"><span aria-hidden="true">{r.icon}</span> {r.statusLabel}<f:if condition="{r.hasScore}"> ({r.score})</f:if></span></td>
+                                                <td>
+                                                    {r.title}<br>
+                                                    <a class="mseo-small" href="{r.url}" target="_blank" rel="noopener">{r.slug}<span class="visually-hidden"> ({l.newtab})</span></a>
+                                                    <f:if condition="{r.editUrl}"> · <a class="mseo-small" href="{r.editUrl}">{l.editRecord}</a></f:if>
+                                                </td>
+                                                <td>{r.languageTitle}</td>
+                                                <td>
+                                                    <ul class="mseo-issues">
+                                                        <f:for each="{r.issues}" as="i">
+                                                            <li><span class="mseo-icon mseo-icon--{i.status}" aria-hidden="true">{i.icon}</span><span><span class="visually-hidden">{i.statusLabel}: </span>{i.text}</span></li>
+                                                        </f:for>
+                                                    </ul>
+                                                    <f:if condition="{r.moreIssues} > 0"><span class="mseo-small"><f:format.printf arguments="{0: r.moreIssues}">{l.more}</f:format.printf></span></f:if>
+                                                </td>
+                                                <td><f:if condition="{r.hasStats}">{r.words} / {r.flesch}</f:if></td>
+                                                <td>{r.analyzed}<f:if condition="{r.stale}"><br><span class="badge badge-info">{l.stale}</span></f:if></td>
+                                            </tr>
+                                        </f:for>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </f:for>
+                        </f:then>
+                        <f:else><p>{l.recordsEmpty}</p></f:else>
+                    </f:if>
+                </section>
+            </f:if>
+
+<f:comment>WORD-171 (Pro): orphaned pages, detail pages without link, cannibalisation</f:comment>
+            <f:if condition="{linking}">
+                <section class="mseo-linking mt-4" aria-labelledby="mseo-orphans-h">
+                    <h2 id="mseo-orphans-h" class="h3">{linking.l.orphans} <span class="badge badge-default">{linking.orphanCount}</span></h2>
+                    <p class="mseo-small">{linking.l.orphansIntro} {linking.coverage}</p>
+                    <f:if condition="{linking.orphans}">
+                        <f:then>
+                            <ul class="mseo-linklist">
+                                <f:for each="{linking.orphans}" as="o">
+                                    <li><a href="{o.editUrl}">{o.title}</a> <span class="mseo-small">[{o.uid}] {o.slug}</span><f:if condition="{o.keyword}"> <span class="mseo-small">· {linking.l.keyword}: {o.keyword}</span></f:if></li>
+                                </f:for>
+                            </ul>
+                        </f:then>
+                        <f:else><p>{linking.l.orphansNone}</p></f:else>
+                    </f:if>
+
+                    <f:if condition="{linking.hasRecords}">
+                        <h2 class="h3 mt-3">{linking.l.records} <f:if condition="{linking.recordLinkData}"><span class="badge badge-default">{linking.recordOrphanCount}</span></f:if></h2>
+                        <p class="mseo-small">{linking.l.recordsIntro}</p>
+                        <f:if condition="{linking.recordLinkData}">
+                            <f:then>
+                                <f:if condition="{linking.recordOrphans}">
+                                    <f:then>
+                                        <ul class="mseo-linklist">
+                                            <f:for each="{linking.recordOrphans}" as="o">
+                                                <li><a href="{o.url}" target="_blank" rel="noopener">{o.title}</a> <span class="mseo-small">{o.source} · {o.languageTitle} · {o.slug}</span><f:if condition="{o.editUrl}"> · <a class="mseo-small" href="{o.editUrl}">{l.editRecord}</a></f:if></li>
+                                            </f:for>
+                                        </ul>
+                                        <f:if condition="{linking.recordOrphanCount} > 200"><p class="mseo-small">{linking.l.more}</p></f:if>
+                                    </f:then>
+                                    <f:else><p>{linking.l.recordsNone}</p></f:else>
+                                </f:if>
+                            </f:then>
+                            <f:else><p>{linking.l.recordsNoData}</p></f:else>
+                        </f:if>
+                    </f:if>
+
+                    <h2 class="h3 mt-3">{linking.l.cannibal} <span class="badge badge-default">{linking.groupCount}</span></h2>
+                    <p class="mseo-small">{linking.l.cannibalIntro}</p>
+                    <f:if condition="{linking.groups}">
+                        <f:then>
+                            <ul class="mseo-linklist">
+                                <f:for each="{linking.groups}" as="g">
+                                    <li><strong>{g.type}: „{g.term}“</strong> <span class="mseo-small">({g.language})</span>
+                                        <ul>
+                                            <f:for each="{g.pages}" as="p"><li><a href="{p.editUrl}">{p.title}</a> <span class="mseo-small">[{p.uid}] {p.slug}<f:if condition="{p.note}"> · {p.note}</f:if></span></li></f:for>
+                                        </ul>
+                                    </li>
+                                </f:for>
+                            </ul>
+                        </f:then>
+                        <f:else><p>{linking.l.cannibalNone}</p></f:else>
+                    </f:if>
+                </section>
+            </f:if>
+<f:comment>WORD-171 end</f:comment>
+            <details class="mt-3">
+                <summary>{l.thresholds}</summary>
+                <table class="table table-sm mseo-small">
+                    <f:for each="{thresholds}" key="k" as="v"><tr><th scope="row"><code>{k}</code></th><td>{v}</td></tr></f:for>
+                </table>
+            </details>
+        </f:else>
+    </f:if>
+<f:render partial="License" arguments="{lic: lic, moduleUrl: moduleUrl, id: id}" />
+<f:comment>mig-brand:start (tools/brand/sync-typo3.mjs)</f:comment>
+<details class="card mt-4 mb-3" id="mig-brand-card" open>
+    <summary class="card-header"><strong>{brand.l.summary}</strong></summary>
+    <div class="card-body">
+        <ol class="mb-2"><f:for each="{brand.steps}" as="step"><li>{step}</li></f:for></ol>
+        <p class="mb-0 d-flex flex-wrap gap-2"><a class="btn btn-default btn-sm" href="{brand.docs}" target="_blank" rel="noopener">{brand.l.docs}<span class="visually-hidden"> {brand.l.newtab}</span></a> <a class="btn btn-default btn-sm" href="{brand.contact}" target="_blank" rel="noopener">{brand.l.support}<span class="visually-hidden"> {brand.l.newtab}</span></a></p>
+    </div>
+</details>
+<footer class="mt-4 pt-3 border-top small text-body-secondary" id="mig-brand-footer"><img src="{f:uri.resource(path: 'Images/mignuti-media.png', extensionName: 'MignutiSeo')}" width="19" height="16" alt="" class="align-middle me-1"> {brand.name} {brand.version} · {brand.l.by} <a href="{brand.home}" target="_blank" rel="noopener">Mignuti Media<span class="visually-hidden"> {brand.l.newtab}</span></a> · <a href="{brand.docs}" target="_blank" rel="noopener">{brand.l.helpcontact}<span class="visually-hidden"> {brand.l.newtab}</span></a></footer>
+<f:comment>mig-brand:end</f:comment>
+</div>
+</f:section>
+
+<f:comment>mig-word169:start – CSV import of meta data (preview before writing, backup + undo)</f:comment>
+<f:section name="Import">
+<details id="mseo-import" class="card mseo-import mb-3" {f:if(condition: importOpen, then: 'open')}>
+    <summary class="card-header"><strong>{le.import_title}</strong></summary>
+    <div class="card-body">
+        <f:if condition="{importDone}">
+            <div class="callout {f:if(condition: importDone.problems, then: 'callout-warning', else: 'callout-success')}" role="status"><div class="callout-body">
+                <f:if condition="{importDone.undone}">
+                    <f:then><p>{le.import_undone}</p></f:then>
+                    <f:else><p><f:format.printf arguments="{0: importDone.pages, 1: importDone.fields}">{le.import_done}</f:format.printf></p></f:else>
+                </f:if>
+                <f:if condition="{importDone.problems}">
+                    <p>{le.import_problems}</p>
+                    <ul><f:for each="{importDone.problems}" as="pr"><li><f:if condition="{pr.uid}">[{pr.uid}] </f:if>{pr.text}</li></f:for></ul>
+                </f:if>
+                <div class="d-flex flex-wrap gap-2">
+                    <form method="post" action="{moduleUrl}">
+                        <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="importBackup"><input type="hidden" name="formToken" value="{tokenImport}">
+                        <button type="submit" class="btn btn-default btn-sm">{le.import_backup}</button>
+                    </form>
+                    <f:if condition="{importDone.canUndo}">
+                        <form method="post" action="{moduleUrl}">
+                            <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="importUndo"><input type="hidden" name="formToken" value="{tokenImport}">
+                            <button type="submit" class="btn btn-default btn-sm">{le.import_undo}</button>
+                        </form>
+                    </f:if>
+                </div>
+            </div></div>
+        </f:if>
+        <f:if condition="{importPlan}">
+            <f:then>
+                <section aria-labelledby="mseo-import-preview-h">
+                    <h3 id="mseo-import-preview-h">{le.import_preview}</h3>
+                    <p role="status"><f:format.printf arguments="{0: importPlan.total, 1: importPlan.pages, 2: importPlan.fields, 3: importPlan.unchanged}">{le.import_summary}</f:format.printf>
+                        <f:if condition="{importPlan.skipped} > 0"> <f:format.printf arguments="{0: importPlan.skipped}">{le.import_skipped}</f:format.printf></f:if>
+                        <f:if condition="{importPlan.columns}"><br><span class="mseo-small">{importPlan.columns}</span></f:if></p>
+                    <f:if condition="{importPlan.problems}">
+                        <div class="callout callout-warning"><div class="callout-body">
+                            <p>{le.import_problems}</p>
+                            <ul><f:for each="{importPlan.problems}" as="pr"><li><f:if condition="{pr.line}">{le.import_line} {pr.line}<f:if condition="{pr.uid}"> [{pr.uid}]</f:if>: </f:if>{pr.text}</li></f:for></ul>
+                        </div></div>
+                    </f:if>
+                    <f:if condition="{importPlan.rows}">
+                        <f:then>
+                            <div class="table-fit">
+                                <table class="table table-sm table-striped mseo-table mseo-diff">
+                                    <thead><tr><th scope="col">{le.import_page}</th><th scope="col">{le.import_field}</th><th scope="col">{le.import_old}</th><th scope="col">{le.import_new}</th></tr></thead>
+                                    <tbody>
+                                    <f:for each="{importPlan.rows}" as="row">
+                                        <f:for each="{row.fields}" as="fd" iteration="it">
+                                            <tr>
+                                                <f:if condition="{it.isFirst}"><th scope="row" rowspan="{row.count}">{row.title} <span class="mseo-small">[{row.uid}] {row.language}</span></th></f:if>
+                                                <td>{fd.label}</td>
+                                                <td class="mseo-diff-old"><del>{fd.old}</del></td>
+                                                <td class="mseo-diff-new"><ins>{fd.new}</ins></td>
+                                            </tr>
+                                        </f:for>
+                                    </f:for>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="d-flex flex-wrap gap-2">
+                                <form method="post" action="{moduleUrl}">
+                                    <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="importApply"><input type="hidden" name="formToken" value="{tokenImport}">
+                                    <button type="submit" class="btn mseo-btn-main"><f:format.printf arguments="{0: importPlan.fields}">{le.import_apply}</f:format.printf></button>
+                                </form>
+                                <form method="post" action="{moduleUrl}">
+                                    <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="importCancel"><input type="hidden" name="formToken" value="{tokenImport}">
+                                    <button type="submit" class="btn btn-default">{le.import_cancel}</button>
+                                </form>
+                            </div>
+                        </f:then>
+                        <f:else>
+                            <p>{le.import_none}</p>
+                            <form method="post" action="{moduleUrl}">
+                                <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="importCancel"><input type="hidden" name="formToken" value="{tokenImport}">
+                                <button type="submit" class="btn btn-default">{le.import_cancel}</button>
+                            </form>
+                        </f:else>
+                    </f:if>
+                </section>
+            </f:then>
+            <f:else>
+                <p>{le.import_intro}</p>
+                <p class="mseo-small"><f:format.printf arguments="{0: importMaxMb}">{le.import_hint}</f:format.printf></p>
+                <form method="post" action="{moduleUrl}" enctype="multipart/form-data" class="mseo-import-form">
+                    <input type="hidden" name="id" value="{id}"><input type="hidden" name="action" value="import"><input type="hidden" name="formToken" value="{tokenImport}">
+                    <div class="form-group">
+                        <label for="mseo-import-file" class="form-label">{le.import_file}</label>
+                        <input id="mseo-import-file" type="file" name="csv" accept=".csv,text/csv" required class="form-control">
+                    </div>
+                    <button type="submit" class="btn btn-default">{le.import_preview}</button>
+                </form>
+            </f:else>
+        </f:if>
+    </div>
+</details>
+</f:section>
+<f:comment>mig-word169:end</f:comment>
+</html>

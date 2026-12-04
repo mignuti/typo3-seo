@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:mignuti_seo/Resources/Private/Language/redirects.xlf" product-name="mignuti_seo">
+		<header/>
+		<body>
+			<trans-unit id="title" approved="yes">
+				<source>Redirects</source>
+				<target>Weiterleitungen</target>
+			</trans-unit>
+			<trans-unit id="module.title" approved="yes">
+				<source>Redirects</source>
+				<target>Weiterleitungen</target>
+			</trans-unit>
+			<trans-unit id="module.intro" approved="yes">
+				<source>Addresses that lead nowhere since a page was deleted, hidden or moved to another site – with a suggested target. A click creates a redirect in the core module „Redirects“ (301 by default). Below: the check of all redirects of the site.</source>
+				<target>Adressen, die ins Leere führen, seit eine Seite gelöscht, versteckt oder in eine andere Site verschoben wurde – mit Zielvorschlag. Ein Klick legt eine Weiterleitung im Core-Modul „Weiterleitungen“ an (Standard 301). Darunter: die Prüfung aller Weiterleitungen der Site.</target>
+			</trans-unit>
+			<trans-unit id="module.back" approved="yes">
+				<source>Back to the overview</source>
+				<target>Zurück zur Übersicht</target>
+			</trans-unit>
+			<trans-unit id="module.coreModule" approved="yes">
+				<source>Open module „Redirects“</source>
+				<target>Modul „Weiterleitungen“ öffnen</target>
+			</trans-unit>
+			<trans-unit id="module.noRedirectsExt" approved="yes">
+				<source>The redirect assistant needs the core extension „redirects“ (typo3/cms-redirects). Please install and activate it.</source>
+				<target>Der Weiterleitungs-Assistent braucht die Core-Erweiterung „redirects“ (typo3/cms-redirects). Bitte installieren und aktivieren.</target>
+			</trans-unit>
+			<trans-unit id="module.pro" approved="yes">
+				<source>The redirect assistant is part of Mignuti SEO Pro.</source>
+				<target>Der Weiterleitungs-Assistent gehört zu Mignuti SEO Pro.</target>
+			</trans-unit>
+			<trans-unit id="module.hints" approved="yes">
+				<source>Suggested redirects</source>
+				<target>Vorgeschlagene Weiterleitungen</target>
+			</trans-unit>
+			<trans-unit id="module.hintsEmpty" approved="yes">
+				<source>No open suggestions. When a page is deleted, hidden or moved to another site, its address appears here.</source>
+				<target>Keine offenen Vorschläge. Wird eine Seite gelöscht, versteckt oder in eine andere Site verschoben, erscheint ihre Adresse hier.</target>
+			</trans-unit>
+			<trans-unit id="module.address" approved="yes">
+				<source>Address</source>
+				<target>Adresse</target>
+			</trans-unit>
+			<trans-unit id="module.page" approved="yes">
+				<source>Page</source>
+				<target>Seite</target>
+			</trans-unit>
+			<trans-unit id="module.reason" approved="yes">
+				<source>Reason</source>
+				<target>Grund</target>
+			</trans-unit>
+			<trans-unit id="module.language" approved="yes">
+				<source>Language</source>
+				<target>Sprache</target>
+			</trans-unit>
+			<trans-unit id="module.links" approved="yes">
+				<source>%d internal links point here</source>
+				<target>%d interne Links zeigen hierher</target>
+			</trans-unit>
+			<trans-unit id="module.when" approved="yes">
+				<source>Since</source>
+				<target>Seit</target>
+			</trans-unit>
+			<trans-unit id="module.target" approved="yes">
+				<source>Redirect to</source>
+				<target>Weiterleiten auf</target>
+			</trans-unit>
+			<trans-unit id="module.choiceSuggested" approved="yes">
+				<source>Suggestion: %s</source>
+				<target>Vorschlag: %s</target>
+			</trans-unit>
+			<trans-unit id="module.choicePage" approved="yes">
+				<source>Other page (ID)</source>
+				<target>Andere Seite (ID)</target>
+			</trans-unit>
+			<trans-unit id="module.choiceUrl" approved="yes">
+				<source>Path or URL</source>
+				<target>Pfad oder URL</target>
+			</trans-unit>
+			<trans-unit id="module.pageUid" approved="yes">
+				<source>Page ID</source>
+				<target>Seiten-ID</target>
+			</trans-unit>
+			<trans-unit id="module.url" approved="yes">
+				<source>Path or URL</source>
+				<target>Pfad oder URL</target>
+			</trans-unit>
+			<trans-unit id="module.code" approved="yes">
+				<source>Status code</source>
+				<target>Statuscode</target>
+			</trans-unit>
+			<trans-unit id="module.codeDefault" approved="yes">
+				<source>Status code: default of the installation (field “Status code” of redirects is not allowed for your group – administrators can allow it, 301 is recommended for removed pages).</source>
+				<target>Statuscode: Standard der Installation (das Feld „Statuscode“ der Weiterleitungen ist für Ihre Gruppe nicht freigegeben – Administratoren können es erlauben; für entfernte Seiten ist 301 empfohlen).</target>
+			</trans-unit>
+			<trans-unit id="module.create" approved="yes">
+				<source>Create redirect</source>
+				<target>Weiterleitung anlegen</target>
+			</trans-unit>
+			<trans-unit id="module.dismiss" approved="yes">
+				<source>Dismiss</source>
+				<target>Verwerfen</target>
+			</trans-unit>
+			<trans-unit id="module.noPermission" approved="yes">
+				<source>You may not create redirects (table sys_redirect). Please ask an administrator.</source>
+				<target>Sie dürfen keine Weiterleitungen anlegen (Tabelle sys_redirect). Bitte an eine Administratorin oder einen Administrator wenden.</target>
+			</trans-unit>
+			<trans-unit id="module.noSuggestion" approved="yes">
+				<source>No suggestion found.</source>
+				<target>Kein Vorschlag gefunden.</target>
+			</trans-unit>
+			<trans-unit id="module.checks" approved="yes">
+				<source>Check of existing redirects</source>
+				<target>Prüfung der vorhandenen Weiterleitungen</target>
+			</trans-unit>
+			<trans-unit id="module.checksEmpty" approved="yes">
+				<source>No problems found: no chains, no loops, no targets that lead nowhere.</source>
+				<target>Keine Probleme gefunden: keine Ketten, keine Schleifen, keine Ziele ins Leere.</target>
+			</trans-unit>
+			<trans-unit id="module.checksSelectPage" approved="yes">
+				<source>Select a page in the page tree to check the redirects of its site.</source>
+				<target>Im Seitenbaum eine Seite wählen, um die Weiterleitungen ihrer Site zu prüfen.</target>
+			</trans-unit>
+			<trans-unit id="module.source" approved="yes">
+				<source>Source</source>
+				<target>Quelle</target>
+			</trans-unit>
+			<trans-unit id="module.problem" approved="yes">
+				<source>Finding</source>
+				<target>Befund</target>
+			</trans-unit>
+			<trans-unit id="module.edit" approved="yes">
+				<source>Edit</source>
+				<target>Bearbeiten</target>
+			</trans-unit>
+			<trans-unit id="reason.deleted" approved="yes">
+				<source>page deleted</source>
+				<target>Seite gelöscht</target>
+			</trans-unit>
+			<trans-unit id="reason.hidden" approved="yes">
+				<source>page hidden</source>
+				<target>Seite versteckt</target>
+			</trans-unit>
+			<trans-unit id="reason.moved" approved="yes">
+				<source>moved to another site</source>
+				<target>in andere Site verschoben</target>
+			</trans-unit>
+			<trans-unit id="notify.title" approved="yes">
+				<source>Address leads nowhere</source>
+				<target>Adresse führt ins Leere</target>
+			</trans-unit>
+			<trans-unit id="notify.one.deleted" approved="yes">
+				<source>„%1$s“ (%2$s) was deleted – visitors and search engines now get an error page.</source>
+				<target>„%1$s“ (%2$s) wurde gelöscht – Besucher und Suchmaschinen bekommen jetzt eine Fehlerseite.</target>
+			</trans-unit>
+			<trans-unit id="notify.one.hidden" approved="yes">
+				<source>„%1$s“ (%2$s) is hidden – visitors and search engines now get an error page.</source>
+				<target>„%1$s“ (%2$s) ist versteckt – Besucher und Suchmaschinen bekommen jetzt eine Fehlerseite.</target>
+			</trans-unit>
+			<trans-unit id="notify.one.moved" approved="yes">
+				<source>„%1$s“ (%2$s) moved to another site and has a new address.</source>
+				<target>„%1$s“ (%2$s) liegt jetzt in einer anderen Site und hat eine neue Adresse.</target>
+			</trans-unit>
+			<trans-unit id="notify.many.deleted" approved="yes">
+				<source>%1$d addresses (from „%2$s“ and its subpages) lead nowhere since the deletion.</source>
+				<target>%1$d Adressen (von „%2$s“ und Unterseiten) führen seit dem Löschen ins Leere.</target>
+			</trans-unit>
+			<trans-unit id="notify.many.hidden" approved="yes">
+				<source>%1$d addresses of „%2$s“ lead nowhere since it was hidden.</source>
+				<target>%1$d Adressen von „%2$s“ führen seit dem Verstecken ins Leere.</target>
+			</trans-unit>
+			<trans-unit id="notify.many.moved" approved="yes">
+				<source>%1$d addresses (from „%2$s“ and its subpages) changed with the move to another site.</source>
+				<target>%1$d Adressen (von „%2$s“ und Unterseiten) haben sich mit dem Verschieben in eine andere Site geändert.</target>
+			</trans-unit>
+			<trans-unit id="notify.links" approved="yes">
+				<source>%d internal links point to it.</source>
+				<target>%d interne Links zeigen darauf.</target>
+			</trans-unit>
+			<trans-unit id="notify.where" approved="yes">
+				<source>Create a redirect: Web → SEO-Ampel → Redirects.</source>
+				<target>Weiterleitung anlegen: Web → SEO-Ampel → Weiterleitungen.</target>
+			</trans-unit>
+			<trans-unit id="notice.title" approved="yes">
+				<source>Redirect suggested:</source>
+				<target>Weiterleitung vorgeschlagen:</target>
+			</trans-unit>
+			<trans-unit id="notice.text" approved="yes">
+				<source>%1$s leads nowhere (%2$s).</source>
+				<target>%1$s führt ins Leere (%2$s).</target>
+			</trans-unit>
+			<trans-unit id="notice.action" approved="yes">
+				<source>Create redirect</source>
+				<target>Weiterleitung anlegen</target>
+			</trans-unit>
+			<trans-unit id="summary.title" approved="yes">
+				<source>Redirects:</source>
+				<target>Weiterleitungen:</target>
+			</trans-unit>
+			<trans-unit id="summary.none" approved="yes">
+				<source>no open suggestions, no problems.</source>
+				<target>keine offenen Vorschläge, keine Probleme.</target>
+			</trans-unit>
+			<trans-unit id="summary.text" approved="yes">
+				<source>%1$d open suggestions · %2$d problems · %3$d chains.</source>
+				<target>%1$d offene Vorschläge · %2$d Probleme · %3$d Ketten.</target>
+			</trans-unit>
+			<trans-unit id="summary.action" approved="yes">
+				<source>Show</source>
+				<target>Anzeigen</target>
+			</trans-unit>
+			<trans-unit id="flash.dismissed" approved="yes">
+				<source>Suggestion for %s dismissed.</source>
+				<target>Vorschlag für %s verworfen.</target>
+			</trans-unit>
+			<trans-unit id="flash.noTarget" approved="yes">
+				<source>Please choose a valid target (existing page ID, path starting with / or URL with http(s)://).</source>
+				<target>Bitte ein gültiges Ziel wählen (vorhandene Seiten-ID, Pfad mit / am Anfang oder URL mit http(s)://).</target>
+			</trans-unit>
+			<trans-unit id="flash.failed" approved="yes">
+				<source>The redirect could not be created. %s</source>
+				<target>Die Weiterleitung konnte nicht angelegt werden. %s</target>
+			</trans-unit>
+			<trans-unit id="flash.created" approved="yes">
+				<source>Redirect created: %1$s → %2$s (%3$s). Details in the module „Redirects“.</source>
+				<target>Weiterleitung angelegt: %1$s → %2$s (%3$s). Details im Modul „Weiterleitungen“.</target>
+			</trans-unit>
+			<trans-unit id="redirect.description" approved="yes">
+				<source>Mignuti SEO: „%1$s“ – %2$s</source>
+				<target>Mignuti SEO: „%1$s“ – %2$s</target>
+			</trans-unit>
+			<trans-unit id="check.pageDeleted" approved="yes">
+				<source>Target page is deleted – the redirect leads to an error page.</source>
+				<target>Zielseite ist gelöscht – die Weiterleitung führt auf eine Fehlerseite.</target>
+			</trans-unit>
+			<trans-unit id="check.pageHidden" approved="yes">
+				<source>Target page is hidden or not online – the redirect leads to an error page.</source>
+				<target>Zielseite ist versteckt oder nicht online – die Weiterleitung führt auf eine Fehlerseite.</target>
+			</trans-unit>
+			<trans-unit id="check.chain" approved="yes">
+				<source>Chain over %d redirects – better point directly to the final target.</source>
+				<target>Kette über %d Weiterleitungen – besser direkt auf das Endziel zeigen lassen.</target>
+			</trans-unit>
+			<trans-unit id="check.loop" approved="yes">
+				<source>Loop – the redirects point to each other and never reach a page.</source>
+				<target>Schleife – die Weiterleitungen zeigen aufeinander und erreichen nie eine Seite.</target>
+			</trans-unit>
+			<trans-unit id="check.target404" approved="yes">
+				<source>No page found at %s – the redirect probably leads to an error page.</source>
+				<target>Unter %s gibt es keine Seite – die Weiterleitung führt vermutlich auf eine Fehlerseite.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

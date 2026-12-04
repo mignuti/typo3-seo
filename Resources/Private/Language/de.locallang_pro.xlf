@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:mignuti_seo/Resources/Private/Language/locallang_pro.xlf" product-name="mignuti_seo">
+		<header/>
+		<body>
+			<trans-unit id="pages.tx_mignutiseo_keyphrases" approved="yes">
+				<source>More keyphrases / synonyms</source>
+				<target>Weitere Keyphrasen / Synonyme</target>
+			</trans-unit>
+			<trans-unit id="pages.tx_mignutiseo_keyphrases.description" approved="yes">
+				<source>Up to four more search terms or synonyms, one per line (e.g. “nursing degree”, “study nursing”). Checked like the focus keyword, as a recommendation only.</source>
+				<target>Bis zu vier weitere Suchbegriffe oder Synonyme, einer pro Zeile (z. B. „Pflegestudium“, „Pflege studieren“). Werden wie das Fokus-Keyword geprüft, aber nur als Empfehlung.</target>
+			</trans-unit>
+			<trans-unit id="check.keyphrase" approved="yes">
+				<source>Keyphrase</source>
+				<target>Weitere Keyphrase</target>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.good" approved="yes">
+				<source>“%1$s” appears %2$s× in the text and in the title, H1 or introduction.</source>
+				<target>„%1$s“ kommt %2$s-mal im Text vor, auch in Title, H1 oder Einleitung.</target>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.weak" approved="yes">
+				<source>“%1$s” appears %2$s× in the text, but not in the title, H1 or introduction.</source>
+				<target>„%1$s“ kommt %2$s-mal im Text vor, aber nicht in Title, H1 oder Einleitung.</target>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.weak.hint" approved="yes">
+				<source>Use the phrase once in a prominent place: in the title, the H1 or the first paragraph.</source>
+				<target>Die Phrase einmal an prominenter Stelle verwenden: im Title, in der H1 oder im ersten Absatz.</target>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.missing" approved="yes">
+				<source>“%1$s” does not appear in the text yet.</source>
+				<target>„%1$s“ kommt im Text noch nicht vor.</target>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.missing.hint" approved="yes">
+				<source>Use the phrase in the text (the words may also stand in another order) – or remove it if it does not fit this page.</source>
+				<target>Die Phrase im Text verwenden (die Wörter dürfen auch in anderer Reihenfolge stehen) – oder sie entfernen, wenn sie nicht zur Seite passt.</target>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.snippet" approved="yes">
+				<source>“%1$s” is in the title or description; the text is checked after saving.</source>
+				<target>„%1$s“ steht in Title oder Description; der Text wird nach dem Speichern geprüft.</target>
+			</trans-unit>
+			<trans-unit id="link.title" approved="yes">
+				<source>Internal links</source>
+				<target>Interne Verlinkung</target>
+			</trans-unit>
+			<trans-unit id="link.incoming" approved="yes">
+				<source>%s internal links from the content of other pages point here.</source>
+				<target>%s interne Links aus dem Inhalt anderer Seiten zeigen hierher.</target>
+			</trans-unit>
+			<trans-unit id="link.orphan" approved="yes">
+				<source>Orphaned page: no other page links here from its content.</source>
+				<target>Verwaiste Seite: Keine andere Seite verlinkt aus ihrem Inhalt hierher.</target>
+			</trans-unit>
+			<trans-unit id="link.orphan.hint" approved="yes">
+				<source>Visitors and search engines find pages through links. Link this page from related pages – see the suggestions below. Menus do not count.</source>
+				<target>Besucher und Suchmaschinen finden Seiten über Links. Diese Seite aus passenden Seiten verlinken – siehe Vorschläge unten. Menüs zählen nicht.</target>
+			</trans-unit>
+			<trans-unit id="link.outgoing" approved="yes">
+				<source>Link from this page to</source>
+				<target>Von dieser Seite verlinken auf</target>
+			</trans-unit>
+			<trans-unit id="link.toHere" approved="yes">
+				<source>Pages that could link here</source>
+				<target>Diese Seiten könnten hierher verlinken</target>
+			</trans-unit>
+			<trans-unit id="link.none" approved="yes">
+				<source>No suggestions.</source>
+				<target>Keine Vorschläge.</target>
+			</trans-unit>
+			<trans-unit id="link.noPhrase" approved="yes">
+				<source>Enter a focus keyword to see pages that mention it.</source>
+				<target>Ein Fokus-Keyword eintragen, um Seiten zu sehen, die es erwähnen.</target>
+			</trans-unit>
+			<trans-unit id="link.notAnalyzed" approved="yes">
+				<source>Suggestions use the texts of checked pages. Check all pages once in the module Web › SEO traffic light.</source>
+				<target>Die Vorschläge nutzen die Texte geprüfter Seiten. Einmal alle Seiten im Modul Web › SEO-Ampel prüfen.</target>
+			</trans-unit>
+			<trans-unit id="link.terms" approved="yes">
+				<source>Most frequent terms</source>
+				<target>Häufigste Begriffe</target>
+			</trans-unit>
+			<trans-unit id="link.copy" approved="yes">
+				<source>Copy link</source>
+				<target>Link kopieren</target>
+			</trans-unit>
+			<trans-unit id="link.copied" approved="yes">
+				<source>Copied</source>
+				<target>Kopiert</target>
+			</trans-unit>
+			<trans-unit id="link.edit" approved="yes">
+				<source>Edit page</source>
+				<target>Seite bearbeiten</target>
+			</trans-unit>
+			<trans-unit id="link.reason.phrase" approved="yes">
+				<source>the text mentions “%s”</source>
+				<target>der Text erwähnt „%s“</target>
+			</trans-unit>
+			<trans-unit id="link.reason.terms" approved="yes">
+				<source>shared terms: %s</source>
+				<target>gemeinsame Begriffe: %s</target>
+			</trans-unit>
+			<trans-unit id="link.reason.mentions" approved="yes">
+				<source>mentions “%s”</source>
+				<target>erwähnt „%s“</target>
+			</trans-unit>
+			<trans-unit id="linking.orphans" approved="yes">
+				<source>Orphaned pages</source>
+				<target>Verwaiste Seiten</target>
+			</trans-unit>
+			<trans-unit id="linking.orphans.intro" approved="yes">
+				<source>Rated pages without a link from the content of another page of the site. Counted are links in content elements and – for checked pages – in the rendered content area; menus, header and footer do not count.</source>
+				<target>Bewertete Seiten ohne Link aus dem Inhalt einer anderen Seite der Website. Gezählt werden Links in Inhaltselementen und – bei geprüften Seiten – im gerenderten Inhaltsbereich; Menüs, Kopf- und Fußbereich zählen nicht.</target>
+			</trans-unit>
+			<trans-unit id="linking.orphans.none" approved="yes">
+				<source>No orphaned pages.</source>
+				<target>Keine verwaisten Seiten.</target>
+			</trans-unit>
+			<trans-unit id="linking.coverage" approved="yes">
+				<source>Link data from the rendered page: %1$s of %2$s pages checked.</source>
+				<target>Linkdaten aus der gerenderten Seite: %1$s von %2$s Seiten geprüft.</target>
+			</trans-unit>
+			<trans-unit id="linking.pro" approved="yes">
+				<source>Pro</source>
+				<target>Pro</target>
+			</trans-unit>
+			<trans-unit id="cannibal.title.list" approved="yes">
+				<source>Competing pages (cannibalisation)</source>
+				<target>Konkurrierende Seiten (Kannibalisierung)</target>
+			</trans-unit>
+			<trans-unit id="cannibal.intro" approved="yes">
+				<source>Pages of the same language that aim at the same search term compete with each other in search results. Give each page its own focus – or merge them.</source>
+				<target>Seiten derselben Sprache, die auf denselben Suchbegriff zielen, machen sich in den Suchergebnissen Konkurrenz. Jeder Seite einen eigenen Schwerpunkt geben – oder sie zusammenlegen.</target>
+			</trans-unit>
+			<trans-unit id="cannibal.none" approved="yes">
+				<source>No competing pages.</source>
+				<target>Keine konkurrierenden Seiten.</target>
+			</trans-unit>
+			<trans-unit id="cannibal.keyword" approved="yes">
+				<source>Same focus keyword</source>
+				<target>Gleiches Fokus-Keyword</target>
+			</trans-unit>
+			<trans-unit id="cannibal.title" approved="yes">
+				<source>Similar title</source>
+				<target>Ähnlicher Title</target>
+			</trans-unit>
+			<trans-unit id="cannibal.viaKeyphrase" approved="yes">
+				<source>as keyphrase</source>
+				<target>als Keyphrase</target>
+			</trans-unit>
+			<trans-unit id="linking.records" approved="yes">
+				<source>Detail pages without a link</source>
+				<target>Detailseiten ohne Link</target>
+			</trans-unit>
+			<trans-unit id="linking.records.intro" approved="yes">
+				<source>Detail pages of records (e.g. study programmes, news) whose URL no checked page or detail page links to from its content. List pages count once they have been checked.</source>
+				<target>Detailseiten von Datensätzen (z. B. Studiengänge, News), auf deren URL keine geprüfte Seite oder Detailseite aus dem Inhalt verlinkt. Listenseiten zählen, sobald sie geprüft sind.</target>
+			</trans-unit>
+			<trans-unit id="linking.records.none" approved="yes">
+				<source>Every detail page is linked.</source>
+				<target>Alle Detailseiten sind verlinkt.</target>
+			</trans-unit>
+			<trans-unit id="linking.records.nodata" approved="yes">
+				<source>No link data yet: check the pages first (button above).</source>
+				<target>Noch keine Linkdaten: zuerst die Seiten prüfen (Knopf oben).</target>
+			</trans-unit>
+			<trans-unit id="linking.more" approved="yes">
+				<source>Only the first 200 are listed.</source>
+				<target>Nur die ersten 200 werden angezeigt.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

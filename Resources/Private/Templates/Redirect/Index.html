@@ -1,0 +1,110 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:layout name="Module" />
+<f:section name="Content">
+<div class="mseo-module mseo-redirects">
+    <h1>{l.title}</h1>
+    <p>{l.intro}</p>
+    <p class="d-flex flex-wrap gap-2">
+        <a class="btn btn-default btn-sm" href="{overviewUrl}">{l.back}</a>
+        <f:if condition="{redirectsModuleUrl}"><a class="btn btn-default btn-sm" href="{redirectsModuleUrl}">{l.coreModule}</a></f:if>
+    </p>
+
+    <f:if condition="!{pro}">
+        <div class="callout callout-info"><div class="callout-body">{l.pro}</div></div>
+    </f:if>
+    <f:if condition="{pro} && !{available}">
+        <div class="callout callout-warning"><div class="callout-body">{l.noRedirectsExt}</div></div>
+    </f:if>
+
+    <f:if condition="{available}">
+        <h2 class="h3 mt-4">{l.hints}</h2>
+        <f:if condition="{hints}">
+            <f:then>
+                <f:if condition="!{mayCreate}"><p class="mseo-small">{l.noPermission}</p></f:if>
+                <f:for each="{hints}" as="h">
+                    <section class="mseo-hint" aria-labelledby="mseo-hint-{h.uid}">
+                        <div class="mseo-hint-head">
+                            <h3 class="h4 mb-1" id="mseo-hint-{h.uid}"><code>{h.source}</code></h3>
+                            <p class="mseo-small mb-2">
+                                {l.page}: {h.title} [{h.page}]<f:if condition="{h.language}"> · {l.language}: {h.language}</f:if>
+                                · {l.reason}: {h.reason} · {l.when}: {h.when}
+                                <f:if condition="{h.links} > 0"> · <strong><f:format.printf arguments="{0: h.links}">{l.links}</f:format.printf></strong></f:if>
+                            </p>
+                        </div>
+                        <f:if condition="{mayCreate}">
+                            <form method="post" action="{self}" class="mseo-hint-form">
+                                <input type="hidden" name="formToken" value="{token}">
+                                <input type="hidden" name="hint" value="{h.uid}">
+                                <input type="hidden" name="action" value="create">
+                                <fieldset>
+                                    <legend class="form-label">{l.target}</legend>
+                                    <f:if condition="{h.hasSuggestion}">
+                                        <f:then>
+                                            <div class="form-check"><input class="form-check-input" type="radio" name="choice" value="suggested" id="mseo-s-{h.uid}" checked>
+                                                <label class="form-check-label" for="mseo-s-{h.uid}"><f:format.printf arguments="{0: h.suggestion}">{l.choiceSuggested}</f:format.printf></label></div>
+                                        </f:then>
+                                        <f:else><p class="mseo-small mb-1">{l.noSuggestion}</p></f:else>
+                                    </f:if>
+                                    <div class="form-check mseo-hint-row"><input class="form-check-input" type="radio" name="choice" value="page" id="mseo-p-{h.uid}" {f:if(condition: h.hasSuggestion, else: 'checked')}>
+                                        <label class="form-check-label" for="mseo-p-{h.uid}">{l.choicePage}</label>
+                                        <label class="visually-hidden" for="mseo-pu-{h.uid}">{l.pageUid}</label>
+                                        <input class="form-control form-control-sm mseo-hint-uid" type="number" min="1" name="targetPage" id="mseo-pu-{h.uid}" placeholder="{l.pageUid}"></div>
+                                    <div class="form-check mseo-hint-row"><input class="form-check-input" type="radio" name="choice" value="url" id="mseo-u-{h.uid}">
+                                        <label class="form-check-label" for="mseo-u-{h.uid}">{l.choiceUrl}</label>
+                                        <label class="visually-hidden" for="mseo-uu-{h.uid}">{l.url}</label>
+                                        <input class="form-control form-control-sm mseo-hint-url" type="text" name="targetUrl" id="mseo-uu-{h.uid}" placeholder="/neue-seite oder https://…"></div>
+                                </fieldset>
+                                <div class="mseo-hint-actions">
+                                    <f:if condition="{mayChooseCode}">
+                                        <f:then>
+                                            <label class="form-label mb-0" for="mseo-c-{h.uid}">{l.code}</label>
+                                            <select class="form-select form-select-sm mseo-hint-code" name="code" id="mseo-c-{h.uid}">
+                                                <f:for each="{codes}" as="c"><option value="{c}" {f:if(condition: '{c} == 301', then: 'selected')}>{c}</option></f:for>
+                                            </select>
+                                        </f:then>
+                                        <f:else><span class="mseo-small">{l.codeDefault}</span></f:else>
+                                    </f:if>
+                                    <button type="submit" class="btn btn-primary btn-sm">{l.create}</button>
+                                    <button type="submit" class="btn btn-default btn-sm" name="action" value="dismiss" formnovalidate>{l.dismiss}</button>
+                                </div>
+                            </form>
+                        </f:if>
+                    </section>
+                </f:for>
+            </f:then>
+            <f:else><p>{l.hintsEmpty}</p></f:else>
+        </f:if>
+
+        <h2 class="h3 mt-4">{l.checks}</h2>
+        <f:if condition="{checked}">
+            <f:then>
+                <f:if condition="{checks}">
+                    <f:then>
+                        <div class="table-fit">
+                            <table class="table table-striped mseo-table">
+                                <thead><tr><th scope="col">{l.source}</th><th scope="col">{l.target}</th><th scope="col">{l.problem}</th><th scope="col"><span class="visually-hidden">{l.edit}</span></th></tr></thead>
+                                <tbody>
+                                <f:for each="{checks}" as="c">
+                                    <tr>
+                                        <td><code>{c.source}</code></td>
+                                        <td><code>{c.target}</code></td>
+                                        <td><span class="mseo-icon mseo-icon--{c.status}" aria-hidden="true">{c.icon}</span> {c.text}</td>
+                                        <td><a class="btn btn-default btn-sm" href="{c.editUrl}">{l.edit}</a></td>
+                                    </tr>
+                                </f:for>
+                                </tbody>
+                            </table>
+                        </div>
+                    </f:then>
+                    <f:else><p>{l.checksEmpty}</p></f:else>
+                </f:if>
+            </f:then>
+            <f:else><p>{l.checksSelectPage}</p></f:else>
+        </f:if>
+    </f:if>
+<f:comment>mig-brand:start (tools/brand/sync-typo3.mjs)</f:comment>
+<footer class="mt-4 pt-3 border-top small text-body-secondary" id="mig-brand-footer"><img src="{f:uri.resource(path: 'Images/mignuti-media.png', extensionName: 'MignutiSeo')}" width="19" height="16" alt="" class="align-middle me-1"> {brand.name} {brand.version} · {brand.l.by} <a href="{brand.home}" target="_blank" rel="noopener">Mignuti Media<span class="visually-hidden"> {brand.l.newtab}</span></a> · <a href="{brand.docs}" target="_blank" rel="noopener">{brand.l.helpcontact}<span class="visually-hidden"> {brand.l.newtab}</span></a></footer>
+<f:comment>mig-brand:end</f:comment>
+</div>
+</f:section>
+</html>

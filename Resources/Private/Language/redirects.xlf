@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:mignuti_seo/Resources/Private/Language/redirects.xlf" product-name="mignuti_seo">
+		<header/>
+		<body>
+			<trans-unit id="title">
+				<source>Redirects</source>
+			</trans-unit>
+			<trans-unit id="module.title">
+				<source>Redirects</source>
+			</trans-unit>
+			<trans-unit id="module.intro">
+				<source>Addresses that lead nowhere since a page was deleted, hidden or moved to another site – with a suggested target. A click creates a redirect in the core module „Redirects“ (301 by default). Below: the check of all redirects of the site.</source>
+			</trans-unit>
+			<trans-unit id="module.back">
+				<source>Back to the overview</source>
+			</trans-unit>
+			<trans-unit id="module.coreModule">
+				<source>Open module „Redirects“</source>
+			</trans-unit>
+			<trans-unit id="module.noRedirectsExt">
+				<source>The redirect assistant needs the core extension „redirects“ (typo3/cms-redirects). Please install and activate it.</source>
+			</trans-unit>
+			<trans-unit id="module.pro">
+				<source>The redirect assistant is part of Mignuti SEO Pro.</source>
+			</trans-unit>
+			<trans-unit id="module.hints">
+				<source>Suggested redirects</source>
+			</trans-unit>
+			<trans-unit id="module.hintsEmpty">
+				<source>No open suggestions. When a page is deleted, hidden or moved to another site, its address appears here.</source>
+			</trans-unit>
+			<trans-unit id="module.address">
+				<source>Address</source>
+			</trans-unit>
+			<trans-unit id="module.page">
+				<source>Page</source>
+			</trans-unit>
+			<trans-unit id="module.reason">
+				<source>Reason</source>
+			</trans-unit>
+			<trans-unit id="module.language">
+				<source>Language</source>
+			</trans-unit>
+			<trans-unit id="module.links">
+				<source>%d internal links point here</source>
+			</trans-unit>
+			<trans-unit id="module.when">
+				<source>Since</source>
+			</trans-unit>
+			<trans-unit id="module.target">
+				<source>Redirect to</source>
+			</trans-unit>
+			<trans-unit id="module.choiceSuggested">
+				<source>Suggestion: %s</source>
+			</trans-unit>
+			<trans-unit id="module.choicePage">
+				<source>Other page (ID)</source>
+			</trans-unit>
+			<trans-unit id="module.choiceUrl">
+				<source>Path or URL</source>
+			</trans-unit>
+			<trans-unit id="module.pageUid">
+				<source>Page ID</source>
+			</trans-unit>
+			<trans-unit id="module.url">
+				<source>Path or URL</source>
+			</trans-unit>
+			<trans-unit id="module.code">
+				<source>Status code</source>
+			</trans-unit>
+			<trans-unit id="module.codeDefault">
+				<source>Status code: default of the installation (field “Status code” of redirects is not allowed for your group – administrators can allow it, 301 is recommended for removed pages).</source>
+			</trans-unit>
+			<trans-unit id="module.create">
+				<source>Create redirect</source>
+			</trans-unit>
+			<trans-unit id="module.dismiss">
+				<source>Dismiss</source>
+			</trans-unit>
+			<trans-unit id="module.noPermission">
+				<source>You may not create redirects (table sys_redirect). Please ask an administrator.</source>
+			</trans-unit>
+			<trans-unit id="module.noSuggestion">
+				<source>No suggestion found.</source>
+			</trans-unit>
+			<trans-unit id="module.checks">
+				<source>Check of existing redirects</source>
+			</trans-unit>
+			<trans-unit id="module.checksEmpty">
+				<source>No problems found: no chains, no loops, no targets that lead nowhere.</source>
+			</trans-unit>
+			<trans-unit id="module.checksSelectPage">
+				<source>Select a page in the page tree to check the redirects of its site.</source>
+			</trans-unit>
+			<trans-unit id="module.source">
+				<source>Source</source>
+			</trans-unit>
+			<trans-unit id="module.problem">
+				<source>Finding</source>
+			</trans-unit>
+			<trans-unit id="module.edit">
+				<source>Edit</source>
+			</trans-unit>
+			<trans-unit id="reason.deleted">
+				<source>page deleted</source>
+			</trans-unit>
+			<trans-unit id="reason.hidden">
+				<source>page hidden</source>
+			</trans-unit>
+			<trans-unit id="reason.moved">
+				<source>moved to another site</source>
+			</trans-unit>
+			<trans-unit id="notify.title">
+				<source>Address leads nowhere</source>
+			</trans-unit>
+			<trans-unit id="notify.one.deleted">
+				<source>„%1$s“ (%2$s) was deleted – visitors and search engines now get an error page.</source>
+			</trans-unit>
+			<trans-unit id="notify.one.hidden">
+				<source>„%1$s“ (%2$s) is hidden – visitors and search engines now get an error page.</source>
+			</trans-unit>
+			<trans-unit id="notify.one.moved">
+				<source>„%1$s“ (%2$s) moved to another site and has a new address.</source>
+			</trans-unit>
+			<trans-unit id="notify.many.deleted">
+				<source>%1$d addresses (from „%2$s“ and its subpages) lead nowhere since the deletion.</source>
+			</trans-unit>
+			<trans-unit id="notify.many.hidden">
+				<source>%1$d addresses of „%2$s“ lead nowhere since it was hidden.</source>
+			</trans-unit>
+			<trans-unit id="notify.many.moved">
+				<source>%1$d addresses (from „%2$s“ and its subpages) changed with the move to another site.</source>
+			</trans-unit>
+			<trans-unit id="notify.links">
+				<source>%d internal links point to it.</source>
+			</trans-unit>
+			<trans-unit id="notify.where">
+				<source>Create a redirect: Web → SEO-Ampel → Redirects.</source>
+			</trans-unit>
+			<trans-unit id="notice.title">
+				<source>Redirect suggested:</source>
+			</trans-unit>
+			<trans-unit id="notice.text">
+				<source>%1$s leads nowhere (%2$s).</source>
+			</trans-unit>
+			<trans-unit id="notice.action">
+				<source>Create redirect</source>
+			</trans-unit>
+			<trans-unit id="summary.title">
+				<source>Redirects:</source>
+			</trans-unit>
+			<trans-unit id="summary.none">
+				<source>no open suggestions, no problems.</source>
+			</trans-unit>
+			<trans-unit id="summary.text">
+				<source>%1$d open suggestions · %2$d problems · %3$d chains.</source>
+			</trans-unit>
+			<trans-unit id="summary.action">
+				<source>Show</source>
+			</trans-unit>
+			<trans-unit id="flash.dismissed">
+				<source>Suggestion for %s dismissed.</source>
+			</trans-unit>
+			<trans-unit id="flash.noTarget">
+				<source>Please choose a valid target (existing page ID, path starting with / or URL with http(s)://).</source>
+			</trans-unit>
+			<trans-unit id="flash.failed">
+				<source>The redirect could not be created. %s</source>
+			</trans-unit>
+			<trans-unit id="flash.created">
+				<source>Redirect created: %1$s → %2$s (%3$s). Details in the module „Redirects“.</source>
+			</trans-unit>
+			<trans-unit id="redirect.description">
+				<source>Mignuti SEO: „%1$s“ – %2$s</source>
+			</trans-unit>
+			<trans-unit id="check.pageDeleted">
+				<source>Target page is deleted – the redirect leads to an error page.</source>
+			</trans-unit>
+			<trans-unit id="check.pageHidden">
+				<source>Target page is hidden or not online – the redirect leads to an error page.</source>
+			</trans-unit>
+			<trans-unit id="check.chain">
+				<source>Chain over %d redirects – better point directly to the final target.</source>
+			</trans-unit>
+			<trans-unit id="check.loop">
+				<source>Loop – the redirects point to each other and never reach a page.</source>
+			</trans-unit>
+			<trans-unit id="check.target404">
+				<source>No page found at %s – the redirect probably leads to an error page.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

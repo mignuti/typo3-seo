@@ -1,0 +1,38 @@
+# No scanning of Classes/: analysis classes are plain PHP, created with GeneralUtility::makeInstance (TYPO3 12-14).
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Mignuti\Seo\Controller\ModuleController:
+    public: true
+
+  Mignuti\Seo\Controller\AjaxController:
+    public: true
+
+  Mignuti\Seo\Analysis\PageAnalysis:
+    public: true
+
+  Mignuti\Seo\EventListener\PageModuleHeader:
+    tags:
+      - name: event.listener
+        identifier: 'mignuti-seo/page-module-header'
+        event: TYPO3\CMS\Backend\Controller\Event\ModifyPageLayoutContentEvent
+
+  Mignuti\Seo\Command\AnalyzeCommand:
+    tags:
+      - name: console.command
+        command: 'mignuti-seo:analyze'
+        description: 'Mignuti SEO: analyze all pages of a site (or a page tree) and store the traffic light results'
+        schedulable: true
+
+  # --- Redirect assistant (WORD-170) ---
+  Mignuti\Seo\Controller\RedirectController:
+    public: true
+
+  Mignuti\Seo\EventListener\RedirectHintNotice:
+    tags:
+      - name: event.listener
+        identifier: 'mignuti-seo/redirect-hint-notice'
+        event: TYPO3\CMS\Backend\Controller\Event\ModifyPageLayoutContentEvent

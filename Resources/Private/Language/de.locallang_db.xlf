@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:mignuti_seo/Resources/Private/Language/locallang_db.xlf" product-name="mignuti_seo">
+		<header/>
+		<body>
+			<trans-unit id="pages.tx_mignutiseo_keyword" approved="yes">
+				<source>Focus keyword</source>
+				<target>Fokus-Keyword</target>
+			</trans-unit>
+			<trans-unit id="pages.tx_mignutiseo_keyword.description" approved="yes">
+				<source>The search term this page should be found with. Optional – used only by the SEO check, not output on the website.</source>
+				<target>Der Suchbegriff, mit dem diese Seite gefunden werden soll. Optional – nur für den SEO-Check, wird nicht auf der Website ausgegeben.</target>
+			</trans-unit>
+			<trans-unit id="pages.tx_mignutiseo_skip" approved="yes">
+				<source>Do not rate this page</source>
+				<target>Seite nicht bewerten</target>
+			</trans-unit>
+			<trans-unit id="pages.tx_mignutiseo_skip.description" approved="yes">
+				<source>For pages that should not rank (imprint, privacy, thank-you pages).</source>
+				<target>Für Seiten, die nicht ranken sollen (Impressum, Datenschutz, Danke-Seiten).</target>
+			</trans-unit>
+			<trans-unit id="pages.tx_mignutiseo_analysis" approved="yes">
+				<source>SEO traffic light</source>
+				<target>SEO-Ampel</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

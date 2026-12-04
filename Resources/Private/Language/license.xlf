@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" datatype="plaintext" original="license.xlf" product-name="mignuti_seo">
+    <body>
+      <trans-unit id="title">
+        <source>Mignuti SEO + GEO Pro – licence</source>
+      </trans-unit>
+      <trans-unit id="proNote">
+        <source>With a Pro licence (one key for Mignuti SEO and Mignuti GEO) you also get:</source>
+      </trans-unit>
+      <trans-unit id="proLocked">
+        <source>Pro function – available with a Mignuti SEO + GEO Pro licence. Data and settings are kept.</source>
+      </trans-unit>
+      <trans-unit id="shop">
+        <source>Prices and licence</source>
+      </trans-unit>
+      <trans-unit id="newtab">
+        <source>opens in a new tab</source>
+      </trans-unit>
+      <trans-unit id="key">
+        <source>Licence key</source>
+      </trans-unit>
+      <trans-unit id="keyHelp">
+        <source>Starts with MIGP1-. Checked on this server only – nothing is sent to Mignuti Media. Applies to both extensions.</source>
+      </trans-unit>
+      <trans-unit id="save">
+        <source>Save key</source>
+      </trans-unit>
+      <trans-unit id="remove">
+        <source>Remove key</source>
+      </trans-unit>
+      <trans-unit id="field.type">
+        <source>Licence</source>
+      </trans-unit>
+      <trans-unit id="field.customer">
+        <source>Licensee</source>
+      </trans-unit>
+      <trans-unit id="field.domains">
+        <source>Domains</source>
+      </trans-unit>
+      <trans-unit id="field.instances">
+        <source>Instances (agency)</source>
+      </trans-unit>
+      <trans-unit id="field.expires">
+        <source>Valid until</source>
+      </trans-unit>
+      <trans-unit id="field.id">
+        <source>Licence ID</source>
+      </trans-unit>
+      <trans-unit id="field.hosts">
+        <source>Checked hosts</source>
+      </trans-unit>
+      <trans-unit id="fromEnv">
+        <source>The key is set by the environment variable MIGNUTI_LICENSE_KEY.</source>
+      </trans-unit>
+      <trans-unit id="onlyMaintainer">
+        <source>Only system maintainers can enter the key (or set it under Settings → Extension Configuration → mignuti_seo / mignuti_geo, or as environment variable MIGNUTI_LICENSE_KEY).</source>
+      </trans-unit>
+      <trans-unit id="dev">
+        <source>Development or staging system: Pro functions are free here.</source>
+      </trans-unit>
+      <trans-unit id="privacy">
+        <source>The licence check runs offline; no data leave this server.</source>
+      </trans-unit>
+      <trans-unit id="domains.any">
+        <source>any (agency licence)</source>
+      </trans-unit>
+      <trans-unit id="type.site">
+        <source>Site</source>
+      </trans-unit>
+      <trans-unit id="type.agency">
+        <source>Agency</source>
+      </trans-unit>
+      <trans-unit id="type.customer">
+        <source>Customer licence</source>
+      </trans-unit>
+      <trans-unit id="type.trial">
+        <source>Trial (30 days)</source>
+      </trans-unit>
+      <trans-unit id="status.free">
+        <source>Free version – Pro functions are switched off.</source>
+      </trans-unit>
+      <trans-unit id="status.active">
+        <source>Pro active – valid until %s.</source>
+      </trans-unit>
+      <trans-unit id="status.dev">
+        <source>Pro active on this development/staging system (no key needed).</source>
+      </trans-unit>
+      <trans-unit id="status.expired">
+        <source>The licence ended on %s – back to the free version, Pro functions are off. Data and settings are kept; renew the licence to switch Pro on again.</source>
+      </trans-unit>
+      <trans-unit id="status.outdated">
+        <source>The licence ended on %s and does not cover this newer version – Pro functions are off. Renew the licence or keep the previous version.</source>
+      </trans-unit>
+      <trans-unit id="status.trial_ended">
+        <source>The trial licence ended on %s – Pro functions are off.</source>
+      </trans-unit>
+      <trans-unit id="status.domain">
+        <source>The key is valid but not for this domain – Pro functions are off.</source>
+      </trans-unit>
+      <trans-unit id="status.invalid">
+        <source>The key is not valid (typo or changed?) – Pro functions are off.</source>
+      </trans-unit>
+      <trans-unit id="status.no_sodium">
+        <source>The PHP extension sodium is missing, the key cannot be checked – Pro functions are off.</source>
+      </trans-unit>
+      <trans-unit id="save.saved">
+        <source>Licence key saved.</source>
+      </trans-unit>
+      <trans-unit id="save.removed">
+        <source>Licence key removed.</source>
+      </trans-unit>
+      <trans-unit id="save.token">
+        <source>The form has expired – please try again.</source>
+      </trans-unit>
+      <trans-unit id="save.denied">
+        <source>Only system maintainers can change the licence key.</source>
+      </trans-unit>
+      <trans-unit id="save.format">
+        <source>This is not a licence key (it starts with MIGP1-).</source>
+      </trans-unit>
+      <trans-unit id="save.failed">
+        <source>The key could not be saved:</source>
+      </trans-unit>
+      <trans-unit id="feature.records">
+        <source>Detail pages of records (e.g. courses, news) in the traffic light, llms.txt and llms-full.txt</source>
+      </trans-unit>
+      <trans-unit id="feature.listEdit">
+        <source>Edit meta data directly in the list, CSV import</source>
+      </trans-unit>
+      <trans-unit id="feature.redirects">
+        <source>Redirect assistant when pages are deleted, hidden or moved</source>
+      </trans-unit>
+      <trans-unit id="feature.linking">
+        <source>Orphaned pages, linking suggestions, competing pages</source>
+      </trans-unit>
+      <trans-unit id="feature.geoLight">
+        <source>GEO traffic light per page (AI readiness)</source>
+      </trans-unit>
+      <trans-unit id="feature.stats">
+        <source>Statistics of AI crawlers and visits from AI assistants</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

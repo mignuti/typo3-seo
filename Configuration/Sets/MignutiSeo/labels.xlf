@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en" datatype="plaintext" original="EXT:mignuti_seo/Configuration/Sets/MignutiSeo/labels.xlf" product-name="mignuti_seo">
+    <header/>
+    <body>
+      <trans-unit id="label">
+        <source>Mignuti SEO (traffic light thresholds)</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiSeo">
+        <source>Mignuti SEO</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiSeo.general">
+        <source>General</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiSeo.snippet">
+        <source>Title and description</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiSeo.keyword">
+        <source>Focus keyword</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiSeo.content">
+        <source>Content, links, URL</source>
+      </trans-unit>
+      <trans-unit id="categories.mignutiSeo.readability">
+        <source>Readability</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.titleMinChars">
+        <source>Title: minimum characters</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.titleMaxChars">
+        <source>Title: maximum characters</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.titleMaxPixels">
+        <source>Title: maximum width in pixels (Google cuts off)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.descriptionMinChars">
+        <source>Description: minimum characters</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.descriptionMaxChars">
+        <source>Description: maximum characters</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.descriptionMaxPixels">
+        <source>Description: maximum width in pixels (desktop)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.descriptionMaxPixelsMobile">
+        <source>Description: maximum width in pixels (mobile preview)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.requireKeyword">
+        <source>Focus keyword is required</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.keywordDensityMin">
+        <source>Keyword density: minimum percent</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.keywordDensityMax">
+        <source>Keyword density: maximum percent</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.introWords">
+        <source>Introduction: first N words</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.minWords">
+        <source>Text: minimum words</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.contentSelector">
+        <source>Content area of the page template (CSS: main, #content, .main; several comma-separated)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.minInternalLinks">
+        <source>Minimum internal links</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.minExternalLinks">
+        <source>Minimum external links (0 = only a note)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.requireOgImage">
+        <source>Social media image (Open Graph) is expected</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.slugMaxChars">
+        <source>URL: maximum characters</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.stopwords">
+        <source>Filler words in the URL (comma-separated)</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.fleschGood">
+        <source>Flesch: good from</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.fleschOk">
+        <source>Flesch: acceptable from</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.maxSentenceWords">
+        <source>Long sentence: more than N words</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.longSentenceShare">
+        <source>Long sentences: maximum percent</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.passiveShare">
+        <source>Passive voice: maximum percent</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.scoreGood">
+        <source>Traffic light green from score</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.scoreOk">
+        <source>Traffic light yellow from score</source>
+      </trans-unit>
+      <trans-unit id="settings.mignutiSeo.doktypes">
+        <source>Rated page types (doktype, comma-separated)</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,52 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:comment>WORD-167: licence of „Mignuti SEO + GEO Pro“ – status, key form (system maintainers), note on Pro functions. Generated copy in EXT:mignuti_geo (typo3/tools/sync-license.py).</f:comment>
+<details class="card mt-4 mb-3 mig-license" id="mig-license" {f:if(condition: lic.open, then: 'open')}>
+    <summary class="card-header"><strong>{lic.l.title}</strong> <span class="mig-license-state mig-license-state--{lic.tone}">{lic.statusText}</span></summary>
+    <div class="card-body">
+        <f:if condition="{lic.saved}">
+            <div class="callout {f:if(condition: lic.saved.ok, then: 'callout-success', else: 'callout-danger')}" role="status"><div class="callout-body">{lic.saved.message}</div></div>
+        </f:if>
+        <f:if condition="{lic.hasKey}">
+            <dl class="mig-license-facts mb-3">
+                <f:if condition="{lic.type}"><dt>{lic.l.type}</dt><dd>{lic.type}</dd></f:if>
+                <f:if condition="{lic.customer}"><dt>{lic.l.customer}</dt><dd>{lic.customer}</dd></f:if>
+                <f:if condition="{lic.domains}"><dt>{lic.l.domains}</dt><dd>{lic.domains}</dd></f:if>
+                <f:if condition="{lic.instances}"><dt>{lic.l.instances}</dt><dd>{lic.instances}</dd></f:if>
+                <f:if condition="{lic.expires}"><dt>{lic.l.expires}</dt><dd>{lic.expires}</dd></f:if>
+                <f:if condition="{lic.id}"><dt>{lic.l.id}</dt><dd>{lic.id} <span class="mig-license-mono">{lic.keyMasked}</span></dd></f:if>
+                <dt>{lic.l.hosts}</dt><dd>{lic.hosts}</dd>
+            </dl>
+        </f:if>
+        <f:if condition="{lic.pro}">
+            <f:else>
+                <p class="mb-1">{lic.l.proNote}</p>
+                <ul class="mb-2"><f:for each="{lic.features}" as="feat"><li>{feat}</li></f:for></ul>
+                <p><a class="btn btn-default btn-sm" href="{lic.shop}" target="_blank" rel="noopener">{lic.l.shop}<span class="visually-hidden"> {lic.l.newtab}</span></a></p>
+            </f:else>
+        </f:if>
+        <f:if condition="{lic.fromEnv}">
+            <f:then><p class="mb-0">{lic.l.fromEnv}</p></f:then>
+            <f:else>
+                <f:if condition="{lic.canEdit}">
+                    <f:then>
+                        <form method="post" action="{moduleUrl}" class="mig-license-form">
+                            <input type="hidden" name="id" value="{id}">
+                            <input type="hidden" name="action" value="{lic.action}">
+                            <input type="hidden" name="formToken" value="{lic.token}">
+                            <label for="mig-license-key" class="form-label">{lic.l.key}</label>
+                            <textarea id="mig-license-key" name="licenseKey" rows="3" class="form-control mig-license-mono" aria-describedby="mig-license-help" spellcheck="false" autocomplete="off"></textarea>
+                            <p id="mig-license-help" class="form-text">{lic.l.keyHelp}</p>
+                            <p class="d-flex flex-wrap gap-2 mb-0">
+                                <button type="submit" class="btn btn-default mig-license-save">{lic.l.save}</button>
+                                <f:if condition="{lic.hasKey}"><button type="submit" name="licenseKey" value="" class="btn btn-default">{lic.l.remove}</button></f:if>
+                            </p>
+                        </form>
+                    </f:then>
+                    <f:else><p class="mb-0">{lic.l.onlyMaintainer}</p></f:else>
+                </f:if>
+            </f:else>
+        </f:if>
+        <p class="small text-body-secondary mt-2 mb-0">{lic.l.privacy}</p>
+    </div>
+</details>
+</html>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:mignuti_seo/Resources/Private/Language/locallang_pro.xlf" product-name="mignuti_seo">
+		<header/>
+		<body>
+			<trans-unit id="pages.tx_mignutiseo_keyphrases">
+				<source>More keyphrases / synonyms</source>
+			</trans-unit>
+			<trans-unit id="pages.tx_mignutiseo_keyphrases.description">
+				<source>Up to four more search terms or synonyms, one per line (e.g. “nursing degree”, “study nursing”). Checked like the focus keyword, as a recommendation only.</source>
+			</trans-unit>
+			<trans-unit id="check.keyphrase">
+				<source>Keyphrase</source>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.good">
+				<source>“%1$s” appears %2$s× in the text and in the title, H1 or introduction.</source>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.weak">
+				<source>“%1$s” appears %2$s× in the text, but not in the title, H1 or introduction.</source>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.weak.hint">
+				<source>Use the phrase once in a prominent place: in the title, the H1 or the first paragraph.</source>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.missing">
+				<source>“%1$s” does not appear in the text yet.</source>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.missing.hint">
+				<source>Use the phrase in the text (the words may also stand in another order) – or remove it if it does not fit this page.</source>
+			</trans-unit>
+			<trans-unit id="check.keyphrase.snippet">
+				<source>“%1$s” is in the title or description; the text is checked after saving.</source>
+			</trans-unit>
+			<trans-unit id="link.title">
+				<source>Internal links</source>
+			</trans-unit>
+			<trans-unit id="link.incoming">
+				<source>%s internal links from the content of other pages point here.</source>
+			</trans-unit>
+			<trans-unit id="link.orphan">
+				<source>Orphaned page: no other page links here from its content.</source>
+			</trans-unit>
+			<trans-unit id="link.orphan.hint">
+				<source>Visitors and search engines find pages through links. Link this page from related pages – see the suggestions below. Menus do not count.</source>
+			</trans-unit>
+			<trans-unit id="link.outgoing">
+				<source>Link from this page to</source>
+			</trans-unit>
+			<trans-unit id="link.toHere">
+				<source>Pages that could link here</source>
+			</trans-unit>
+			<trans-unit id="link.none">
+				<source>No suggestions.</source>
+			</trans-unit>
+			<trans-unit id="link.noPhrase">
+				<source>Enter a focus keyword to see pages that mention it.</source>
+			</trans-unit>
+			<trans-unit id="link.notAnalyzed">
+				<source>Suggestions use the texts of checked pages. Check all pages once in the module Web › SEO traffic light.</source>
+			</trans-unit>
+			<trans-unit id="link.terms">
+				<source>Most frequent terms</source>
+			</trans-unit>
+			<trans-unit id="link.copy">
+				<source>Copy link</source>
+			</trans-unit>
+			<trans-unit id="link.copied">
+				<source>Copied</source>
+			</trans-unit>
+			<trans-unit id="link.edit">
+				<source>Edit page</source>
+			</trans-unit>
+			<trans-unit id="link.reason.phrase">
+				<source>the text mentions “%s”</source>
+			</trans-unit>
+			<trans-unit id="link.reason.terms">
+				<source>shared terms: %s</source>
+			</trans-unit>
+			<trans-unit id="link.reason.mentions">
+				<source>mentions “%s”</source>
+			</trans-unit>
+			<trans-unit id="linking.orphans">
+				<source>Orphaned pages</source>
+			</trans-unit>
+			<trans-unit id="linking.orphans.intro">
+				<source>Rated pages without a link from the content of another page of the site. Counted are links in content elements and – for checked pages – in the rendered content area; menus, header and footer do not count.</source>
+			</trans-unit>
+			<trans-unit id="linking.orphans.none">
+				<source>No orphaned pages.</source>
+			</trans-unit>
+			<trans-unit id="linking.coverage">
+				<source>Link data from the rendered page: %1$s of %2$s pages checked.</source>
+			</trans-unit>
+			<trans-unit id="linking.pro">
+				<source>Pro</source>
+			</trans-unit>
+			<trans-unit id="cannibal.title.list">
+				<source>Competing pages (cannibalisation)</source>
+			</trans-unit>
+			<trans-unit id="cannibal.intro">
+				<source>Pages of the same language that aim at the same search term compete with each other in search results. Give each page its own focus – or merge them.</source>
+			</trans-unit>
+			<trans-unit id="cannibal.none">
+				<source>No competing pages.</source>
+			</trans-unit>
+			<trans-unit id="cannibal.keyword">
+				<source>Same focus keyword</source>
+			</trans-unit>
+			<trans-unit id="cannibal.title">
+				<source>Similar title</source>
+			</trans-unit>
+			<trans-unit id="cannibal.viaKeyphrase">
+				<source>as keyphrase</source>
+			</trans-unit>
+			<trans-unit id="linking.records">
+				<source>Detail pages without a link</source>
+			</trans-unit>
+			<trans-unit id="linking.records.intro">
+				<source>Detail pages of records (e.g. study programmes, news) whose URL no checked page or detail page links to from its content. List pages count once they have been checked.</source>
+			</trans-unit>
+			<trans-unit id="linking.records.none">
+				<source>Every detail page is linked.</source>
+			</trans-unit>
+			<trans-unit id="linking.records.nodata">
+				<source>No link data yet: check the pages first (button above).</source>
+			</trans-unit>
+			<trans-unit id="linking.more">
+				<source>Only the first 200 are listed.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

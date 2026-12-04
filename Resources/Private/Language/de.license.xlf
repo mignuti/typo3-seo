@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="license.xlf" product-name="mignuti_seo">
+    <body>
+      <trans-unit id="title" approved="yes">
+        <source>Mignuti SEO + GEO Pro – licence</source>
+        <target>Mignuti SEO + GEO Pro – Lizenz</target>
+      </trans-unit>
+      <trans-unit id="proNote" approved="yes">
+        <source>With a Pro licence (one key for Mignuti SEO and Mignuti GEO) you also get:</source>
+        <target>Mit einer Pro-Lizenz (ein Schlüssel für Mignuti SEO und Mignuti GEO) kommen dazu:</target>
+      </trans-unit>
+      <trans-unit id="proLocked" approved="yes">
+        <source>Pro function – available with a Mignuti SEO + GEO Pro licence. Data and settings are kept.</source>
+        <target>Pro-Funktion – verfügbar mit einer Lizenz für Mignuti SEO + GEO Pro. Daten und Einstellungen bleiben erhalten.</target>
+      </trans-unit>
+      <trans-unit id="shop" approved="yes">
+        <source>Prices and licence</source>
+        <target>Preise und Lizenz</target>
+      </trans-unit>
+      <trans-unit id="newtab" approved="yes">
+        <source>opens in a new tab</source>
+        <target>öffnet in neuem Tab</target>
+      </trans-unit>
+      <trans-unit id="key" approved="yes">
+        <source>Licence key</source>
+        <target>Lizenzschlüssel</target>
+      </trans-unit>
+      <trans-unit id="keyHelp" approved="yes">
+        <source>Starts with MIGP1-. Checked on this server only – nothing is sent to Mignuti Media. Applies to both extensions.</source>
+        <target>Beginnt mit MIGP1-. Wird nur auf diesem Server geprüft – es wird nichts an Mignuti Media gesendet. Gilt für beide Extensions.</target>
+      </trans-unit>
+      <trans-unit id="save" approved="yes">
+        <source>Save key</source>
+        <target>Schlüssel speichern</target>
+      </trans-unit>
+      <trans-unit id="remove" approved="yes">
+        <source>Remove key</source>
+        <target>Schlüssel entfernen</target>
+      </trans-unit>
+      <trans-unit id="field.type" approved="yes">
+        <source>Licence</source>
+        <target>Lizenz</target>
+      </trans-unit>
+      <trans-unit id="field.customer" approved="yes">
+        <source>Licensee</source>
+        <target>Lizenznehmer</target>
+      </trans-unit>
+      <trans-unit id="field.domains" approved="yes">
+        <source>Domains</source>
+        <target>Domains</target>
+      </trans-unit>
+      <trans-unit id="field.instances" approved="yes">
+        <source>Instances (agency)</source>
+        <target>Instanzen (Agentur)</target>
+      </trans-unit>
+      <trans-unit id="field.expires" approved="yes">
+        <source>Valid until</source>
+        <target>Gültig bis</target>
+      </trans-unit>
+      <trans-unit id="field.id" approved="yes">
+        <source>Licence ID</source>
+        <target>Lizenz-ID</target>
+      </trans-unit>
+      <trans-unit id="field.hosts" approved="yes">
+        <source>Checked hosts</source>
+        <target>Geprüfte Hosts</target>
+      </trans-unit>
+      <trans-unit id="fromEnv" approved="yes">
+        <source>The key is set by the environment variable MIGNUTI_LICENSE_KEY.</source>
+        <target>Der Schlüssel kommt aus der Umgebungsvariable MIGNUTI_LICENSE_KEY.</target>
+      </trans-unit>
+      <trans-unit id="onlyMaintainer" approved="yes">
+        <source>Only system maintainers can enter the key (or set it under Settings → Extension Configuration → mignuti_seo / mignuti_geo, or as environment variable MIGNUTI_LICENSE_KEY).</source>
+        <target>Den Schlüssel können nur System-Maintainer eintragen (oder unter Einstellungen → Extension-Konfiguration → mignuti_seo / mignuti_geo bzw. als Umgebungsvariable MIGNUTI_LICENSE_KEY setzen).</target>
+      </trans-unit>
+      <trans-unit id="dev" approved="yes">
+        <source>Development or staging system: Pro functions are free here.</source>
+        <target>Entwicklungs- oder Staging-System: Die Pro-Funktionen sind hier frei.</target>
+      </trans-unit>
+      <trans-unit id="privacy" approved="yes">
+        <source>The licence check runs offline; no data leave this server.</source>
+        <target>Die Lizenzprüfung läuft offline; es verlassen keine Daten diesen Server.</target>
+      </trans-unit>
+      <trans-unit id="domains.any" approved="yes">
+        <source>any (agency licence)</source>
+        <target>beliebig (Agenturlizenz)</target>
+      </trans-unit>
+      <trans-unit id="type.site" approved="yes">
+        <source>Site</source>
+        <target>Website</target>
+      </trans-unit>
+      <trans-unit id="type.agency" approved="yes">
+        <source>Agency</source>
+        <target>Agentur</target>
+      </trans-unit>
+      <trans-unit id="type.customer" approved="yes">
+        <source>Customer licence</source>
+        <target>Kundenlizenz</target>
+      </trans-unit>
+      <trans-unit id="type.trial" approved="yes">
+        <source>Trial (30 days)</source>
+        <target>Testlizenz (30 Tage)</target>
+      </trans-unit>
+      <trans-unit id="status.free" approved="yes">
+        <source>Free version – Pro functions are switched off.</source>
+        <target>Kostenlose Version – die Pro-Funktionen sind aus.</target>
+      </trans-unit>
+      <trans-unit id="status.active" approved="yes">
+        <source>Pro active – valid until %s.</source>
+        <target>Pro aktiv – gültig bis %s.</target>
+      </trans-unit>
+      <trans-unit id="status.dev" approved="yes">
+        <source>Pro active on this development/staging system (no key needed).</source>
+        <target>Pro aktiv auf diesem Entwicklungs-/Staging-System (kein Schlüssel nötig).</target>
+      </trans-unit>
+      <trans-unit id="status.expired" approved="yes">
+        <source>The licence ended on %s – back to the free version, Pro functions are off. Data and settings are kept; renew the licence to switch Pro on again.</source>
+        <target>Die Lizenz ist am %s abgelaufen – zurück zur kostenlosen Version, die Pro-Funktionen sind aus. Daten und Einstellungen bleiben erhalten; mit einer Verlängerung ist Pro sofort wieder an.</target>
+      </trans-unit>
+      <trans-unit id="status.outdated" approved="yes">
+        <source>The licence ended on %s and does not cover this newer version – Pro functions are off. Renew the licence or keep the previous version.</source>
+        <target>Die Lizenz ist am %s abgelaufen und deckt diese neuere Version nicht ab – die Pro-Funktionen sind aus. Lizenz verlängern oder die vorherige Version behalten.</target>
+      </trans-unit>
+      <trans-unit id="status.trial_ended" approved="yes">
+        <source>The trial licence ended on %s – Pro functions are off.</source>
+        <target>Die Testlizenz ist am %s abgelaufen – die Pro-Funktionen sind aus.</target>
+      </trans-unit>
+      <trans-unit id="status.domain" approved="yes">
+        <source>The key is valid but not for this domain – Pro functions are off.</source>
+        <target>Der Schlüssel ist gültig, aber nicht für diese Domain – die Pro-Funktionen sind aus.</target>
+      </trans-unit>
+      <trans-unit id="status.invalid" approved="yes">
+        <source>The key is not valid (typo or changed?) – Pro functions are off.</source>
+        <target>Der Schlüssel ist ungültig (Tippfehler oder verändert?) – die Pro-Funktionen sind aus.</target>
+      </trans-unit>
+      <trans-unit id="status.no_sodium" approved="yes">
+        <source>The PHP extension sodium is missing, the key cannot be checked – Pro functions are off.</source>
+        <target>Die PHP-Erweiterung sodium fehlt, der Schlüssel kann nicht geprüft werden – die Pro-Funktionen sind aus.</target>
+      </trans-unit>
+      <trans-unit id="save.saved" approved="yes">
+        <source>Licence key saved.</source>
+        <target>Lizenzschlüssel gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="save.removed" approved="yes">
+        <source>Licence key removed.</source>
+        <target>Lizenzschlüssel entfernt.</target>
+      </trans-unit>
+      <trans-unit id="save.token" approved="yes">
+        <source>The form has expired – please try again.</source>
+        <target>Das Formular ist abgelaufen – bitte noch einmal versuchen.</target>
+      </trans-unit>
+      <trans-unit id="save.denied" approved="yes">
+        <source>Only system maintainers can change the licence key.</source>
+        <target>Nur System-Maintainer können den Lizenzschlüssel ändern.</target>
+      </trans-unit>
+      <trans-unit id="save.format" approved="yes">
+        <source>This is not a licence key (it starts with MIGP1-).</source>
+        <target>Das ist kein Lizenzschlüssel (er beginnt mit MIGP1-).</target>
+      </trans-unit>
+      <trans-unit id="save.failed" approved="yes">
+        <source>The key could not be saved:</source>
+        <target>Der Schlüssel konnte nicht gespeichert werden:</target>
+      </trans-unit>
+      <trans-unit id="feature.records" approved="yes">
+        <source>Detail pages of records (e.g. courses, news) in the traffic light, llms.txt and llms-full.txt</source>
+        <target>Detailseiten aus Datensätzen (z. B. Studiengänge, News) in Ampel, llms.txt und llms-full.txt</target>
+      </trans-unit>
+      <trans-unit id="feature.listEdit" approved="yes">
+        <source>Edit meta data directly in the list, CSV import</source>
+        <target>Meta-Daten direkt in der Liste bearbeiten, CSV-Import</target>
+      </trans-unit>
+      <trans-unit id="feature.redirects" approved="yes">
+        <source>Redirect assistant when pages are deleted, hidden or moved</source>
+        <target>Weiterleitungs-Assistent beim Löschen, Verstecken oder Verschieben von Seiten</target>
+      </trans-unit>
+      <trans-unit id="feature.linking" approved="yes">
+        <source>Orphaned pages, linking suggestions, competing pages</source>
+        <target>Verwaiste Seiten, Verlinkungsvorschläge, konkurrierende Seiten</target>
+      </trans-unit>
+      <trans-unit id="feature.geoLight" approved="yes">
+        <source>GEO traffic light per page (AI readiness)</source>
+        <target>GEO-Ampel je Seite (KI-Tauglichkeit)</target>
+      </trans-unit>
+      <trans-unit id="feature.stats" approved="yes">
+        <source>Statistics of AI crawlers and visits from AI assistants</source>
+        <target>Statistik der KI-Crawler und Besuche aus KI-Assistenten</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
