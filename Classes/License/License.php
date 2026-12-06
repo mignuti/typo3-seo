@@ -36,7 +36,7 @@ final class License
     public const PREFIX = 'MIGP1-';
     public const ENV = 'MIGNUTI_LICENSE_KEY';
     /** Release date of this version (informational since expiry always falls back to Free; set by the release). */
-    public const RELEASED = '2026-12-04';
+    public const RELEASED = '2026-12-06';
     /** Ed25519 public key (base64) of Mignuti Media for TYPO3 licences. */
     public const PUBLIC_KEY = 'CHQ6QyQ/nvCypCkeDTpkzpSJ++Cotqwbt8ppqGP2kVk=';
 

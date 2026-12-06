@@ -151,7 +151,7 @@ check follows with WORD-167; until then it is on.
 
 **Mignuti SEO + GEO Pro** (one key for both extensions): detail pages of records (SEO + GEO), list editing of meta data
 with CSV import, redirect assistant, orphaned pages / linking suggestions / competing pages, GEO traffic light per page,
-statistics of AI crawlers and AI assistant visits. Prices (net plus VAT): 119 € per site and year (or 12 € per month),
+statistics of AI crawlers and AI assistant visits. Prices (net plus VAT): 119 € per website and year (all domains of that one website, e.g. one per language),
 agency 499 € per year for up to 25 instances.
 
 - **Key:** *Admin Tools/System → Settings → Extension Configuration → mignuti_seo or mignuti_geo → licenseKey* (one is

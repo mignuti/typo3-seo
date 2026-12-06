@@ -110,6 +110,14 @@
         <source>Pro active – valid until %s.</source>
         <target>Pro aktiv – gültig bis %s.</target>
       </trans-unit>
+      <trans-unit id="status.active_unlimited" approved="yes">
+        <source>Pro active – without expiry date.</source>
+        <target>Pro aktiv – unbefristet.</target>
+      </trans-unit>
+      <trans-unit id="expires.unlimited" approved="yes">
+        <source>unlimited</source>
+        <target>unbefristet</target>
+      </trans-unit>
       <trans-unit id="status.dev" approved="yes">
         <source>Pro active on this development/staging system (no key needed).</source>
         <target>Pro aktiv auf diesem Entwicklungs-/Staging-System (kein Schlüssel nötig).</target>

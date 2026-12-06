@@ -24,6 +24,9 @@ final class LicensePanel
     public const ACTION = 'license';
     private const XLF = 'LLL:EXT:mignuti_seo/Resources/Private/Language/license.xlf:';
     private const SLUG = 'seo';
+    /** true once license.mignuti.com is live (Go-live OK by Eduard) – then the card links straight to the shop. */
+    public const SHOP_LIVE = false;
+    private const SHOP_URL = 'https://license.mignuti.com/%s/buy/typo3-seo-geo';
     /** Result codes of handle(). */
     public const RESULTS = ['saved', 'removed', 'token', 'denied', 'format', 'failed'];
 
@@ -84,7 +87,7 @@ final class LicensePanel
         $de = ($GLOBALS['LANG'] ?? null) instanceof LanguageService && $GLOBALS['LANG']->lang === 'de';
         $utm = 'utm_source=typo3-' . self::SLUG . '&utm_medium=backend&utm_campaign=license';
         $status = $s['status'];
-        $statusText = self::t('status.' . $status);
+        $statusText = self::t('status.' . ($status === License::STATUS_ACTIVE && $s['expires'] === '' ? 'active_unlimited' : $status));
         if (\in_array($status, [License::STATUS_ACTIVE, License::STATUS_EXPIRED, License::STATUS_OUTDATED, License::STATUS_TRIAL_ENDED], true) && $s['expires'] !== '') {
             $statusText = sprintf($statusText, self::date($s['expires'], $de));
         }
@@ -104,7 +107,7 @@ final class LicensePanel
             'customer' => $s['customer'],
             'domains' => $s['domains'] === [] ? ($s['type'] === 'agency' ? self::t('domains.any') : '') : implode(', ', $s['domains']),
             'instances' => $s['type'] === 'agency' ? $s['instances'] : 0,
-            'expires' => $s['expires'] !== '' ? self::date($s['expires'], $de) : '',
+            'expires' => $s['expires'] !== '' ? self::date($s['expires'], $de) : ($s['type'] !== '' ? self::t('expires.unlimited') : ''),
             'id' => $s['id'],
             'hosts' => implode(', ', $s['hosts']),
             'dev' => $s['dev'],
@@ -113,7 +116,9 @@ final class LicensePanel
             'action' => self::ACTION,
             'saved' => \in_array($result, self::RESULTS, true) ? ['ok' => \in_array($result, ['saved', 'removed'], true), 'message' => self::t('save.' . $result)] : null,
             'features' => array_map(static fn (string $f): string => self::t($f), self::FEATURES),
-            'shop' => 'https://mignuti.com' . ($de ? '/de/plugins/' . self::SLUG . '/' : '/plugins/' . self::SLUG . '/') . '?' . $utm . '#pro',
+            'shop' => self::SHOP_LIVE
+                ? sprintf(self::SHOP_URL, $de ? 'de' : 'en') . '?' . $utm
+                : 'https://mignuti.com' . ($de ? '/de/plugins/' . self::SLUG . '/' : '/plugins/' . self::SLUG . '/') . '?' . $utm . '#editions',
             'l' => [
                 'title' => self::t('title'),
                 'proNote' => self::t('proNote'),

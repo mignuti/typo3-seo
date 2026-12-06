@@ -83,6 +83,12 @@
       <trans-unit id="status.active">
         <source>Pro active – valid until %s.</source>
       </trans-unit>
+      <trans-unit id="status.active_unlimited">
+        <source>Pro active – without expiry date.</source>
+      </trans-unit>
+      <trans-unit id="expires.unlimited">
+        <source>unlimited</source>
+      </trans-unit>
       <trans-unit id="status.dev">
         <source>Pro active on this development/staging system (no key needed).</source>
       </trans-unit>
